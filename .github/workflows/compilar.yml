@@ -1,1 +1,101 @@
-C:\Users\doniz\Desktop\Catalogo-Numismatico-v2\enviar-para-github\.github\workflows\compilar.yml
+# Compila o app para celular (APK Android) e para Windows (.exe) no GitHub.
+# Roda sozinho a cada envio (push) e também pelo botão "Run workflow" na aba Actions.
+# Os arquivos prontos ficam em: Actions → (execução) → Artifacts.
+# Se você criar uma tag (ex.: v2.1.0), eles também vão para a página Releases,
+# de onde dá para baixar o APK direto no celular.
+name: Compilar APK e EXE
+
+on:
+  push:
+    branches: [main, master]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  android:
+    name: APK Android
+    runs-on: ubuntu-latest
+    env:
+      ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Dependências (sem baixar Electron)
+        run: npm install --no-audit --no-fund --ignore-scripts
+
+      - name: Validar pacotes de dados
+        run: node ferramentas/validar-pacotes.js
+
+      - name: Preparar app web (www/)
+        run: npm run www
+
+      - name: Criar projeto Android
+        run: |
+          npx cap add android
+          # HTTP na rede local (Ponte com o PC), câmera (leitor de QR) e Wi-Fi.
+          node apk/ajustar-android.js
+          npx cap sync android
+          grep -c usesCleartextTraffic android/app/src/main/AndroidManifest.xml
+
+      - name: Compilar APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Renomear APK
+        run: |
+          V=$(node -p "require('./package.json').version")
+          cp android/app/build/outputs/apk/debug/app-debug.apk "CatalogoNumismatico-$V.apk"
+          ls -la *.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk-android
+          path: CatalogoNumismatico-*.apk
+
+      - name: Publicar na página Releases (só com tag v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: CatalogoNumismatico-*.apk
+
+  windows:
+    name: EXE Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Dependências
+        run: npm install --no-audit --no-fund
+
+      - name: Gerar instalador e versão portátil
+        run: npm run dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exe-windows
+          path: |
+            dist/*.exe
+
+      - name: Publicar na página Releases (só com tag v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.exe
