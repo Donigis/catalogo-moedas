@@ -1,0 +1,796 @@
+{
+  "formato": "catalogo-numismatico-br/pacote-periodo",
+  "versao_schema": "1.0.0",
+  "versao_pacote": "2026.12.06-1",
+  "gerado_em": "2026-12-06",
+  "periodo": {
+    "id": "colonia-1500-1815",
+    "nome": "Brasil Colônia e Moedas Estrangeiras Circulantes (1500–1815)",
+    "inicio": 1500,
+    "fim": 1815,
+    "ordem": 1,
+    "descricao": "Do descobrimento à elevação do Brasil a Reino Unido (16/12/1815). Inclui moedas portuguesas e hispano-americanas circulantes, carimbos/contramarcas de revalidação, as obsidionais da Companhia das Índias Ocidentais (Recife) e as cunhagens das casas da moeda coloniais (Bahia, Rio de Janeiro, Pernambuco e Minas Gerais/Vila Rica)."
+  },
+  "aviso_metodologico": "Tiragens anuais de moedas coloniais quase nunca foram publicadas por casa/ano/valor; por isso aparecem como 'Desconhecida / Não documentada'. Peso e diâmetro só são informados quando derivam do padrão legal bem estabelecido (ex.: peça de 6.400 réis = 4 oitavas de ouro de 22 quilates ≈ 14,34 g); nos demais casos ficam nulos. Faixas de anos marcadas 'a conferir' indicam que a combinação exata ano × casa da moeda deve ser checada no catálogo Bentes ou no Livro das Moedas do Brasil (Amato/Neves/Schütz) antes de ser tratada como definitiva. O campo 'confianca' de cada Tipo resume o grau de segurança do registro.",
+  "fontes": [
+    { "id": "bcb-museu", "referencia": "Banco Central do Brasil — Museu de Valores: 'Dinheiro no Brasil' e 'O dinheiro no Brasil – do descobrimento ao Reino Unido'.", "tipo": "oficial", "url": "https://www.bcb.gov.br/content/acessoinformacao/museudocs/pub/Cartilha_Dinheiro_no_Brasil.pdf" },
+    { "id": "bentes", "referencia": "BENTES, Rodrigo Maldonado. Moedas do Brasil / Catálogo Bentes (edições sucessivas).", "tipo": "catalogo", "url": null },
+    { "id": "lmb", "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).", "tipo": "catalogo", "url": null },
+    { "id": "prober", "referencia": "PROBER, Kurt. Catálogo das Moedas Brasileiras.", "tipo": "catalogo", "url": null },
+    { "id": "km", "referencia": "Standard Catalog of World Coins (Krause/KM) — séculos XVII, XVIII e XIX.", "tipo": "catalogo", "url": null },
+    { "id": "numista", "referencia": "Numista — catálogo colaborativo (usado apenas como apoio; atribuições conferidas com catálogos impressos).", "tipo": "base_online", "url": "https://pt.numista.com" },
+    { "id": "moedasdobrasil", "referencia": "Moedas do Brasil — CRMB, séries e notas históricas.", "tipo": "base_online", "url": "https://www.moedasdobrasil.com.br" },
+    { "id": "rev-marinha-obsidionais", "referencia": "Revista do IGHMB — artigo sobre as moedas obsidionais do Brasil holandês.", "tipo": "artigo_academico", "url": "https://portaldeperiodicos.marinha.mil.br/index.php/ighmb/article/download/3392/3286/12532" },
+    { "id": "usp-reforma-1688", "referencia": "A reforma monetária portuguesa de 1688 — Revista de História/USP (art. 107505).", "tipo": "artigo_academico", "url": "https://revistas.usp.br/revhistoria/article/download/107505/105910/190698" },
+    { "id": "leiloes", "referencia": "Catálogos de leilões numismáticos (Heritage, Tenor & Pellizzari, J. Mesquita, CGB) — usados para confirmar existência de peças e variantes.", "tipo": "leilao", "url": null },
+    { "id": "lei-1663", "referencia": "Lei de 22/03/1663 e Regimento de 07/07/1663 (contramarcas coroadas).", "tipo": "legislacao", "url": null },
+    { "id": "decreto-1643", "referencia": "Decreto régio de 26/02/1643 (carimbo das patacas no Brasil).", "tipo": "legislacao", "url": null }
+  ],
+  "tipos": [
+    {
+      "id": "col-pt-prata-avis-filipina",
+      "titulo": "Prata portuguesa circulante — Avis e União Ibérica (tostão, meio tostão, vintém)",
+      "denominacoes": ["Tostão (100 réis)", "Meio tostão (50 réis)", "Vintém (20 réis)"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Moedas do Reino de Portugal circulantes na colônia",
+      "autoridade": "D. Manuel I, D. João III, D. Sebastião, D. Henrique e Filipes I–III (Habsburgos)",
+      "origem": { "pais": "Portugal", "casas_da_moeda": ["Lisboa", "Porto"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1500, "fim": 1640, "texto": "c. 1500–1640" },
+      "situacao_legal": "Moeda do Reino, de curso legal em toda a América portuguesa. Circulou em quantidade pequena: o comércio colonial do século XVI foi sobretudo de escambo, açúcar e crédito.",
+      "tecnico": { "metal": "Prata", "teor": "Prata de lei portuguesa (11 dinheiros ≈ 916‰ na maior parte do período; conferir por reinado)", "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Cunhagem a martelo", "observacao": "Pesos variaram com as quebras de padrão de cada reinado; não informados para evitar generalização indevida." },
+      "anverso": "Escudo de armas de Portugal coroado; legenda com o nome e títulos do monarca.",
+      "reverso": "Cruz da Ordem de Cristo ou cruz de São Jorge (conforme reinado e valor); legenda religiosa (ex.: IN HOC SIGNO VINCES).",
+      "historia": "Primeiro numerário europeu a chegar ao Brasil com as armadas e com os donatários. A escassez crônica de moeda fez o açúcar, o pano e o crédito funcionarem como meio de troca. Na União Ibérica (1580–1640) a moeda portuguesa passou a dividir espaço com os reales hispano-americanos trazidos pelo Rio da Prata.",
+      "datas": [
+        { "ano": null, "ano_texto": "D. Manuel I (1495–1521) — sem data", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Reinado do descobrimento (1500). As primeiras moedas a pisarem o território chegaram com a armada de Cabral e expedições seguintes.", "raridade": null },
+        { "ano": null, "ano_texto": "D. João III (1521–1557) — sem data", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Capitanias hereditárias (1534) e Governo-Geral em Salvador (1549) aumentam a presença de moeda metálica.", "raridade": null },
+        { "ano": null, "ano_texto": "D. Sebastião (1557–1578) — sem data", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Morte em Alcácer-Quibir (1578) abre a crise sucessória que leva à União Ibérica.", "raridade": null },
+        { "ano": null, "ano_texto": "D. Henrique (1578–1580) — sem data", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Reinado curto; moedas escassas.", "raridade": "Rara" },
+        { "ano": null, "ano_texto": "Filipe I, II e III de Portugal (1580–1640) — sem data", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "União Ibérica: maior entrada de prata espanhola no Brasil; a moeda portuguesa perde participação.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-pt-prata-avis-filipina-cerceio", "tipo_anomalia": "outro", "titulo": "Peças cerceadas (aparadas)", "descricao_tecnica": "Moedas a martelo tinham bordo irregular; era comum aparar a borda para retirar prata. Peso abaixo do legal e legenda cortada são os sinais.", "anos": [], "raridade": "Comum", "dica_foto": "Fotografar o bordo e informar o peso medido.", "confianca": "alta" }
+      ],
+      "referencias": ["bcb-museu", "lmb", "prober"],
+      "confianca": "media",
+      "notas_pesquisa": "Tipo agrupador de circulação: o detalhamento por reinado/valor pertence a catálogos de moeda portuguesa. Peso/teor por reinado deliberadamente não preenchidos."
+    },
+    {
+      "id": "col-pt-restauracao-1640-1688",
+      "titulo": "Prata portuguesa da Restauração e carimbos do Reino (1640–1688)",
+      "denominacoes": ["Cruzado (400 réis)", "Meio cruzado (200 réis)", "Tostão (100 réis)", "Meio tostão (50 réis)", "Vintém (20 réis)"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Moedas do Reino de Portugal circulantes na colônia",
+      "autoridade": "D. João IV, D. Afonso VI e D. Pedro (regente, depois D. Pedro II)",
+      "origem": { "pais": "Portugal", "casas_da_moeda": ["Lisboa", "Porto"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1640, "fim": 1688, "texto": "1640–1688" },
+      "situacao_legal": "Curso legal. Sucessivas elevações do valor nominal (por carimbo no Reino) para custear a Guerra da Restauração.",
+      "tecnico": { "metal": "Prata", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Cunhagem a martelo; carimbos aplicados a punção", "observacao": "Muitas peças trazem carimbos de revalidação do Reino sobrepostos." },
+      "anverso": "Armas coroadas de Portugal, valor em numerais e legenda régia.",
+      "reverso": "Cruz da Ordem de Cristo ou cruz de São Jorge com legenda religiosa.",
+      "historia": "Com a aclamação de D. João IV (1/12/1640), Portugal elevou o valor das moedas por meio de carimbos para financiar a guerra contra Castela. Parte dessas peças circulou no Brasil, onde convivia com as patacas espanholas carimbadas (1643, 1663). A reforma de 1688 (aumento de 20%) encerra este ciclo e prepara a criação da Casa da Moeda da Bahia.",
+      "datas": [
+        { "ano": null, "ano_texto": "D. João IV (1640–1656)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Restauração (1640) e guerras com Castela e contra os holandeses no Nordeste.", "raridade": null },
+        { "ano": null, "ano_texto": "D. Afonso VI (1656–1667/1683)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Em 1663 a lei de contramarcas coroadas também atinge moedas portuguesas que circulavam na colônia.", "raridade": null },
+        { "ano": null, "ano_texto": "D. Pedro regente/D. Pedro II (1667–1688)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "1688: lei de aumento de 20% no valor das moedas; queixas generalizadas nas praças coloniais.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-pt-restauracao-carimbos-multiplos", "tipo_anomalia": "contramarca_carimbo", "titulo": "Peças com carimbos de revalidação sobrepostos", "descricao_tecnica": "Uma mesma moeda podia receber mais de um carimbo de valor ao longo das revalidações; a sobreposição e o desgaste indicam a sequência.", "anos": [], "raridade": null, "dica_foto": "Foto ampliada de cada carimbo, com luz rasante.", "confianca": "alta" }
+      ],
+      "referencias": ["usp-reforma-1688", "lmb", "prober"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Valores exatos de cada carimbo do Reino (1642, 1643, 1663 etc.) não detalhados aqui por falta de conferência em catálogo de moeda portuguesa."
+    },
+    {
+      "id": "col-est-macuquina-escudo",
+      "titulo": "Reales hispano-americanos macuquinos — tipo escudo (patacas)",
+      "denominacoes": ["8 reales (pataca)", "4 reales (meia pataca)", "2 reales", "1 real", "1/2 real"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Patacas espanholas",
+      "autoridade": "Coroa de Castela — Filipe II, Filipe III e Filipe IV",
+      "origem": { "pais": "Império Espanhol (vice-reinos do Peru e da Nova Espanha)", "casas_da_moeda": ["Potosí (P)", "Lima (L/LIMAE)", "México (M/Mo)"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1572, "fim": 1652, "texto": "c. 1570s–1652 (Potosí); tipo escudo" },
+      "situacao_legal": "Circulação oficial no Brasil, especialmente durante a União Ibérica; base das contramarcas brasileiras de 1643 e 1663. Chamadas 'patacas' (8 reales) no Brasil.",
+      "tecnico": { "metal": "Prata", "teor": "Padrão castelhano de 11 dinheiros e 4 grãos (≈ 930‰); peças de Potosí 1649–1652 frequentemente abaixo do padrão", "especificacoes_por_valor": [ { "valor": "8 reales", "peso_g": null, "diametro_mm": null, "observacao": "Peso legal ≈ 27,4 g; módulo irregular (macuquina) — diâmetro não aplicável." } ], "borda": "Irregular (cortada de barra)", "tecnica_fabrico": "Macuquina: disco cortado de barra e batido a martelo", "observacao": "Formato irregular; datas e marcas de ensaiador frequentemente fora do disco." },
+      "anverso": "Escudo coroado dos Habsburgos; marca da casa, letra do ensaiador e valor.",
+      "reverso": "Cruz com castelos e leões nos quartos; data (quando presente).",
+      "historia": "A prata de Potosí entrou no Brasil sobretudo via Rio da Prata e Buenos Aires, em troca de açúcar, escravizados e mercadorias. No período filipino tornou-se a principal moeda de prata do Brasil.",
+      "datas": [
+        { "ano": null, "ano_texto": "Sem data (anteriores a c. 1617 em Potosí)", "letra_monetaria": "P / L / M + ensaiador", "tiragem": "Desconhecida / Não documentada", "nota_historica": "União Ibérica (1580): a pataca se torna a moeda de prata dominante no Brasil.", "raridade": null },
+        { "ano": null, "ano_texto": "1617–1648 (datadas, Potosí)", "letra_monetaria": "P + ensaiador", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1640: Restauração portuguesa; 1643: decreto manda carimbar as patacas no Brasil.", "raridade": null },
+        { "ano": null, "ano_texto": "1649–1652 (Potosí — escândalo da Rocha)", "letra_monetaria": "P + ensaiador", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Fraude de liga na Casa de Potosí (caso Francisco Gómez de la Rocha): moedas abaixo do padrão, recolhidas e revalorizadas para baixo. Em 1652 adota-se novo desenho (colunas e ondas).", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-est-macuquina-escudo-carimbo-1643", "tipo_anomalia": "contramarca_carimbo", "titulo": "Com carimbo brasileiro de 1643 ou 1663", "descricao_tecnica": "A peça recebeu, no Brasil, contramarca de coroa (1643) ou de valor coroado (1663). Ver os Tipos próprios desses carimbos.", "anos": ["1643", "1663"], "raridade": "Escassa", "dica_foto": "Anverso com o carimbo nítido.", "confianca": "alta" },
+        { "id": "col-est-macuquina-escudo-falsa-epoca", "tipo_anomalia": "falsificacao_de_epoca", "titulo": "Falsificações de época (alma de cobre/prata baixa)", "descricao_tecnica": "Peças fundidas ou batidas em liga pobre circularam junto com as legítimas; costumam mostrar porosidade, cobre aparente nas bordas ou peso baixo.", "anos": [], "raridade": null, "dica_foto": "Bordo e áreas de desgaste mostrando o núcleo.", "confianca": "alta" }
+      ],
+      "referencias": ["km", "bcb-museu", "lmb"],
+      "confianca": "media",
+      "notas_pesquisa": "Datação do início das peças datadas em Potosí (c. 1617) segundo a literatura hispano-americana corrente; conferir no KM."
+    },
+    {
+      "id": "col-est-macuquina-colunas",
+      "titulo": "Reales hispano-americanos macuquinos — tipo colunas e ondas (1652–1773)",
+      "denominacoes": ["8 reales (pataca)", "4 reales", "2 reales", "1 real", "1/2 real"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Patacas espanholas",
+      "autoridade": "Filipe IV, Carlos II, Filipe V, Luís I, Fernando VI e Carlos III",
+      "origem": { "pais": "Império Espanhol (vice-reino do Peru)", "casas_da_moeda": ["Potosí (P / PH / PTS)", "Lima (L / LIMAE)"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1652, "fim": 1773, "texto": "1652–1773 (Potosí); Lima abandona a macuquina antes" },
+      "situacao_legal": "Circulação corrente no Brasil; base para os carimbos de 1663 e para a revalidação por escudete.",
+      "tecnico": { "metal": "Prata", "teor": "≈ 930‰ (padrão castelhano), reduzido a ≈ 916‰ em 1728 e ≈ 903‰ em 1772 (conferir)", "especificacoes_por_valor": [ { "valor": "8 reales", "peso_g": null, "diametro_mm": null, "observacao": "Peso legal ≈ 27 g; disco irregular." } ], "borda": "Irregular", "tecnica_fabrico": "Macuquina a martelo", "observacao": "" },
+      "anverso": "Duas colunas de Hércules sobre ondas, com PLVS VLTRA; marca da casa, valor e data distribuídos nas linhas.",
+      "reverso": "Cruz de Jerusalém com castelos e leões; data repetida na legenda.",
+      "historia": "Novo desenho imposto após o escândalo de Potosí (1652). As patacas deste tipo dominaram o meio circulante de prata no Brasil até a criação das casas da moeda coloniais (1694) e continuaram a entrar por contrabando no século XVIII.",
+      "datas": [
+        { "ano": 1652, "ano_texto": "1652", "letra_monetaria": "P / L", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano do novo desenho, após a fraude de Potosí.", "raridade": null },
+        { "ano": null, "ano_texto": "1653–1772 (faixa)", "letra_monetaria": "P + ensaiador", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1663: patacas recebem carimbos coroados de valor no Brasil. 1694–1695: a Casa da Moeda da Bahia passa a refundir patacas em moeda provincial.", "raridade": null },
+        { "ano": 1773, "ano_texto": "1773", "letra_monetaria": "P", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Último ano da macuquina em Potosí, substituída pela moeda de busto feita em prensa de balancim.", "raridade": "Escassa" }
+      ],
+      "variantes": [
+        { "id": "col-est-macuquina-colunas-data-emendada", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas em cunhos de Potosí", "descricao_tecnica": "Reaproveitamento de cunhos com o último dígito regravado (ex.: 5 sobre 4). Visível como algarismo duplo na data.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" }
+      ],
+      "referencias": ["km", "lmb"],
+      "confianca": "media",
+      "notas_pesquisa": "Teores aproximados segundo o KM; confirmar antes de usar em análises metalográficas."
+    },
+    {
+      "id": "col-est-8r-colunario",
+      "titulo": "8 reales colunário ('pilar dollar', 'mundos e mares')",
+      "denominacoes": ["8 reales", "4 reales", "2 reales", "1 real", "1/2 real"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Patacas espanholas de balancim",
+      "autoridade": "Filipe V, Fernando VI e Carlos III",
+      "origem": { "pais": "Império Espanhol", "casas_da_moeda": ["México (Mo)", "Lima (LM)", "Santiago (S)", "Guatemala (G)", "Santa Fé de Bogotá (NR)", "Potosí (PTS, a partir de 1767)"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1732, "fim": 1772, "texto": "1732–1772 (México); demais casas em datas próprias" },
+      "situacao_legal": "Circulação corrente no Brasil por comércio e contrabando platino; depois serviu de disco para recunhos de 960 réis (1810+).",
+      "tecnico": { "metal": "Prata", "teor": "≈ 916‰ (padrão de 1728)", "especificacoes_por_valor": [ { "valor": "8 reales", "peso_g": 27.07, "diametro_mm": 39, "observacao": "Valores do padrão de 1728 segundo o KM (aprox.)." } ], "borda": "Serrilhada com motivo de folhas/ramagem", "tecnica_fabrico": "Prensa de balancim, disco circular", "observacao": "" },
+      "anverso": "Escudo coroado de Espanha.",
+      "reverso": "Dois hemisférios entre colunas coroadas com PLVS VLTRA sobre ondas; VTRAQUE VNUM.",
+      "historia": "Primeira moeda hispano-americana de disco regular e bordo protegido contra cerceio. Muito apreciada no comércio internacional e abundante no sul do Brasil.",
+      "datas": [
+        { "ano": 1732, "ano_texto": "1732", "letra_monetaria": "Mo", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Início da cunhagem por balancim no México.", "raridade": "Muito rara (1732 México)" },
+        { "ano": null, "ano_texto": "1733–1772 (faixa, várias casas)", "letra_monetaria": "Mo / LM / S / G / NR / PTS", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-est-8r-colunario-recunho-960", "tipo_anomalia": "recunho", "titulo": "Usado como disco do 960 réis", "descricao_tecnica": "Peças recunhadas no Brasil (1810+) podem deixar ver as colunas ou a legenda VTRAQUE VNUM sob o novo cunho. Catalogar no Tipo 960 réis.", "anos": [], "raridade": null, "dica_foto": "Áreas onde o desenho original sobreviveu.", "confianca": "alta" }
+      ],
+      "referencias": ["km"],
+      "confianca": "alta",
+      "notas_pesquisa": "Tiragens do México existem em fontes espanholas parciais; não foram adotadas por não haver conferência ano a ano."
+    },
+    {
+      "id": "col-est-8r-busto",
+      "titulo": "8 reales de busto (Carlos III e Carlos IV)",
+      "denominacoes": ["8 reales", "4 reales", "2 reales", "1 real", "1/2 real"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Patacas espanholas de balancim",
+      "autoridade": "Carlos III (1772–1788), Carlos IV (1789–1808) e Fernando VII",
+      "origem": { "pais": "Império Espanhol", "casas_da_moeda": ["México (Mo)", "Lima (LIMAE)", "Potosí (PTS)", "Santiago (So)", "Guatemala (NG)", "Santa Fé (NR)"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1772, "fim": 1815, "texto": "1772 até o fim do período (continua depois de 1815)" },
+      "situacao_legal": "Abundante no Brasil; principal disco para o carimbo de Minas (1808) e para o recunho de 960 réis (1810+).",
+      "tecnico": { "metal": "Prata", "teor": "≈ 903‰ (padrão de 1772)", "especificacoes_por_valor": [ { "valor": "8 reales", "peso_g": 27.07, "diametro_mm": 39, "observacao": "Valores aproximados segundo o KM." } ], "borda": "Serrilhada com motivo de elos/ramagem", "tecnica_fabrico": "Prensa de balancim", "observacao": "" },
+      "anverso": "Busto laureado do rei.",
+      "reverso": "Escudo coroado entre colunas com PLVS VLTRA.",
+      "historia": "Com a vinda da Corte (1808) e a escassez de troco, estas peças foram carimbadas e depois recunhadas como 960 réis, com lucro de senhoriagem para a Coroa.",
+      "datas": [
+        { "ano": 1772, "ano_texto": "1772", "letra_monetaria": "Mo", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Introdução do tipo de busto.", "raridade": null },
+        { "ano": null, "ano_texto": "1773–1808 (faixa)", "letra_monetaria": "várias", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1808: chegada da Família Real; carimbo de 960 réis em Minas.", "raridade": null },
+        { "ano": null, "ano_texto": "1809–1815 (faixa)", "letra_monetaria": "várias", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1810: início do recunho como 960 réis no Rio de Janeiro.", "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["km"],
+      "confianca": "alta",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "col-car-1643-coroa",
+      "titulo": "Carimbo de 1643 sobre patacas (480 réis)",
+      "denominacoes": ["480 réis (sobre 8 reales)", "240 réis (sobre 4 reales)"],
+      "categoria": "contramarca_carimbo",
+      "familia": "Contramarcas coloniais do século XVII",
+      "autoridade": "D. João IV",
+      "origem": { "pais": "Brasil (América portuguesa)", "casas_da_moeda": ["Oficinas de carimbo no Brasil (duas, por decreto)"], "estrangeira": false, "base_hospedeira": "Reales macuquinos hispano-americanos" },
+      "periodo_emissao": { "inicio": 1643, "fim": 1643, "texto": "A partir do decreto de 26/02/1643" },
+      "situacao_legal": "Revalidação oficial: a pataca, que corria a 320 réis, era comprada a 400 e devolvida à circulação carimbada a 480 réis.",
+      "tecnico": { "metal": "Prata (moeda hospedeira)", "teor": null, "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Punção aplicada a frio", "observacao": "Valor da meia pataca carimbada: a conferir (alguns autores divergem)." },
+      "anverso": "Carimbo aplicado sobre o anverso da macuquina.",
+      "reverso": "Reverso original da moeda espanhola.",
+      "historia": "Primeira grande medida monetária da Coroa portuguesa especificamente para o Brasil após a Restauração: ao sobrevalorizar a prata espanhola, buscava atraí-la e retê-la na colônia e gerar receita.",
+      "datas": [
+        { "ano": 1643, "ano_texto": "1643 (sem data no carimbo)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Decreto régio de 26/02/1643 mandou instalar duas oficinas de carimbo no Brasil.", "raridade": "Rara" }
+      ],
+      "variantes": [
+        { "id": "col-car-1643-duplo", "tipo_anomalia": "carimbo_duplo", "titulo": "Carimbo aplicado duas vezes", "descricao_tecnica": "O punção foi batido duas vezes, gerando contorno duplo deslocado.", "anos": ["1643"], "raridade": null, "dica_foto": "Macro do carimbo.", "confianca": "media" }
+      ],
+      "referencias": ["decreto-1643", "lmb", "prober", "usp-reforma-1688"],
+      "confianca": "media",
+      "notas_pesquisa": "O desenho exato do punção de 1643 deve ser conferido em Prober/LMB antes de atribuir peças; há confusão frequente com os carimbos de 1663."
+    },
+    {
+      "id": "col-car-1663-coroados",
+      "titulo": "Carimbos coroados de valor (Lei de 22/03/1663)",
+      "denominacoes": ["600 réis (sobre 8 reales)", "300 réis (sobre 4 reales)", "Outros valores sobre moeda portuguesa (ex.: 200 réis sobre tostão) — a conferir"],
+      "categoria": "contramarca_carimbo",
+      "familia": "Contramarcas coloniais do século XVII",
+      "autoridade": "D. Afonso VI",
+      "origem": { "pais": "Brasil (América portuguesa)", "casas_da_moeda": ["Oficinas de carimbo coloniais"], "estrangeira": false, "base_hospedeira": "Macuquinas espanholas e moedas portuguesas de prata" },
+      "periodo_emissao": { "inicio": 1663, "fim": 1663, "texto": "Lei de 22/03/1663; regimento de 07/07/1663" },
+      "situacao_legal": "Revalidação oficial; execução não uniforme nas capitanias.",
+      "tecnico": { "metal": "Prata (moeda hospedeira)", "teor": null, "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Punção circular com coroa e valor em algarismos", "observacao": "" },
+      "anverso": "Punção com coroa sobre o valor em réis, aplicado sobre a moeda hospedeira.",
+      "reverso": "Moeda hospedeira original.",
+      "historia": "Nova sobrevalorização da prata em circulação para enfrentar a escassez de numerário após a expulsão dos holandeses (1654) e os custos da guerra com Castela.",
+      "datas": [
+        { "ano": 1663, "ano_texto": "1663 (sem data no carimbo)", "letra_monetaria": null, "valores": ["600", "300"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Lei de 22/03/1663 e regimento de 07/07/1663.", "raridade": "Escassa a rara" }
+      ],
+      "variantes": [
+        { "id": "col-car-1663-sobre-portuguesa", "tipo_anomalia": "contramarca_carimbo", "titulo": "Carimbo coroado sobre moeda portuguesa (tostão)", "descricao_tecnica": "Leilões registram punção de 200 réis de 1663 sobre tostão português, às vezes com carimbo posterior (1668). Documentar as duas marcas.", "anos": ["1663", "1668"], "raridade": "Rara", "dica_foto": "Ambos os carimbos e a legenda da moeda base.", "confianca": "media" },
+        { "id": "col-car-1663-escudete-sobreposto", "tipo_anomalia": "contramarca_carimbo", "titulo": "Com escudete adicional (revalorização posterior)", "descricao_tecnica": "Peças de 600/300 réis que receberam depois o carimbo de escudete, passando a 640/320 réis. Ver Tipo do escudete.", "anos": [], "raridade": "Rara", "dica_foto": "Os dois punções na mesma face.", "confianca": "media" },
+        { "id": "col-car-1663-falso", "tipo_anomalia": "falsificacao_moderna", "titulo": "Carimbos falsos modernos", "descricao_tecnica": "Punções modernos aplicados sobre macuquinas autênticas para aumentar o valor de coleção. Desgaste do carimbo incompatível com o da moeda é o principal indício.", "anos": [], "raridade": null, "dica_foto": "Comparar a pátina do carimbo com a do campo.", "confianca": "alta" }
+      ],
+      "referencias": ["lei-1663", "moedasdobrasil", "leiloes", "prober"],
+      "confianca": "media",
+      "notas_pesquisa": "Lista completa de valores dos carimbos de 1663 não confirmada; o pacote só afirma 600 e 300 réis sobre reales."
+    },
+    {
+      "id": "col-car-escudete-prata",
+      "titulo": "Carimbo de escudete sobre prata carimbada (600→640, 300→320, 150→160, 75→80)",
+      "denominacoes": ["640 réis", "320 réis", "160 réis", "80 réis"],
+      "categoria": "contramarca_carimbo",
+      "familia": "Contramarcas coloniais do século XVII",
+      "autoridade": "D. Pedro (regente/D. Pedro II)",
+      "origem": { "pais": "Brasil (América portuguesa)", "casas_da_moeda": ["Oficinas de carimbo coloniais"], "estrangeira": false, "base_hospedeira": "Moedas já carimbadas com valores de 600, 300, 150 e 75 réis" },
+      "periodo_emissao": { "inicio": null, "fim": null, "texto": "Último quartel do século XVII (data exata controversa)" },
+      "situacao_legal": "Revalorização oficial das moedas já carimbadas.",
+      "tecnico": { "metal": "Prata (moeda hospedeira)", "teor": null, "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Punção em forma de pequeno escudo (escudete) com as armas portuguesas", "observacao": "" },
+      "anverso": "Escudete com as quinas portuguesas, ao lado do carimbo de valor anterior.",
+      "reverso": "Moeda hospedeira.",
+      "historia": "Novo ajuste do valor nominal da prata circulante, alinhando-a aos valores 640/320/160/80 que seriam depois adotados pela Casa da Moeda da Bahia (1695).",
+      "datas": [
+        { "ano": null, "ano_texto": "Sem data (fim do século XVII)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Alguns autores datam esta revalorização de 1679; não confirmado nas fontes consultadas.", "raridade": "Rara" }
+      ],
+      "variantes": [],
+      "referencias": ["moedasdobrasil", "prober"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Datar com base em Prober/LMB. Não confundir com o escudete de 1809 sobre cobre."
+    },
+    {
+      "id": "col-obs-holandesas-ouro",
+      "titulo": "Moedas obsidionais de ouro da WIC — Recife (III, VI e XII florins)",
+      "denominacoes": ["III florins (gulden)", "VI florins", "XII florins"],
+      "categoria": "obsidional",
+      "familia": "Brasil holandês",
+      "autoridade": "Companhia das Índias Ocidentais (GWC/WIC), Conselho do Recife",
+      "origem": { "pais": "Brasil holandês (Província Unidas / WIC)", "casas_da_moeda": ["Recife (oficina de emergência)"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1645, "fim": 1646, "texto": "1645–1646" },
+      "situacao_legal": "Moeda de emergência (de cerco) com curso obrigatório no território sob domínio holandês, emitida durante a Insurreição Pernambucana.",
+      "tecnico": { "metal": "Ouro", "teor": "≈ 917‰ segundo dados de catálogo (conferir)", "especificacoes_por_valor": [ { "valor": "III florins", "peso_g": null, "diametro_mm": null, "observacao": "Numista indica ≈ 1,81 g; não confirmado em catálogo impresso." }, { "valor": "VI florins", "peso_g": null, "diametro_mm": null, "observacao": "" }, { "valor": "XII florins", "peso_g": null, "diametro_mm": null, "observacao": "XII florins = 180 stuivers." } ], "borda": "Lisa", "tecnica_fabrico": "Discos quadrados/irregulares cortados de lâmina e marcados a punção (unifaces)", "observacao": "Primeiras moedas cunhadas em território brasileiro." },
+      "anverso": "Monograma GWC coroado (Geoctroyeerde West-Indische Compagnie) e valor em algarismos romanos.",
+      "reverso": "Inscrição ANNO BRASIL e a data (1645 ou 1646).",
+      "historia": "Com o Recife sitiado pelos insurretos luso-brasileiros e a demora dos soldos vindos da Holanda, o Conselho da WIC mandou converter em moeda o ouro obtido de contribuições e confiscos. Em 1645 pouco mais de 82 kg de ouro foram amoedados; em agosto de 1646, cerca de 81 kg.",
+      "datas": [
+        { "ano": 1645, "ano_texto": "1645", "letra_monetaria": null, "valores": ["III", "VI", "XII"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeira cunhagem em solo brasileiro. Insurreição Pernambucana iniciada em junho de 1645. ~82 kg de ouro amoedados (quantidade de peças por valor não registrada).", "raridade": "Muito rara" },
+        { "ano": 1646, "ano_texto": "1646", "letra_monetaria": null, "valores": ["III", "VI", "XII"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Segunda remessa amoedada em agosto de 1646 (~81 kg de ouro).", "raridade": "Muito rara" }
+      ],
+      "variantes": [
+        { "id": "col-obs-ouro-falsas-modernas", "tipo_anomalia": "falsificacao_moderna", "titulo": "Falsificações e réplicas modernas", "descricao_tecnica": "Peças fundidas ou batidas modernamente são muito mais comuns que as originais. Indícios: bordos arredondados por fundição, porosidade, peso fora do esperado, punções com traço macio.", "anos": ["1645", "1646"], "raridade": null, "dica_foto": "Bordos, verso e peso na balança.", "confianca": "alta" },
+        { "id": "col-obs-ouro-variacao-puncao", "tipo_anomalia": "variante_de_desenho", "titulo": "Variações de punção e posição do monograma", "descricao_tecnica": "Por serem marcadas a punção manual, a posição relativa de monograma, coroa e valor varia entre exemplares.", "anos": [], "raridade": null, "dica_foto": "Anverso inteiro, enquadrado.", "confianca": "media" }
+      ],
+      "referencias": ["rev-marinha-obsidionais", "numista", "lmb", "leiloes"],
+      "confianca": "alta",
+      "notas_pesquisa": "Pesos e teor exatos por valor a confirmar no artigo do IGHMB e em Bentes."
+    },
+    {
+      "id": "col-obs-holandesas-prata-1654",
+      "titulo": "Moeda obsidional de prata da WIC — XII soldos 1654 (e emissões controversas)",
+      "denominacoes": ["XII soldos (stuivers)", "10, 20, 30 e 40 soldos — existência controversa"],
+      "categoria": "obsidional",
+      "familia": "Brasil holandês",
+      "autoridade": "Companhia das Índias Ocidentais (GWC/WIC)",
+      "origem": { "pais": "Brasil holandês", "casas_da_moeda": ["Recife"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1654, "fim": 1654, "texto": "1654" },
+      "situacao_legal": "Moeda de emergência nos últimos meses do domínio holandês (capitulação do Recife em 26/01/1654).",
+      "tecnico": { "metal": "Prata", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Disco quadrado marcado a punção", "observacao": "" },
+      "anverso": "Monograma GWC e valor XII.",
+      "reverso": "ANNO BRASIL 1654.",
+      "historia": "Cunhada no Recife sitiado pouco antes da rendição. Valores decimais (10, 20, 30, 40 soldos) aparecem na literatura mas sua autenticidade é discutida, pois os demais valores obsidionais são duodecimais.",
+      "datas": [
+        { "ano": 1654, "ano_texto": "1654", "letra_monetaria": null, "valores": ["XII"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Última emissão do Brasil holandês; rendição do Recife em janeiro de 1654.", "raridade": "Extremamente rara" }
+      ],
+      "variantes": [
+        { "id": "col-obs-prata-decimais", "tipo_anomalia": "outro", "titulo": "Valores decimais (10/20/30/40 soldos)", "descricao_tecnica": "Citados em parte da literatura; considerados duvidosos. Qualquer exemplar exige perícia e procedência documentada.", "anos": ["1654"], "raridade": "Não confirmada", "dica_foto": "Ambas as faces e documentação de procedência.", "confianca": "baixa" },
+        { "id": "col-obs-prata-falsas", "tipo_anomalia": "falsificacao_moderna", "titulo": "Falsificações modernas", "descricao_tecnica": "Mesmos indícios das obsidionais de ouro (fundição, punções macios).", "anos": [], "raridade": null, "dica_foto": "Bordos e peso.", "confianca": "alta" }
+      ],
+      "referencias": ["rev-marinha-obsidionais", "lmb"],
+      "confianca": "media",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "col-prov-ouro-1695",
+      "titulo": "Moedas provinciais de ouro de D. Pedro II (4000, 2000, 1000 réis) — Bahia, Rio, Pernambuco",
+      "denominacoes": ["4000 réis", "2000 réis", "1000 réis"],
+      "categoria": "moeda_provincial",
+      "familia": "Primeiras cunhagens régias no Brasil",
+      "autoridade": "D. Pedro II de Portugal",
+      "origem": { "pais": "Brasil (América portuguesa)", "casas_da_moeda": ["Bahia (Salvador)", "Rio de Janeiro", "Pernambuco (Recife)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1695, "fim": 1702, "texto": "1695–1702 (casa itinerante)" },
+      "situacao_legal": "Moeda provincial, de curso exclusivo na colônia, com valor nominal superior ao das peças do Reino de mesmo peso para evitar a evasão para Portugal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Balancim", "observacao": "Pesos legais por valor a conferir (não preenchidos)." },
+      "anverso": "Armas coroadas de Portugal, valor e legenda PETRVS II D G REX PORTVGALIAE.",
+      "reverso": "Cruz da Ordem de Cristo com legenda; data. Letra monetária a partir das emissões fora da Bahia.",
+      "historia": "Em 1694 D. Pedro II mandou criar a Casa da Moeda da Bahia, que começou a lavrar em 1695 refundindo moeda estrangeira e portuguesa. A casa foi transferida para o Rio de Janeiro (1698) e para Pernambuco (1700), retornando ao Rio em 1702.",
+      "datas": [
+        { "ano": 1695, "ano_texto": "1695", "letra_monetaria": "sem letra (Bahia)", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiras moedas régias de ouro cunhadas no Brasil.", "raridade": "Rara" },
+        { "ano": null, "ano_texto": "1696–1698", "letra_monetaria": "sem letra (Bahia)", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1698: a casa é transferida para o Rio de Janeiro.", "raridade": "Rara" },
+        { "ano": null, "ano_texto": "1699–1700", "letra_monetaria": "R (Rio de Janeiro)", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Combinação ano/letra a conferir.", "raridade": "Rara" },
+        { "ano": null, "ano_texto": "1700–1702", "letra_monetaria": "P (Pernambuco)", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Única passagem da casa da moeda por Pernambuco.", "raridade": "Muito rara" }
+      ],
+      "variantes": [
+        { "id": "col-prov-ouro-1695-data-emendada", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Cunhos reaproveitados com algarismo final regravado, típicos das casas itinerantes.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" }
+      ],
+      "referencias": ["bcb-museu", "bentes", "lmb", "numista"],
+      "confianca": "media",
+      "notas_pesquisa": "Faixas de anos por casa são as correntes na literatura; confirmar cada combinação valor/ano/letra no Bentes."
+    },
+    {
+      "id": "col-prov-prata-1695",
+      "titulo": "Série das patacas — prata provincial de D. Pedro II (640 a 20 réis)",
+      "denominacoes": ["640 réis (2 patacas)", "320 réis (pataca)", "160 réis (meia pataca)", "80 réis (4 vinténs)", "40 réis (2 vinténs)", "20 réis (vintém)"],
+      "categoria": "moeda_provincial",
+      "familia": "Primeiras cunhagens régias no Brasil",
+      "autoridade": "D. Pedro II de Portugal",
+      "origem": { "pais": "Brasil (América portuguesa)", "casas_da_moeda": ["Bahia", "Rio de Janeiro", "Pernambuco"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1695, "fim": 1702, "texto": "1695–1702" },
+      "situacao_legal": "Moeda provincial de curso na colônia.",
+      "tecnico": { "metal": "Prata", "teor": "11 dinheiros (≈ 916,7‰)", "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Balancim", "observacao": "Pesos por valor não preenchidos (a conferir)." },
+      "anverso": "Armas coroadas de Portugal entre o valor; legenda régia.",
+      "reverso": "Cruz da Ordem de Cristo dentro de quadrilóbulo; data.",
+      "historia": "Valores escolhidos para coincidir com as patacas espanholas revalidadas (320 réis), facilitando a conversão do meio circulante. Matéria-prima: patacas e moeda portuguesa recolhidas e refundidas.",
+      "datas": [
+        { "ano": 1695, "ano_texto": "1695", "letra_monetaria": "sem letra (Bahia)", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano da série; primeiras moedas régias de prata do Brasil.", "raridade": null },
+        { "ano": null, "ano_texto": "1696–1698", "letra_monetaria": "sem letra (Bahia)", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": null, "ano_texto": "1698–1700", "letra_monetaria": "R (Rio de Janeiro)", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Combinações ano/letra a conferir.", "raridade": null },
+        { "ano": null, "ano_texto": "1700–1702", "letra_monetaria": "P (Pernambuco)", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Numista registra 640 réis com letra P.", "raridade": "Escassa" }
+      ],
+      "variantes": [
+        { "id": "col-prov-prata-coroa-larga-estreita", "tipo_anomalia": "variante_de_desenho", "titulo": "Coroa larga × coroa estreita (640 e 320 réis, Bahia)", "descricao_tecnica": "Dois desenhos de coroa sobre as armas foram usados nos cunhos da Bahia; catálogos (e o Numista) os separam como variantes.", "anos": ["1695", "1696", "1697", "1698"], "raridade": null, "dica_foto": "Anverso centrado na coroa, de frente.", "confianca": "alta" },
+        { "id": "col-prov-prata-1698-emendada", "tipo_anomalia": "data_emendada", "titulo": "Data emendada em 1698", "descricao_tecnica": "640 réis com o último algarismo da data regravado sobre outro (data emendada registrada para 1698).", "anos": ["1698"], "raridade": "Escassa", "dica_foto": "Macro da data mostrando o algarismo subjacente.", "confianca": "media" }
+      ],
+      "referencias": ["bcb-museu", "bentes", "numista", "lmb"],
+      "confianca": "media",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "col-ouro-nacional-1703",
+      "titulo": "Ouro de padrão nacional/provincial de D. Pedro II e D. João V (1703–1726) — 4000, 2000, 1000 réis",
+      "denominacoes": ["4000 réis (moeda)", "2000 réis (meia moeda)", "1000 réis (quartinho)"],
+      "categoria": "moeda_nacional",
+      "familia": "Ouro do ciclo da mineração (pré-1727)",
+      "autoridade": "D. Pedro II (até 1706) e D. João V",
+      "origem": { "pais": "Brasil (América portuguesa)", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B, reaberta em 1714)", "Minas Gerais/Vila Rica (M, a partir de 1724)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1703, "fim": 1726, "texto": "c. 1703–1726" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Balancim", "observacao": "Padrões nacional e provincial coexistiram; detalhar por catálogo." },
+      "anverso": "Armas coroadas de Portugal; legenda régia.",
+      "reverso": "Cruz da Ordem de Cristo; data e letra monetária.",
+      "historia": "A descoberta do ouro nas Minas (década de 1690) inundou o Rio de Janeiro de metal. A casa do Rio passou a cunhar grande volume de moeda de ouro, parte dela remetida a Lisboa nas frotas.",
+      "datas": [
+        { "ano": null, "ano_texto": "1703–1726 (faixa)", "letra_monetaria": "R / B / M", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1706: morte de D. Pedro II, aclamação de D. João V. 1711: invasão francesa de Duguay-Trouin ao Rio. 1714: reabertura da Casa da Moeda da Bahia. 1724: abertura da Casa da Moeda de Vila Rica.", "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["bentes", "lmb"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Tipo agrupador: separar padrões (nacional × provincial) e desenhos conforme Bentes antes de usar como catálogo definitivo."
+    },
+    {
+      "id": "col-minas-dobrao",
+      "titulo": "Dobrão de 20.000 réis e meio dobrão de 10.000 réis — Vila Rica (M)",
+      "denominacoes": ["20.000 réis (dobrão)", "10.000 réis (meio dobrão)"],
+      "categoria": "moeda_nacional",
+      "familia": "Ouro do ciclo da mineração (pré-1727)",
+      "autoridade": "D. João V",
+      "origem": { "pais": "Brasil (Capitania de Minas Gerais)", "casas_da_moeda": ["Vila Rica (M)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1724, "fim": 1727, "texto": "1724–1727" },
+      "situacao_legal": "Curso legal; maior moeda de ouro em circulação no mundo à época, muito usada em grandes transações e remessas.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "20.000 réis", "peso_g": 53.78, "diametro_mm": null, "observacao": "Peso conforme catálogos (≈ 53,78 g)." }, { "valor": "10.000 réis", "peso_g": 26.89, "diametro_mm": null, "observacao": "Metade do dobrão." } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Armas coroadas de Portugal, valor (20000 / 10000) e legenda IOANNES V D G PORT ET ALG REX.",
+      "reverso": "Cruz da Ordem de Cristo com um M em cada quarto (marca de Vila Rica) e a data.",
+      "historia": "Cunhado na recém-aberta Casa da Moeda de Vila Rica com o ouro do quinto e das fundições. Ícone do auge do ciclo do ouro; substituído em 1727 pelo sistema de escudos (peça de 6.400 réis).",
+      "datas": [
+        { "ano": 1724, "ano_texto": "1724", "letra_monetaria": "M", "valores": ["20000", "10000"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Abertura da Casa da Moeda de Vila Rica; primeiro ano do dobrão.", "raridade": "Rara" },
+        { "ano": 1725, "ano_texto": "1725", "letra_monetaria": "M", "valores": ["20000", "10000"], "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": "Rara" },
+        { "ano": 1726, "ano_texto": "1726", "letra_monetaria": "M", "valores": ["20000", "10000"], "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": "Rara" },
+        { "ano": 1727, "ano_texto": "1727", "letra_monetaria": "M", "valores": ["20000", "10000"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Último ano: a lei de 1727 introduz o sistema de escudos com efígie do rei.", "raridade": "Rara" }
+      ],
+      "variantes": [
+        { "id": "col-minas-dobrao-falsos", "tipo_anomalia": "falsificacao_moderna", "titulo": "Falsificações modernas", "descricao_tecnica": "Peça muito falsificada (fundição e cunhos transferidos). Checar peso (≈ 53,8 g), serrilha e nitidez dos quatro M.", "anos": ["1724", "1725", "1726", "1727"], "raridade": null, "dica_foto": "Reverso com os quatro M, borda e balança.", "confianca": "alta" }
+      ],
+      "referencias": ["bentes", "lmb", "km", "leiloes"],
+      "confianca": "alta",
+      "notas_pesquisa": "Um site de identificação cita 109.510 exemplares de 10.000 réis para 1724–1727 somados; número não confirmado em catálogo e por isso não lançado em 'tiragem'."
+    },
+    {
+      "id": "col-minas-dobra-12800",
+      "titulo": "Dobra de oito escudos — 12.800 réis (Vila Rica)",
+      "denominacoes": ["12.800 réis (dobra de 8 escudos)"],
+      "categoria": "moeda_nacional",
+      "familia": "Sistema de escudos (1727+)",
+      "autoridade": "D. João V",
+      "origem": { "pais": "Brasil (Minas Gerais)", "casas_da_moeda": ["Vila Rica (M)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1727, "fim": 1733, "texto": "1727–c.1733 (a conferir)" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "12.800 réis", "peso_g": 28.68, "diametro_mm": null, "observacao": "Padrão legal: 8 oitavas (dobro da peça de 6.400 réis)." } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Busto laureado de D. João V à direita.",
+      "reverso": "Armas coroadas de Portugal; letra M.",
+      "historia": "Maior valor do sistema de escudos de 1727, cunhado apenas em Minas.",
+      "datas": [
+        { "ano": null, "ano_texto": "1727–1733 (faixa; anos a conferir)", "letra_monetaria": "M", "tiragem": "Desconhecida / Não documentada", "nota_historica": "A Casa da Moeda de Vila Rica funcionou até meados da década de 1730.", "raridade": "Muito rara" }
+      ],
+      "variantes": [],
+      "referencias": ["bentes", "lmb"],
+      "confianca": "media",
+      "notas_pesquisa": "Anos exatos e encerramento da casa de Vila Rica (1734/1735) a conferir."
+    },
+    {
+      "id": "col-escudos-joao5",
+      "titulo": "Sistema de escudos de D. João V — peça (6.400 réis) e frações ('joaninas')",
+      "denominacoes": ["6.400 réis (peça / dobra de 4 escudos)", "3.200 réis (meia peça)", "1.600 réis (escudo)", "800 réis (meio escudo)", "400 réis (cruzadinho)"],
+      "categoria": "moeda_nacional",
+      "familia": "Sistema de escudos (1727+)",
+      "autoridade": "D. João V",
+      "origem": { "pais": "Brasil (América portuguesa)", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)", "Vila Rica (M)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1727, "fim": 1750, "texto": "1727–1750" },
+      "situacao_legal": "Curso legal no Brasil e em Portugal; circulou internacionalmente (a 'joe' das colônias britânicas).",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "6.400 réis", "peso_g": 14.34, "diametro_mm": null, "observacao": "4 oitavas de ouro." }, { "valor": "3.200 réis", "peso_g": 7.17, "diametro_mm": null, "observacao": "2 oitavas." }, { "valor": "1.600 réis", "peso_g": 3.59, "diametro_mm": null, "observacao": "1 oitava." }, { "valor": "800 réis", "peso_g": 1.79, "diametro_mm": null, "observacao": "1/2 oitava." }, { "valor": "400 réis", "peso_g": 0.9, "diametro_mm": null, "observacao": "1/4 oitava." } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "Diâmetros variam por casa e cunho; não informados." },
+      "anverso": "Busto laureado de D. João V à direita (as frações menores trazem desenhos simplificados); legenda IOANNES V D G PORT ET ALG REX.",
+      "reverso": "Armas coroadas de Portugal; data e letra monetária.",
+      "historia": "A lei de 1727 substituiu dobrões e moedas pelo sistema de escudos com efígie real. A peça de 6.400 réis foi a moeda de ouro mais característica do Brasil por mais de um século.",
+      "datas": [
+        { "ano": 1727, "ano_texto": "1727", "letra_monetaria": "R / B / M", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano do sistema de escudos.", "raridade": null },
+        { "ano": null, "ano_texto": "1728–1734 (faixa)", "letra_monetaria": "R / B / M", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Letra M até o fechamento da Casa de Vila Rica (meados da década de 1730).", "raridade": null },
+        { "ano": null, "ano_texto": "1735–1749 (faixa)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Combinações valor/ano/casa a conferir.", "raridade": null },
+        { "ano": 1750, "ano_texto": "1750", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Morte de D. João V (31/07/1750); último ano do tipo.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-escudos-joao5-datas-emendadas", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Cunhos de reverso reaproveitados com o algarismo final regravado. Registradas em vários anos (ver Bentes para a lista).", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" },
+        { "id": "col-escudos-joao5-bustos", "tipo_anomalia": "variante_de_desenho", "titulo": "Variações de busto e de legenda", "descricao_tecnica": "Diferentes gravadores produziram bustos distintos; pontuação e abreviações da legenda variam.", "anos": [], "raridade": null, "dica_foto": "Anverso de frente, sem reflexo.", "confianca": "media" }
+      ],
+      "referencias": ["bentes", "lmb", "km"],
+      "confianca": "alta",
+      "notas_pesquisa": "Peso derivado do padrão legal (oitava = 3,586 g)."
+    },
+    {
+      "id": "col-escudos-jose1",
+      "titulo": "Sistema de escudos de D. José I — peça e frações",
+      "denominacoes": ["6.400 réis", "3.200 réis", "1.600 réis", "800 réis", "400 réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Sistema de escudos (1727+)",
+      "autoridade": "D. José I",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1750, "fim": 1777, "texto": "1750–1777" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "6.400 réis", "peso_g": 14.34, "diametro_mm": null, "observacao": "Padrão legal inalterado." } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Busto de D. José I à direita; IOSEPHUS I D G PORT ET ALG REX.",
+      "reverso": "Armas coroadas; data e letra.",
+      "historia": "Era pombalina: declínio da produção aurífera, criação das companhias de comércio e transferência da capital de Salvador para o Rio de Janeiro (1763).",
+      "datas": [
+        { "ano": 1750, "ano_texto": "1750", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Aclamação de D. José I.", "raridade": null },
+        { "ano": null, "ano_texto": "1751–1776 (faixa)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1763: capital transferida para o Rio de Janeiro.", "raridade": null },
+        { "ano": 1777, "ano_texto": "1777", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Morte de D. José I (24/02/1777).", "raridade": "Escassa" }
+      ],
+      "variantes": [
+        { "id": "col-escudos-jose1-datas-emendadas", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Algarismo regravado no cunho do reverso.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" }
+      ],
+      "referencias": ["bentes", "lmb", "km"],
+      "confianca": "alta",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "col-escudos-maria-pedro3",
+      "titulo": "Sistema de escudos de D. Maria I e D. Pedro III (bustos conjugados)",
+      "denominacoes": ["6.400 réis", "3.200 réis", "1.600 réis", "800 réis", "400 réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Sistema de escudos (1727+)",
+      "autoridade": "D. Maria I e D. Pedro III",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1777, "fim": 1786, "texto": "1777–1786" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "6.400 réis", "peso_g": 14.34, "diametro_mm": null, "observacao": "" } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Bustos conjugados (frente a frente) de D. Maria I e D. Pedro III; MARIA I ET PETRUS III D G PORT ET ALG REGES.",
+      "reverso": "Armas coroadas; data e letra.",
+      "historia": "Reinado conjunto até a morte de D. Pedro III (1786). Período da Inconfidência Mineira em gestação.",
+      "datas": [
+        { "ano": 1777, "ano_texto": "1777", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Início do reinado.", "raridade": null },
+        { "ano": null, "ano_texto": "1778–1785 (faixa)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": 1786, "ano_texto": "1786", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Morte de D. Pedro III (25/05/1786); fim dos bustos conjugados.", "raridade": "Escassa" }
+      ],
+      "variantes": [],
+      "referencias": ["bentes", "lmb", "km"],
+      "confianca": "alta",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "col-escudos-maria1-viuva",
+      "titulo": "Sistema de escudos de D. Maria I só (busto com véu de viúva e, depois, com toucado)",
+      "denominacoes": ["6.400 réis", "3.200 réis", "1.600 réis", "800 réis", "400 réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Sistema de escudos (1727+)",
+      "autoridade": "D. Maria I",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1786, "fim": 1805, "texto": "1786–1805" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "6.400 réis", "peso_g": 14.34, "diametro_mm": null, "observacao": "" } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "Os dois bustos poderiam formar Tipos separados; mantidos juntos aqui com a distinção registrada como variante, porque o ano exato da troca deve ser conferido." },
+      "anverso": "Busto de D. Maria I à direita, com véu de viúva (primeira fase) ou com toucado/penteado alto (segunda fase); MARIA I D G PORT ET ALG REGINA.",
+      "reverso": "Armas coroadas; data e letra.",
+      "historia": "Inconfidência Mineira (1789) e execução de Tiradentes (1792). Em 1792 D. João assume o governo pela incapacidade da rainha, mas as moedas mantêm o busto dela até 1805.",
+      "datas": [
+        { "ano": 1786, "ano_texto": "1786", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano do busto de viúva.", "raridade": null },
+        { "ano": null, "ano_texto": "1787–1804 (faixa)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1789: Inconfidência Mineira. 1792: regência de fato de D. João.", "raridade": null },
+        { "ano": 1805, "ano_texto": "1805", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Último ano com busto da rainha; passa-se ao busto do Príncipe Regente.", "raridade": "Escassa" }
+      ],
+      "variantes": [
+        { "id": "col-escudos-maria1-veu", "tipo_anomalia": "variante_de_desenho", "titulo": "Busto com véu de viúva", "descricao_tecnica": "Primeira fase do reinado solo: cabeça coberta por véu.", "anos": [], "raridade": null, "dica_foto": "Anverso de frente.", "confianca": "alta" },
+        { "id": "col-escudos-maria1-toucado", "tipo_anomalia": "variante_de_desenho", "titulo": "Busto com toucado (penteado alto)", "descricao_tecnica": "Segunda fase: véu substituído por toucado com joias.", "anos": [], "raridade": null, "dica_foto": "Anverso de frente.", "confianca": "alta" }
+      ],
+      "referencias": ["bentes", "lmb", "km"],
+      "confianca": "alta",
+      "notas_pesquisa": "Ano de transição véu → toucado a conferir (por volta de 1789/1790)."
+    },
+    {
+      "id": "col-escudos-pr-joao",
+      "titulo": "Sistema de escudos do Príncipe Regente D. João — peça e frações",
+      "denominacoes": ["6.400 réis", "4.000 réis", "3.200 réis", "1.600 réis (raro)", "800 réis (raro)"],
+      "categoria": "moeda_nacional",
+      "familia": "Sistema de escudos (1727+)",
+      "autoridade": "D. João, Príncipe Regente",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1805, "fim": 1815, "texto": "1805–1815 neste pacote (o tipo prossegue até 1817)" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "6.400 réis", "peso_g": 14.34, "diametro_mm": null, "observacao": "" } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "Existência e anos das frações menores a conferir." },
+      "anverso": "Busto do Príncipe Regente à direita; JOANNES D G PORT ET ALG P REGENS.",
+      "reverso": "Armas coroadas; data e letra.",
+      "historia": "Vinda da Corte para o Brasil (1808), abertura dos portos e criação do Banco do Brasil (1808). Em 16/12/1815 o Brasil é elevado a Reino Unido — fim deste pacote.",
+      "datas": [
+        { "ano": 1805, "ano_texto": "1805", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano com busto do Príncipe Regente.", "raridade": null },
+        { "ano": null, "ano_texto": "1806–1807", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Nov. 1807: a Família Real deixa Lisboa.", "raridade": null },
+        { "ano": 1808, "ano_texto": "1808", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Chegada da Corte (jan./mar. 1808); criação do Banco do Brasil (12/10/1808).", "raridade": null },
+        { "ano": null, "ano_texto": "1809–1815", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1815: elevação a Reino Unido de Portugal, Brasil e Algarves.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-escudos-pr-datas-emendadas", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Algarismo regravado no cunho.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" }
+      ],
+      "referencias": ["bentes", "lmb", "km"],
+      "confianca": "media",
+      "notas_pesquisa": "A peça de 4.000 réis do PR (padrão provincial) é citada na literatura; confirmar anos."
+    },
+    {
+      "id": "col-prata-sec18",
+      "titulo": "Prata colonial de 640 a 20 réis (D. João V a Príncipe Regente) — Rio, Bahia e Lisboa para o Brasil",
+      "denominacoes": ["640 réis", "320 réis", "160 réis", "80 réis", "40 réis", "20 réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Prata colonial do século XVIII",
+      "autoridade": "D. João V, D. José I, D. Maria I (com e sem D. Pedro III) e D. João Príncipe Regente",
+      "origem": { "pais": "Brasil / Portugal (para o Brasil)", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)", "Lisboa (sem letra, para o Brasil)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1702, "fim": 1815, "texto": "c. 1702–1815" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Prata", "teor": "11 dinheiros (≈ 916,7‰)", "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Balancim", "observacao": "Pesos por valor não preenchidos." },
+      "anverso": "Armas coroadas de Portugal com valor em numerais; legenda do monarca.",
+      "reverso": "Cruz da Ordem de Cristo (ou esfera armilar em algumas séries) com legenda; data.",
+      "historia": "Mantém os valores da série das patacas de 1695. Produção de prata menor que a de ouro, sempre dependente da prata hispano-americana obtida no comércio platino.",
+      "datas": [
+        { "ano": null, "ano_texto": "D. João V (1706–1750)", "letra_monetaria": "R / B / sem letra", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": null, "ano_texto": "D. José I (1750–1777)", "letra_monetaria": "R / B / sem letra", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": null, "ano_texto": "D. Maria I e D. Pedro III / D. Maria I (1777–1805)", "letra_monetaria": "R / B / sem letra", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": null, "ano_texto": "Príncipe Regente (1799–1815)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "A partir de 1810, o recunho de 960 réis domina a produção de prata.", "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["bentes", "lmb", "km"],
+      "confianca": "baixa",
+      "notas_pesquisa": "TIPO AGRUPADOR PROVISÓRIO: deve ser desmembrado por reinado e desenho conforme Bentes (a regra de um Tipo por desenho foi relaxada aqui por falta de confirmação de cada desenho)."
+    },
+    {
+      "id": "col-prata-minas-600",
+      "titulo": "Prata para as Minas — 600, 300, 150 e 75 réis",
+      "denominacoes": ["600 réis", "300 réis", "150 réis", "75 réis"],
+      "categoria": "moeda_provincial",
+      "familia": "Moedas para a região mineradora",
+      "autoridade": "D. José I (continua em reinados seguintes — a conferir)",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Lisboa (para o Brasil) — a conferir"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1752, "fim": null, "texto": "A partir de 1752 (anos a conferir)" },
+      "situacao_legal": "Moeda destinada à região das Minas, onde os preços eram fixados em ouro (1.200 réis por oitava de ouro em pó ≈ 3,586 g).",
+      "tecnico": { "metal": "Prata", "teor": "11 dinheiros (≈ 916,7‰)", "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Armas coroadas e valor.",
+      "reverso": "Cruz da Ordem de Cristo ou esfera armilar com legenda; data.",
+      "historia": "Valores calculados para fracionar a oitava de ouro (1.200 réis): 600 = meia oitava, 300 = quarto etc., facilitando o troco na economia mineradora, onde circulava ouro em pó.",
+      "datas": [
+        { "ano": 1752, "ano_texto": "1752", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano desta série (a conferir).", "raridade": null },
+        { "ano": null, "ano_texto": "1753 em diante (faixa a conferir)", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["moedasdobrasil", "bentes"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Fonte online confirma os valores e a lógica da oitava de ouro; datas e casas exigem conferência."
+    },
+    {
+      "id": "col-car-minas-960-1808",
+      "titulo": "Carimbo de Minas Gerais — 960 réis sobre 8 reales (1808)",
+      "denominacoes": ["960 réis (sobre 8 reales)"],
+      "categoria": "contramarca_carimbo",
+      "familia": "Carimbos do Príncipe Regente",
+      "autoridade": "D. João, Príncipe Regente",
+      "origem": { "pais": "Brasil (Capitania de Minas Gerais)", "casas_da_moeda": ["Casas de Fundição/Intendências de Minas Gerais"], "estrangeira": false, "base_hospedeira": "8 reales hispano-americanos (México, Potosí, Lima, Santiago etc.)" },
+      "periodo_emissao": { "inicio": 1808, "fim": 1808, "texto": "1808 (sem data no carimbo)" },
+      "situacao_legal": "Revalidação regional: 8 reales passavam a correr por 960 réis em Minas.",
+      "tecnico": { "metal": "Prata (moeda hospedeira)", "teor": "o da moeda hospedeira (≈ 896–917‰ conforme a origem)", "especificacoes_por_valor": [], "borda": "a da moeda hospedeira", "tecnica_fabrico": "Punção a frio", "observacao": "Fontes divergem sobre a descrição exata dos punções (armas coroadas em escudete; marca de valor 960). Conferir no LMB." },
+      "anverso": "Punção com as armas portuguesas coroadas (escudete) e punção de valor, sobre o anverso do 8 reales.",
+      "reverso": "Moeda hospedeira.",
+      "historia": "Com a chegada da Corte e a falta de troco, Minas Gerais passou a carimbar os 8 reales que entravam na capitania, antecipando a solução nacional do recunho (1810).",
+      "datas": [
+        { "ano": 1808, "ano_texto": "1808 (sem data)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Ano da transferência da Corte para o Brasil.", "raridade": "Escassa" }
+      ],
+      "variantes": [
+        { "id": "col-car-minas-hospedeiros", "tipo_anomalia": "contramarca_carimbo", "titulo": "Por moeda hospedeira (México, Potosí, Lima, Santiago)", "descricao_tecnica": "O carimbo é o mesmo, mas a peça base muda. Colecionadores separam por casa/ano do 8 reales (catálogos: KM 240/242; LMB 442/452 conforme leilões).", "anos": [], "raridade": null, "dica_foto": "Anverso com carimbo + reverso mostrando casa e data da hospedeira.", "confianca": "alta" },
+        { "id": "col-car-minas-falso", "tipo_anomalia": "falsificacao_moderna", "titulo": "Carimbos falsos aplicados em reales autênticos", "descricao_tecnica": "Punções modernos sobre 8 reales autênticos. Comparar com exemplares certificados.", "anos": [], "raridade": null, "dica_foto": "Macro do punção.", "confianca": "alta" }
+      ],
+      "referencias": ["leiloes", "km", "lmb", "numista"],
+      "confianca": "media",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "col-960-recunho-pr",
+      "titulo": "960 réis recunhado sobre 8 reales — Príncipe Regente ('patacão')",
+      "denominacoes": ["960 réis"],
+      "categoria": "recunho",
+      "familia": "Recunhos do Príncipe Regente",
+      "autoridade": "D. João, Príncipe Regente",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)", "Minas Gerais (M) — a conferir"], "estrangeira": false, "base_hospedeira": "8 reales hispano-americanos (sobretudo de busto e colunários) e outras moedas de tamanho equivalente" },
+      "periodo_emissao": { "inicio": 1810, "fim": 1815, "texto": "1810–1815 neste pacote (prossegue com D. João VI até 1818+)" },
+      "situacao_legal": "Curso legal. O 8 reales, comprado a cerca de 750–800 réis, era devolvido como 960 réis, gerando lucro para a Fazenda Real.",
+      "tecnico": { "metal": "Prata", "teor": "o da moeda hospedeira (≈ 896–917‰)", "especificacoes_por_valor": [ { "valor": "960 réis", "peso_g": null, "diametro_mm": null, "observacao": "Peso e diâmetro herdados da peça base (≈ 27 g / ≈ 40 mm); por isso não fixados." } ], "borda": "Nova serrilha ou herdada da hospedeira", "tecnica_fabrico": "Recunho em balancim sobre moeda estrangeira (sem refundição)", "observacao": "" },
+      "anverso": "Armas coroadas do Reino de Portugal entre o valor 960; legenda JOANNES D G PORT P REGENS ET BRAS D.",
+      "reverso": "Cruz da Ordem de Cristo sobre esfera armilar; data e letra monetária.",
+      "historia": "Solução nacional para o problema do troco após 1808: em vez de refundir, a casa da moeda recunhava diretamente os 8 reales. Resíduos do desenho original (datas, bustos, colunas) são frequentes e muito estudados.",
+      "datas": [
+        { "ano": 1810, "ano_texto": "1810", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano do recunho de 960 réis.", "raridade": null },
+        { "ano": null, "ano_texto": "1811–1814", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": 1815, "ano_texto": "1815", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Elevação a Reino Unido (16/12/1815); a legenda muda nas emissões de D. João VI (1818+).", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-960-subtipo-visivel", "tipo_anomalia": "recunho", "titulo": "Subtipo visível (data/legenda/busto da hospedeira)", "descricao_tecnica": "O recunho não apagou totalmente o 8 reales: aparecem partes do busto de Carlos IV, das colunas, ou da data espanhola. Exemplares com data da hospedeira legível são muito procurados.", "anos": ["1810", "1811", "1812", "1813", "1814", "1815"], "raridade": "Comum a escassa conforme legibilidade", "dica_foto": "Luz rasante sobre a área com o desenho antigo, indicando o que se lê.", "confianca": "alta" },
+        { "id": "col-960-sobre-colunario", "tipo_anomalia": "recunho", "titulo": "Recunho sobre colunário", "descricao_tecnica": "Hospedeira identificável como 8 reales colunário (1732–1772) por restos de colunas/hemisférios ou da borda de ramagem.", "anos": [], "raridade": "Escassa", "dica_foto": "Borda e restos de desenho.", "confianca": "alta" },
+        { "id": "col-960-hospedeira-nao-espanhola", "tipo_anomalia": "recunho", "titulo": "Hospedeira de outro país", "descricao_tecnica": "Leilões registram recunhos sobre moedas de prata de outras origens com módulo semelhante. Cada caso exige identificação positiva do subtipo.", "anos": [], "raridade": "Rara", "dica_foto": "Todos os traços do desenho subjacente.", "confianca": "baixa" },
+        { "id": "col-960-eixo-girado", "tipo_anomalia": "eixo_girado", "titulo": "Cunhos rodados", "descricao_tecnica": "Anverso e reverso desalinhados (eixo diferente do padrão).", "anos": [], "raridade": null, "dica_foto": "Foto das duas faces com orientação indicada.", "confianca": "media" },
+        { "id": "col-960-datas-emendadas", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Algarismo final regravado em cunhos de reverso.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" }
+      ],
+      "referencias": ["bentes", "lmb", "km", "leiloes"],
+      "confianca": "alta",
+      "notas_pesquisa": "Participação da casa de Minas (M) nos recunhos até 1815 a conferir."
+    },
+    {
+      "id": "col-cobre-joao5-lisboa",
+      "titulo": "Cobre para o Brasil de D. João V — X e XX réis (Lisboa)",
+      "denominacoes": ["XX réis", "X réis", "V réis (a conferir)"],
+      "categoria": "moeda_nacional",
+      "familia": "Cobre colonial",
+      "autoridade": "D. João V",
+      "origem": { "pais": "Portugal (para o Brasil)", "casas_da_moeda": ["Lisboa"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1715, "fim": 1749, "texto": "c. 1715–1749" },
+      "situacao_legal": "Moeda de troco de curso no Brasil.",
+      "tecnico": { "metal": "Cobre", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Armas coroadas e valor em algarismos romanos.",
+      "reverso": "Esfera armilar com legenda PECVNIA TOTVM CIRCVMIT ORBEM e data.",
+      "historia": "Estudo português indica 1715 como início das moedas de cobre feitas especificamente para o Brasil, em Lisboa. A esfera armilar (emblema do Brasil desde D. Manuel) marca as emissões coloniais.",
+      "datas": [
+        { "ano": null, "ano_texto": "1715–1728 (faixa a conferir)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "1715: primeiras moedas de cobre específicas para o Brasil.", "raridade": null },
+        { "ano": 1729, "ano_texto": "1729", "letra_monetaria": null, "valores": ["XX"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Ano confirmado em catálogos para o XX réis.", "raridade": null },
+        { "ano": null, "ano_texto": "1730–1749 (faixa a conferir)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-cobre-joao5-coroa-alta-baixa", "tipo_anomalia": "variante_de_desenho", "titulo": "Coroa alta × coroa baixa (XX réis)", "descricao_tecnica": "Duas alturas de coroa sobre o escudo registradas na literatura.", "anos": [], "raridade": null, "dica_foto": "Anverso de frente.", "confianca": "media" },
+        { "id": "col-cobre-joao5-legenda", "tipo_anomalia": "variante_de_legenda", "titulo": "Variações de legenda e contagem de pérolas", "descricao_tecnica": "Catálogos distinguem variantes por pontuação, número de pérolas na coroa e forma da legenda (ex.: PECUNIA … CIRCUMIT).", "anos": [], "raridade": null, "dica_foto": "Macro da legenda e da coroa.", "confianca": "media" }
+      ],
+      "referencias": ["numista", "bentes"],
+      "confianca": "media",
+      "notas_pesquisa": "Lista anual exata e existência do V réis a conferir."
+    },
+    {
+      "id": "col-cobre-minas-1722",
+      "titulo": "Cobre para Minas Gerais — XL e XX réis 'AES VSIBVS APTIVS AVRO' (1722)",
+      "denominacoes": ["XL réis", "XX réis"],
+      "categoria": "moeda_provincial",
+      "familia": "Cobre colonial",
+      "autoridade": "D. João V",
+      "origem": { "pais": "Portugal (para Minas Gerais)", "casas_da_moeda": ["Lisboa"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1722, "fim": 1722, "texto": "1722 (outros anos a conferir)" },
+      "situacao_legal": "Moeda de cobre de curso na Capitania de Minas Gerais.",
+      "tecnico": { "metal": "Cobre", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Balancim", "observacao": "Valor facial alto em relação ao peso, por ser moeda para região onde circulava ouro." },
+      "anverso": "Armas coroadas (coroa de quatro arcos) e valor.",
+      "reverso": "Legenda AES VSIBVS APTIVS AVRO ('o cobre é mais útil que o ouro para o uso') e data.",
+      "historia": "Feita em Lisboa para dar troco miúdo à região mineradora, onde o ouro em pó era o meio de pagamento corrente.",
+      "datas": [
+        { "ano": 1722, "ano_texto": "1722", "letra_monetaria": null, "valores": ["XL", "XX"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Emissão específica para Minas Gerais.", "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["numista", "bentes"],
+      "confianca": "media",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "col-cobre-jose-maria",
+      "titulo": "Cobre para o Brasil de D. José I e D. Maria I — XL, XX, X e V réis",
+      "denominacoes": ["XL réis", "XX réis", "X réis", "V réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Cobre colonial",
+      "autoridade": "D. José I e D. Maria I",
+      "origem": { "pais": "Portugal / Brasil", "casas_da_moeda": ["Lisboa", "Rio de Janeiro (R) — a conferir", "Bahia (B) — a conferir"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1751, "fim": 1799, "texto": "c. 1751–1799" },
+      "situacao_legal": "Moeda de troco.",
+      "tecnico": { "metal": "Cobre", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Armas coroadas e valor; legenda com títulos (inclui 'ET D GUINEAE' em algumas emissões).",
+      "reverso": "Esfera armilar com PECVNIA TOTVM CIRCVMIT ORBEM e data.",
+      "historia": "Continuação do cobre colonial com esfera armilar.",
+      "datas": [
+        { "ano": null, "ano_texto": "1751–1752", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Catálogos registram XX e X réis nestes anos.", "raridade": null },
+        { "ano": 1753, "ano_texto": "1753", "letra_monetaria": null, "valores": ["XX"], "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": null, "ano_texto": "1754–1799 (faixa a conferir)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-cobre-jose-maria-legenda", "tipo_anomalia": "variante_de_legenda", "titulo": "Variações de legenda", "descricao_tecnica": "Pontuação, quebras de legenda e forma das letras variam entre cunhos.", "anos": [], "raridade": null, "dica_foto": "Legenda completa.", "confianca": "media" }
+      ],
+      "referencias": ["numista", "bentes"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Desmembrar por reinado/desenho conforme catálogo."
+    },
+    {
+      "id": "col-cobre-pr-joao",
+      "titulo": "Cobre do Príncipe Regente — XL, XX e X réis (Rio e Bahia)",
+      "denominacoes": ["XL réis", "XX réis", "X réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Cobre colonial",
+      "autoridade": "D. João, Príncipe Regente",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1799, "fim": 1815, "texto": "c. 1799–1815 neste pacote" },
+      "situacao_legal": "Moeda de troco.",
+      "tecnico": { "metal": "Cobre", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Valor em algarismos romanos em coroa de ramos, com legenda do Príncipe Regente.",
+      "reverso": "Armas coroadas sobre esfera armilar (desenho a conferir por emissão); data e letra.",
+      "historia": "Produção de cobre no próprio Brasil para atender à demanda de troco após 1808.",
+      "datas": [
+        { "ano": null, "ano_texto": "1799–1815 (faixa a conferir)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1809: moedas de cobre em circulação recebem carimbo de escudete dobrando o valor.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-cobre-pr-escudete", "tipo_anomalia": "contramarca_carimbo", "titulo": "Com carimbo de escudete (1809)", "descricao_tecnica": "Ver Tipo do carimbo de escudete sobre cobre.", "anos": ["1809"], "raridade": null, "dica_foto": "Carimbo.", "confianca": "alta" }
+      ],
+      "referencias": ["bentes", "lmb"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Desenho exato de anverso/reverso e anos devem ser conferidos."
+    },
+    {
+      "id": "col-car-escudete-cobre-1809",
+      "titulo": "Carimbo de escudete sobre cobre (1809) — dobro do valor",
+      "denominacoes": ["LXXX réis (sobre XL)", "XL réis (sobre XX)", "XX réis (sobre X)"],
+      "categoria": "contramarca_carimbo",
+      "familia": "Carimbos do Príncipe Regente",
+      "autoridade": "D. João, Príncipe Regente",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro", "Bahia", "outras repartições (a conferir)"], "estrangeira": false, "base_hospedeira": "Moedas de cobre coloniais de XL, XX e X réis" },
+      "periodo_emissao": { "inicio": 1809, "fim": 1809, "texto": "1809 (sem data no carimbo)" },
+      "situacao_legal": "Revalorização oficial do cobre em circulação (dobro do valor facial).",
+      "tecnico": { "metal": "Cobre (moeda hospedeira)", "teor": null, "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Punção em forma de escudete com as armas portuguesas", "observacao": "" },
+      "anverso": "Escudete com as quinas aplicado sobre a moeda de cobre.",
+      "reverso": "Moeda hospedeira.",
+      "historia": "Medida fiscal da Corte recém-instalada: dobrar o valor do cobre em circulação gerou receita imediata para a Fazenda Real.",
+      "datas": [
+        { "ano": 1809, "ano_texto": "1809 (sem data)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Ano seguinte à chegada da Corte; necessidade urgente de receita.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "col-car-escudete-cobre-duplo", "tipo_anomalia": "carimbo_duplo", "titulo": "Escudete duplo", "descricao_tecnica": "Carimbo batido duas vezes ou dois carimbos na mesma peça.", "anos": [], "raridade": "Escassa", "dica_foto": "Macro do carimbo.", "confianca": "media" },
+        { "id": "col-car-escudete-cobre-invertido", "tipo_anomalia": "carimbo_invertido", "titulo": "Escudete invertido/girado", "descricao_tecnica": "Punção aplicado de cabeça para baixo em relação ao desenho da moeda.", "anos": [], "raridade": null, "dica_foto": "Face inteira mostrando a orientação.", "confianca": "media" },
+        { "id": "col-car-escudete-cobre-hospedeira-estrangeira", "tipo_anomalia": "contramarca_carimbo", "titulo": "Escudete sobre cobre português/de outra série", "descricao_tecnica": "Registros de escudete aplicado sobre cobre não destinado originalmente ao Brasil. Exige confirmação.", "anos": [], "raridade": "Rara", "dica_foto": "As duas faces.", "confianca": "baixa" }
+      ],
+      "referencias": ["bentes", "lmb", "prober"],
+      "confianca": "media",
+      "notas_pesquisa": "Quais repartições aplicaram o escudete e se houve valores adicionais devem ser conferidos."
+    }
+  ]
+}

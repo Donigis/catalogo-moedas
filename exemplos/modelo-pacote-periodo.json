@@ -1,0 +1,83 @@
+{
+  "formato": "catalogo-numismatico-br/pacote-periodo",
+  "versao_schema": "1.0.0",
+  "versao_pacote": "0.0.1",
+  "gerado_em": "2026-12-06",
+  "periodo": {
+    "id": "id-do-periodo",
+    "nome": "Nome do período (ex.: Império do Brasil 1822–1889)",
+    "inicio": 1822,
+    "fim": 1889,
+    "ordem": 2,
+    "descricao": "Resumo histórico do período."
+  },
+  "aviso_metodologico": "Explique aqui o que é incerto no pacote.",
+  "fontes": [
+    { "id": "fonte-1", "referencia": "Autor, Título, edição.", "tipo": "catalogo", "url": null }
+  ],
+  "tipos": [
+    {
+      "id": "id-do-tipo",
+      "titulo": "Nome legível do Tipo",
+      "denominacoes": ["Valor 1", "Valor 2"],
+      "categoria": "moeda_nacional",
+      "familia": "Série / família",
+      "autoridade": "Monarca, regente ou governo",
+      "origem": {
+        "pais": "Brasil",
+        "casas_da_moeda": ["Rio de Janeiro (R)"],
+        "estrangeira": false,
+        "base_hospedeira": null
+      },
+      "periodo_emissao": { "inicio": 1822, "fim": 1823, "texto": "1822–1823" },
+      "situacao_legal": "Curso legal / recolhida em…",
+      "tecnico": {
+        "metal": "Prata",
+        "teor": "917‰",
+        "especificacoes_por_valor": [
+          { "valor": "Valor 1", "peso_g": null, "diametro_mm": null, "observacao": "Use null quando o dado técnico não for confirmado." }
+        ],
+        "borda": null,
+        "tecnica_fabrico": null,
+        "observacao": ""
+      },
+      "anverso": "Descrição do anverso.",
+      "reverso": "Descrição do reverso.",
+      "historia": "Contexto histórico do Tipo.",
+      "datas": [
+        {
+          "ano": 1822,
+          "ano_texto": "1822",
+          "letra_monetaria": "R",
+          "valores": ["Valor 1"],
+          "tiragem": "Desconhecida / Não documentada",
+          "nota_historica": "Fato relevante deste ano (primeira emissão, recolhimento, troca de monarca…).",
+          "raridade": null
+        },
+        {
+          "ano": 1823,
+          "ano_texto": "1823",
+          "letra_monetaria": "R",
+          "tiragem": 125000,
+          "nota_historica": null,
+          "raridade": null
+        }
+      ],
+      "variantes": [
+        {
+          "id": "id-do-tipo-data-emendada-1823",
+          "tipo_anomalia": "data_emendada",
+          "titulo": "1823 sobre 1822",
+          "descricao_tecnica": "Explique tecnicamente o que aconteceu no cunho/disco.",
+          "anos": ["1823"],
+          "raridade": "Rara",
+          "dica_foto": "O que a foto precisa mostrar.",
+          "confianca": "media"
+        }
+      ],
+      "referencias": ["fonte-1"],
+      "confianca": "media",
+      "notas_pesquisa": "Pontos a conferir."
+    }
+  ]
+}

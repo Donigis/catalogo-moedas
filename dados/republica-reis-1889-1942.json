@@ -1,0 +1,7001 @@
+{
+ "formato": "catalogo-numismatico-br/pacote-periodo",
+ "versao_schema": "1.3.0",
+ "versao_pacote": "2026.12.08-1",
+ "gerado_em": "2026-12-08",
+ "periodo": {
+  "id": "republica-reis-1889-1942",
+  "nome": "República Velha e Era Vargas — Réis (1889–1942)",
+  "inicio": 1889,
+  "fim": 1942,
+  "ordem": 4,
+  "descricao": "As moedas em réis da República, da Proclamação (15/11/1889) até o Decreto-Lei n.º 4.791 (05/10/1942), que instituiu o cruzeiro."
+ },
+ "aviso_metodologico": "Peso, diâmetro, espessura, tiragem por ano e variantes conforme o catálogo do site Moedas do Brasil (que cita Tenor & Pellizzari, Caffarelli, Bentes, Amato, Prober e Vieira); números KM conferidos no World Coins Catalog. Tiragens de anos somados aparecem na nota, não como tiragem. Os tipos de 1913 (KM 512–514), 1924–1934 e a 1ª emissão de 1935 ainda estão sem especificações.",
+ "fontes": [
+  {
+   "id": "bentes",
+   "referencia": "BENTES, Rodrigo Maldonado. Moedas Brasileiras — Catálogo Bentes (edições sucessivas).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "lmb",
+   "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "km",
+   "referencia": "Standard Catalog of World Coins (Krause/KM) — Brasil.",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "bcb",
+   "referencia": "Banco Central do Brasil — Cédulas e Moedas.",
+   "tipo": "oficial",
+   "url": "https://www.bcb.gov.br/cedulasemoedas"
+  },
+  {
+   "id": "mdb",
+   "referencia": "Moedas do Brasil: História e Numismática — catálogo por série (s=15 a 26).",
+   "tipo": "base_online",
+   "url": "http://www.moedasdobrasil.com.br/series.asp"
+  },
+  {
+   "id": "wcc",
+   "referencia": "World Coins Catalog — Brasil (números KM).",
+   "tipo": "base_online",
+   "url": "https://www.worldcoinscatalog.com/brazil"
+  }
+ ],
+ "tipos_obsoletos": [
+  "rep-prata-1889",
+  "rep-cuproniquel-1901",
+  "rep-bronze-1889",
+  "rep-niquel-1936"
+ ],
+ "tipos": [
+  {
+   "id": "rep89-20-reis",
+   "titulo": "20 réis — \"Vintém poupado, vintém ganho\" (bronze)",
+   "denominacoes": [
+    "20 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República (1889) — primeiras moedas",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1889,
+    "fim": 1912,
+    "texto": "1889–1912"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 réis",
+      "peso_g": 7,
+      "diametro_mm": 25,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais; REPUBLICA DOS ESTADOS UNIDOS DO BRAZIL e a era entre estrelas.",
+   "reverso": "Valor 20 RÉIS em círculo perolado; VINTEM POUPADO, VINTEM GANHO.",
+   "historia": "Mantém o desenho do troco do fim do Império, com as Armas da República. Não constam cunhagens com data 1902, 1903 e 1907.",
+   "datas": [
+    {
+     "ano": 1889,
+     "ano_texto": "1889",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 630000,
+     "nota_historica": "Cunhadas em 1890.",
+     "raridade": null
+    },
+    {
+     "ano": 1893,
+     "ano_texto": "1893",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "250.000 somando 1893 e 1894.",
+     "raridade": null
+    },
+    {
+     "ano": 1894,
+     "ano_texto": "1894",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "250.000 somando 1893 e 1894.",
+     "raridade": null
+    },
+    {
+     "ano": 1895,
+     "ano_texto": "1895",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 2117500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1896,
+     "ano_texto": "1896",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 490000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1897,
+     "ano_texto": "1897",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 272500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1898,
+     "ano_texto": "1898",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 300000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1899,
+     "ano_texto": "1899",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 1065000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 1717991,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1901,
+     "ano_texto": "1901",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 712500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1904,
+     "ano_texto": "1904",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 850000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1905,
+     "ano_texto": "1905",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 1075000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1906,
+     "ano_texto": "1906",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 215000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1908,
+     "ano_texto": "1908",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 4557500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1909,
+     "ano_texto": "1909",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 1215000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1910,
+     "ano_texto": "1910",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 827500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1911,
+     "ano_texto": "1911",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 1545000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 480000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep89-20-reis-cruzeiro-5-estrelas",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "1889 — Cruzeiro do Sul com 5 estrelas",
+     "descricao_tecnica": "O padrão tem o Cruzeiro do Sul com 6 estrelas; existe 1889 com 5 estrelas (Prober B-1760H). Tiragem incluída na das 6 estrelas.",
+     "anos": [
+      "1889"
+     ],
+     "raridade": null,
+     "dica_foto": "Macro do Cruzeiro do Sul, contando as estrelas.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep89-40-reis",
+   "titulo": "40 réis — \"A economia faz a prosperidade\" (bronze)",
+   "denominacoes": [
+    "40 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República (1889) — primeiras moedas",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1889,
+    "fim": 1912,
+    "texto": "1889–1912"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "40 réis",
+      "peso_g": 12,
+      "diametro_mm": 30,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Colar de 21 estrelas, legenda, era e Cruzeiro do Sul de 5 estrelas ao centro.",
+   "reverso": "Valor 40 RÉIS em círculo perolado; A ECONOMIA FAZ A PROSPERIDADE.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1889,
+     "ano_texto": "1889",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 1780517,
+     "nota_historica": "Cunhadas de 1890 a 1892.",
+     "raridade": null
+    },
+    {
+     "ano": 1893,
+     "ano_texto": "1893",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 1085000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1894,
+     "ano_texto": "1894",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "770.000 somando 1894 e 1895 (cunhadas em 1895).",
+     "raridade": null
+    },
+    {
+     "ano": 1895,
+     "ano_texto": "1895",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "770.000 somando 1894 e 1895.",
+     "raridade": null
+    },
+    {
+     "ano": 1896,
+     "ano_texto": "1896",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 191250,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1897,
+     "ano_texto": "1897",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 1236250,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1898,
+     "ano_texto": "1898",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 300000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 2115000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1901,
+     "ano_texto": "1901",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 525000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1907,
+     "ano_texto": "1907",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 217500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1908,
+     "ano_texto": "1908",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 4638750,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1909,
+     "ano_texto": "1909",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 4226250,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1910,
+     "ano_texto": "1910",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 847500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1911,
+     "ano_texto": "1911",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 1660000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": 818750,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep89-100-reis",
+   "titulo": "100 réis — \"15 de novembro de 1889\" (cuproníquel, fundo linhado)",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República (1889) — primeiras moedas",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1889,
+    "fim": 1900,
+    "texto": "1889–1900"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": 10,
+      "diametro_mm": 27,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Colar de 21 estrelas, legenda, era e Cruzeiro do Sul ao centro.",
+   "reverso": "Valor 100 RÉIS em campo linhado; ORDEM E PROGRESSO * 15 DE NOVEMBRO DE 1889.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1889,
+     "ano_texto": "1889",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 8553500,
+     "nota_historica": "Cunhadas de 1889 a 1892.",
+     "raridade": null
+    },
+    {
+     "ano": 1893,
+     "ano_texto": "1893",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 3589000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1894,
+     "ano_texto": "1894",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1181000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1895,
+     "ano_texto": "1895",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 2308000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1896,
+     "ano_texto": "1896",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 3390000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1897,
+     "ano_texto": "1897",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 2875000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1898,
+     "ano_texto": "1898",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 3685000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1899,
+     "ano_texto": "1899",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 2990000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 539000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep89-200-reis",
+   "titulo": "200 réis — \"15 de novembro de 1889\" (cuproníquel, fundo linhado)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República (1889) — primeiras moedas",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1889,
+    "fim": 1900,
+    "texto": "1889–1900"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": 15,
+      "diametro_mm": 32,
+      "observacao": "Espessura 2,3 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Colar de 21 estrelas, legenda, era e Cruzeiro do Sul ao centro.",
+   "reverso": "Valor 200 RÉIS em campo linhado; ORDEM E PROGRESSO * 15 DE NOVEMBRO DE 1889.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1889,
+     "ano_texto": "1889",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 5340463,
+     "nota_historica": "Cunhadas de 1889 a 1892.",
+     "raridade": null
+    },
+    {
+     "ano": 1893,
+     "ano_texto": "1893",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 2585500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1894,
+     "ano_texto": "1894",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1561500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1895,
+     "ano_texto": "1895",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1633000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1896,
+     "ano_texto": "1896",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 2850000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1897,
+     "ano_texto": "1897",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 2405000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1898,
+     "ano_texto": "1898",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 3925000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1899,
+     "ano_texto": "1899",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 2723500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 330000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep89-500-reis-prata",
+   "titulo": "500 réis — República de barrete frígio (prata, 1889)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República (1889) — primeiras moedas",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1889,
+    "fim": 1889,
+    "texto": "1889"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 6.37,
+      "diametro_mm": 25,
+      "observacao": "Espessura 1,3 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto da República com barrete frígio; legenda e 1889 entre estrelas.",
+   "reverso": "Cruzeiro do Sul em anel de 21 estrelas; ORDEM E PROGRESSO e o valor entre estrelas.",
+   "historia": "Primeiras moedas de prata da República. Iniciais F.C. (Francisco José Pinto Carneiro).",
+   "datas": [
+    {
+     "ano": 1889,
+     "ano_texto": "1889",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 4541168,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep89-1000-reis-prata",
+   "titulo": "1.000 réis — República de barrete frígio (prata, 1889)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República (1889) — primeiras moedas",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1889,
+    "fim": 1889,
+    "texto": "1889"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 12.75,
+      "diametro_mm": 30,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto da República com barrete frígio; legenda e 1889 entre estrelas.",
+   "reverso": "Cruzeiro do Sul em anel de 21 estrelas; ORDEM E PROGRESSO e o valor.",
+   "historia": "Iniciais F.C. (Francisco José Pinto Carneiro).",
+   "datas": [
+    {
+     "ano": 1889,
+     "ano_texto": "1889",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 295641,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep91-2000-reis-prata",
+   "titulo": "2.000 réis — \"série das 3 cabeças\" (prata, 1891–1897)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República (1889) — primeiras moedas",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1891,
+    "fim": 1897,
+    "texto": "1891–1897"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 25.5,
+      "diametro_mm": 37,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Cabeça da República laureada; legenda e era entre estrelas.",
+   "reverso": "Colar de 21 estrelas com o Cruzeiro do Sul, ramagens e escudete; ORDEM E PROGRESSO · DOIS MIL RÉIS.",
+   "historia": "Cunhada só em três datas.",
+   "datas": [
+    {
+     "ano": 1891,
+     "ano_texto": "1891",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 40000,
+     "nota_historica": null,
+     "raridade": "Rara"
+    },
+    {
+     "ano": 1896,
+     "ano_texto": "1896",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 10000,
+     "nota_historica": null,
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1897,
+     "ano_texto": "1897",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 160000,
+     "nota_historica": null,
+     "raridade": "Escassa"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep89-10000-reis-ouro",
+   "titulo": "10.000 réis — ouro (1889–1922)",
+   "denominacoes": [
+    "10.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — ouro (1889–1922)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1889,
+    "fim": 1922,
+    "texto": "1889–1922"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Ouro",
+    "teor": "916 2/3 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "10.000 réis",
+      "peso_g": 8.96,
+      "diametro_mm": 22.5,
+      "observacao": "Espessura 1,6 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto da República com barrete frígio; legenda e era.",
+   "reverso": "Armas Nacionais; ORDEM E PROGRESSO e o valor.",
+   "historia": "Depois de 1891 o ouro serviu só para pagamentos no exterior; tiragens pequenas e muitas datas raríssimas.",
+   "datas": [
+    {
+     "ano": 1889,
+     "ano_texto": "1889",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 4182,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1892,
+     "ano_texto": "1892",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 2289,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1893,
+     "ano_texto": "1893",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 4,
+     "nota_historica": null,
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1895,
+     "ano_texto": "1895",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 306,
+     "nota_historica": "4 exemplares conhecidos.",
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1896,
+     "ano_texto": "1896",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 383,
+     "nota_historica": "Exemplar único conhecido.",
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1897,
+     "ano_texto": "1897",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 421,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1898,
+     "ano_texto": "1898",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 216,
+     "nota_historica": "Nenhum exemplar conhecido.",
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1899,
+     "ano_texto": "1899",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 238,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1901,
+     "ano_texto": "1901",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 111,
+     "nota_historica": "Cunhadas em 1902.",
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1902,
+     "ano_texto": "1902",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 1,
+     "nota_historica": "Existência duvidosa.",
+     "raridade": "Raríssima",
+     "confirmada": false
+    },
+    {
+     "ano": 1903,
+     "ano_texto": "1903",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 391,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1904,
+     "ano_texto": "1904",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 541,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1906,
+     "ano_texto": "1906",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 572,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1907,
+     "ano_texto": "1907",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 878,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1908,
+     "ano_texto": "1908",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 689,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1909,
+     "ano_texto": "1909",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 1069,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1910,
+     "ano_texto": "1910",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 186,
+     "nota_historica": "Segundo Caffarelli, só existe na Casa da Moeda.",
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1911,
+     "ano_texto": "1911",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 137,
+     "nota_historica": null,
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1914,
+     "ano_texto": "1914",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 969,
+     "nota_historica": "3 exemplares conhecidos.",
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1915,
+     "ano_texto": "1915",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 4314,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1916,
+     "ano_texto": "1916",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 4720,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1919,
+     "ano_texto": "1919",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 526,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1921,
+     "ano_texto": "1921",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 2435,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "10.000 réis"
+     ],
+     "tiragem": 6,
+     "nota_historica": "Caffarelli registra 8 exemplares.",
+     "raridade": "Raríssima"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep89-20000-reis-ouro",
+   "titulo": "20.000 réis — ouro, sem valor expresso (1889–1922)",
+   "denominacoes": [
+    "20.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — ouro (1889–1922)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1889,
+    "fim": 1922,
+    "texto": "1889–1922"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Ouro",
+    "teor": "916 2/3 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "20.000 réis",
+      "peso_g": 17.93,
+      "diametro_mm": 30,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto da República com barrete frígio; legenda e era.",
+   "reverso": "Cruzeiro do Sul em anel de 21 estrelas; ORDEM E PROGRESSO – 15 DE NOVEMBRO DE 1889. Sem valor expresso.",
+   "historia": "Última moeda de ouro brasileira de circulação; abandonada em 1922.",
+   "datas": [
+    {
+     "ano": 1889,
+     "ano_texto": "1889",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 27496,
+     "nota_historica": "Produzidas em 1889, 1890 e 1891.",
+     "raridade": null
+    },
+    {
+     "ano": 1892,
+     "ano_texto": "1892",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 7738,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1893,
+     "ano_texto": "1893",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 4303,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1894,
+     "ano_texto": "1894",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 4267,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1895,
+     "ano_texto": "1895",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 4811,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1896,
+     "ano_texto": "1896",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 7043,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1897,
+     "ano_texto": "1897",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 10600,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1898,
+     "ano_texto": "1898",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 14300,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1899,
+     "ano_texto": "1899",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 9558,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 7551,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1901,
+     "ano_texto": "1901",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 784,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1902,
+     "ano_texto": "1902",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 884,
+     "nota_historica": "6 exemplares conhecidos.",
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1903,
+     "ano_texto": "1903",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 675,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1904,
+     "ano_texto": "1904",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 444,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1906,
+     "ano_texto": "1906",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 396,
+     "nota_historica": "3 exemplares conhecidos.",
+     "raridade": "Raríssima"
+    },
+    {
+     "ano": 1907,
+     "ano_texto": "1907",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 3310,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1908,
+     "ano_texto": "1908",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 6001,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1909,
+     "ano_texto": "1909",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 4427,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1910,
+     "ano_texto": "1910",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 5119,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1911,
+     "ano_texto": "1911",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 8467,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 4878,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1913,
+     "ano_texto": "1913",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 5182,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1914,
+     "ano_texto": "1914",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 1980,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1917,
+     "ano_texto": "1917",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 2269,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1918,
+     "ano_texto": "1918",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 1216,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1921,
+     "ano_texto": "1921",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 5924,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": 2681,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep00-400-reis-descobrimento",
+   "titulo": "400 réis — IV Centenário do Descobrimento (1900)",
+   "denominacoes": [
+    "400 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário do Descobrimento (1900)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1900,
+    "fim": 1900,
+    "texto": "1900"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "916 2/3 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "400 réis",
+      "peso_g": 5.1,
+      "diametro_mm": 22.8,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Comemorativa 1500–1900.",
+   "reverso": "Valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 55000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep00-1000-reis-descobrimento",
+   "titulo": "1.000 réis — IV Centenário do Descobrimento (1900)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário do Descobrimento (1900)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1900,
+    "fim": 1900,
+    "texto": "1900"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "916 2/3 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 12.75,
+      "diametro_mm": 30.3,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "1000 RÉIS em coroa de folhas, com as datas 1500 e 1900.",
+   "reverso": "Cabeça feminina da República; LIBERTAS, navio, locomotiva e arado.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 33000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep00-2000-reis-descobrimento",
+   "titulo": "2.000 réis — IV Centenário do Descobrimento (1900)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário do Descobrimento (1900)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1900,
+    "fim": 1900,
+    "texto": "1900"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "916 2/3 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 25.5,
+      "diametro_mm": 37,
+      "observacao": "Espessura 2,6 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Caravela de Cabral e Cruzeiro do Sul.",
+   "reverso": "Valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 20079,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep00-4000-reis-descobrimento",
+   "titulo": "4.000 réis — IV Centenário do Descobrimento (1900)",
+   "denominacoes": [
+    "4.000 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário do Descobrimento (1900)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1900,
+    "fim": 1900,
+    "texto": "1900"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "916 2/3 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "4.000 réis",
+      "peso_g": 51,
+      "diametro_mm": 50.6,
+      "observacao": "Espessura 3 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Cabral com a bandeira e o chapéu; sol raiado.",
+   "reverso": "4000 RÉIS sobre os escudos de Portugal e do Brasil.",
+   "historia": "A maior moeda de prata brasileira. Atenção a falsificações chinesas.",
+   "datas": [
+    {
+     "ano": 1900,
+     "ano_texto": "1900",
+     "letra_monetaria": null,
+     "valores": [
+      "4.000 réis"
+     ],
+     "tiragem": 6850,
+     "nota_historica": "Total das versões de 16 e 20 raios.",
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep00-4000-reis-16-raios",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "Sol com 16 raios (KM 502.1)",
+     "descricao_tecnica": "Versão com 16 raios no sol atrás de Cabral.",
+     "anos": [
+      "1900"
+     ],
+     "raridade": null,
+     "dica_foto": "Foto do sol, contando os raios.",
+     "confianca": "media"
+    },
+    {
+     "id": "rep00-4000-reis-20-raios",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "Sol com 20 raios (KM 502.2)",
+     "descricao_tecnica": "Versão com 20 raios no sol atrás de Cabral.",
+     "anos": [
+      "1900"
+     ],
+     "raridade": null,
+     "dica_foto": "Foto do sol, contando os raios.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": "A fonte traz \"Au 916 2/3\" na versão de 20 raios, mas o material indicado é prata; registrado como prata."
+  },
+  {
+   "id": "rep01-100-reis",
+   "titulo": "100 réis — Abundância / República (cuproníquel, MCMI)",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — cuproníquel \"MCMI\" (1901)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Hamburgo, Birmingham, Viena, Paris e Bruxelas (cunhagem no exterior)"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1901,
+    "fim": 1901,
+    "texto": "1901"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": 5,
+      "diametro_mm": 21,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Alegoria da Abundância; data em algarismos romanos MCMI. Iniciais PT (Paulin Tasset).",
+   "reverso": "Efígie da República e o valor.",
+   "historia": "Desenhos de Rodolfo Bernardelli, cunhagem no exterior. Mais de 161 milhões de peças na série; Caffarelli data boa parte da produção em 1902, toda com data MCMI.",
+   "datas": [
+    {
+     "ano": 1901,
+     "ano_texto": "1901",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 75000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep01-200-reis",
+   "titulo": "200 réis — Abundância / República (cuproníquel, MCMI)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — cuproníquel \"MCMI\" (1901)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Hamburgo, Birmingham, Viena, Paris e Bruxelas (cunhagem no exterior)"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1901,
+    "fim": 1901,
+    "texto": "1901"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": 8,
+      "diametro_mm": 25,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Alegoria da Abundância; data em algarismos romanos MCMI. Iniciais PT (Paulin Tasset).",
+   "reverso": "Efígie da República e o valor.",
+   "historia": "Desenhos de Rodolfo Bernardelli, cunhagem no exterior. Mais de 161 milhões de peças na série; Caffarelli data boa parte da produção em 1902, toda com data MCMI.",
+   "datas": [
+    {
+     "ano": 1901,
+     "ano_texto": "1901",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 60000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep01-400-reis",
+   "titulo": "400 réis — Abundância / República (cuproníquel, MCMI)",
+   "denominacoes": [
+    "400 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — cuproníquel \"MCMI\" (1901)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Hamburgo, Birmingham, Viena, Paris e Bruxelas (cunhagem no exterior)"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1901,
+    "fim": 1901,
+    "texto": "1901"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "400 réis",
+      "peso_g": 12,
+      "diametro_mm": 30,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Alegoria da Abundância; data em algarismos romanos MCMI. Iniciais PT (Paulin Tasset).",
+   "reverso": "Efígie da República e o valor.",
+   "historia": "Desenhos de Rodolfo Bernardelli, cunhagem no exterior. Mais de 161 milhões de peças na série; Caffarelli data boa parte da produção em 1902, toda com data MCMI.",
+   "datas": [
+    {
+     "ano": 1901,
+     "ano_texto": "1901",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 26250000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep06-500-reis",
+   "titulo": "500 réis — prata \"peso em gramas\" (1906–1912)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1906,
+    "fim": 1912,
+    "texto": "1906–1912"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "900 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 5,
+      "diametro_mm": 22,
+      "observacao": "Espessura 1,6 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República (desenho a conferir).",
+   "reverso": "Valor, peso em gramas e ano (a conferir).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1906,
+     "ano_texto": "1906",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 352000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1907,
+     "ano_texto": "1907",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 1282000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1908,
+     "ano_texto": "1908",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 498000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1911,
+     "ano_texto": "1911",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 8000,
+     "nota_historica": null,
+     "raridade": "Muito escassa"
+    },
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 2000,
+     "nota_historica": null,
+     "raridade": "Muito escassa"
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep06-500-reis-reis-sem-acento",
+     "tipo_anomalia": "variante_de_legenda",
+     "titulo": "RÉIS sem acento (REIS)",
+     "descricao_tecnica": "Legenda grafada REIS, sem o acento. Tiragem não documentada (Bentes 523.01.02 e 523.03.03; Vieira P-564/565/566).",
+     "anos": [
+      "1906",
+      "1907",
+      "1908"
+     ],
+     "raridade": null,
+     "dica_foto": "Macro da palavra RÉIS.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep06-1000-reis",
+   "titulo": "1.000 réis — prata \"peso em gramas\" (1906–1912)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1906,
+    "fim": 1912,
+    "texto": "1906–1912"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "900 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 10,
+      "diametro_mm": 26,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República (desenho a conferir).",
+   "reverso": "Valor, peso em gramas e ano (a conferir).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1906,
+     "ano_texto": "1906",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 420000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1907,
+     "ano_texto": "1907",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 1939000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1908,
+     "ano_texto": "1908",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 1624000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1909,
+     "ano_texto": "1909",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 816000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1910,
+     "ano_texto": "1910",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 2354000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1911,
+     "ano_texto": "1911",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 2810000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 528000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep06-1000-reis-reiz",
+     "tipo_anomalia": "erro_de_legenda",
+     "titulo": "RÉIZ (com Z)",
+     "descricao_tecnica": "Legenda grafada RÉIZ. Raríssimas (Amato P-693/P-694; Bentes 522.01.03 e 522.04.02).",
+     "anos": [
+      "1906",
+      "1909"
+     ],
+     "raridade": "Raríssima",
+     "dica_foto": "Macro da palavra RÉIZ.",
+     "confianca": "media"
+    },
+    {
+     "id": "rep06-1000-reis-1907-sem-ponto",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "1907 sem ponto nos estiletes",
+     "descricao_tecnica": "Variante não catalogada citada pela fonte.",
+     "anos": [
+      "1907"
+     ],
+     "raridade": null,
+     "dica_foto": "Macro dos estiletes.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep06-2000-reis",
+   "titulo": "2.000 réis — prata \"peso em gramas\" (1906–1912)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1906,
+    "fim": 1912,
+    "texto": "1906–1912"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "900 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 20,
+      "diametro_mm": 33,
+      "observacao": "Espessura 2,6 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República (desenho a conferir).",
+   "reverso": "Valor, peso em gramas e ano (a conferir).",
+   "historia": "Não consta data 1909.",
+   "datas": [
+    {
+     "ano": 1906,
+     "ano_texto": "1906",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 256000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1907,
+     "ano_texto": "1907",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 2683000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1908,
+     "ano_texto": "1908",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 1707000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1910,
+     "ano_texto": "1910",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 584500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1911,
+     "ano_texto": "1911",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 1928500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 361000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep06-2000-reis-o-aberto",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "\"O\" aberto",
+     "descricao_tecnica": "Letra O aberta na legenda (Amato P-695c/P-696c; Bentes 521.01.02 e 521.02.02).",
+     "anos": [
+      "1906",
+      "1907"
+     ],
+     "raridade": null,
+     "dica_foto": "Macro da letra O.",
+     "confianca": "media"
+    },
+    {
+     "id": "rep06-2000-reis-1908-ponto",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "1908 com ponto",
+     "descricao_tecnica": "Variante com ponto (Vieira P-553C).",
+     "anos": [
+      "1908"
+     ],
+     "raridade": null,
+     "dica_foto": null,
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep12-500-reis",
+   "titulo": "500 réis — estrelas ligadas (prata, 1912)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1912,
+    "fim": 1912,
+    "texto": "1912"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "900 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 5,
+      "diametro_mm": 22,
+      "observacao": "Espessura 1,7 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto da República em anel de 21 estrelas ligadas.",
+   "reverso": "Armas sobre o valor; BRASIL com S.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 220000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep12-1000-reis",
+   "titulo": "1.000 réis — estrelas ligadas (prata, 1912–1913)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1912,
+    "fim": 1913,
+    "texto": "1912–1913"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "900 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 10,
+      "diametro_mm": 26,
+      "observacao": "Espessura 2,15 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto da República em anel de 21 estrelas ligadas.",
+   "reverso": "Armas sobre o valor; BRASIL com S.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 1042000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1913,
+     "ano_texto": "1913",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 2525000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep12-2000-reis",
+   "titulo": "2.000 réis — estrelas ligadas (prata, 1912–1913)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1912,
+    "fim": 1913,
+    "texto": "1912–1913"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "900 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 20,
+      "diametro_mm": 33,
+      "observacao": "Espessura 2,75 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto da República em anel de 21 estrelas ligadas.",
+   "reverso": "Armas sobre o valor; BRASIL com S.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1912,
+     "ano_texto": "1912",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 380000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1913,
+     "ano_texto": "1913",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 394500,
+     "nota_historica": "Bentes registra 395 mil.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep13-500-reis",
+   "titulo": "500 réis — tipo de 1913 (prata)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1913,
+    "fim": 1913,
+    "texto": "1913"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 5,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "A conferir.",
+   "reverso": "A conferir.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1913,
+     "ano_texto": "1913",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Tipo separado de 1913 listado no catálogo KM (n.º 512–514), sem desenho, especificações ou tiragem na fonte consultada. Peso presumido igual ao padrão em gramas; conferir no Bentes."
+  },
+  {
+   "id": "rep13-1000-reis",
+   "titulo": "1.000 réis — tipo de 1913 (prata)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1913,
+    "fim": 1913,
+    "texto": "1913"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 10,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "A conferir.",
+   "reverso": "A conferir.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1913,
+     "ano_texto": "1913",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Tipo separado de 1913 listado no catálogo KM (n.º 512–514), sem desenho, especificações ou tiragem na fonte consultada. Peso presumido igual ao padrão em gramas; conferir no Bentes."
+  },
+  {
+   "id": "rep13-2000-reis",
+   "titulo": "2.000 réis — tipo de 1913 (prata)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1913,
+    "fim": 1913,
+    "texto": "1913"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 20,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "A conferir.",
+   "reverso": "A conferir.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1913,
+     "ano_texto": "1913",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Tipo separado de 1913 listado no catálogo KM (n.º 512–514), sem desenho, especificações ou tiragem na fonte consultada. Peso presumido igual ao padrão em gramas; conferir no Bentes."
+  },
+  {
+   "id": "rep14-400-reis",
+   "titulo": "400 réis — República com a Constituição (cuproníquel, 1914)",
+   "denominacoes": [
+    "400 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — prata (1906–1913)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1914,
+    "fim": 1914,
+    "texto": "1914"
+   },
+   "situacao_legal": "Não chegou a circular oficialmente.",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "400 réis",
+      "peso_g": 12,
+      "diametro_mm": 30,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais completas, feixe de varas, RÉIS 400 RÉIS e a data 1914 no exergo.",
+   "reverso": "República de barrete frígio segurando a Constituição (LEX), Cruzeiro do Sul e 21 estrelas.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1914,
+     "ano_texto": "1914",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 1578000,
+     "nota_historica": "645.750 cunhadas em 1914 e 932.250 em 1915, todas com data 1914.",
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep14-400-reis-pescoco-alto",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "Pescoço alto (comprido)",
+     "descricao_tecnica": "Busto da República com pescoço longo (Amato E-192A). Proporção entre os dois tipos não registrada.",
+     "anos": [
+      "1914"
+     ],
+     "raridade": null,
+     "dica_foto": "Perfil do pescoço.",
+     "confianca": "media"
+    },
+    {
+     "id": "rep14-400-reis-pescoco-baixo",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "Pescoço baixo (curto)",
+     "descricao_tecnica": "Busto com pescoço curto (Amato E-192; Prober N-1914H).",
+     "anos": [
+      "1914"
+     ],
+     "raridade": null,
+     "dica_foto": "Perfil do pescoço.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep18-20-reis",
+   "titulo": "20 réis — cuproníquel (1918–1935)",
+   "denominacoes": [
+    "20 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — \"níqueis\" de troco (1918–1935)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1918,
+    "fim": 1935,
+    "texto": "1918–1935"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 réis",
+      "peso_g": 2,
+      "diametro_mm": 15.5,
+      "observacao": "Espessura 1,3 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Valor sobre RÉIS em ornato floral.",
+   "reverso": "Cabeça da República em colar de 21 estrelas.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1918,
+     "ano_texto": "1918",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 372500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1919,
+     "ano_texto": "1919",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 2870000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1920,
+     "ano_texto": "1920",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 825000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1921,
+     "ano_texto": "1921",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 1020000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1927,
+     "ano_texto": "1927",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 52500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1935,
+     "ano_texto": "1935",
+     "letra_monetaria": null,
+     "valores": [
+      "20 réis"
+     ],
+     "tiragem": 50,
+     "nota_historica": "Não circularam.",
+     "raridade": "Raríssima"
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep18-20-reis-sem-ponto",
+     "tipo_anomalia": "variante_de_legenda",
+     "titulo": "Sem ponto (KM 516.1)",
+     "descricao_tecnica": "Versão sem o ponto, cunhada de 1918 a 1920; o tipo padrão tem ponto (KM 516.2).",
+     "anos": [
+      "1918",
+      "1919",
+      "1920"
+     ],
+     "raridade": null,
+     "dica_foto": "Macro da legenda, onde fica o ponto.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep18-50-reis",
+   "titulo": "50 réis — Efígie da República (cuproníquel, 1918–1935)",
+   "denominacoes": [
+    "50 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — \"níqueis\" de troco (1918–1935)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1918,
+    "fim": 1935,
+    "texto": "1918–1935"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 réis",
+      "peso_g": 3,
+      "diametro_mm": 17,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Cabeça da República em colar de 21 estrelas.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1918,
+     "ano_texto": "1918",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 558000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1919,
+     "ano_texto": "1919",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 2556000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1920,
+     "ano_texto": "1920",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 72000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1921,
+     "ano_texto": "1921",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 682000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 176000,
+     "nota_historica": "16 mil cunhadas em 1923.",
+     "raridade": null
+    },
+    {
+     "ano": 1925,
+     "ano_texto": "1925",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 128000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1926,
+     "ano_texto": "1926",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 194000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1931,
+     "ano_texto": "1931",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 20000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1935,
+     "ano_texto": "1935",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": 50,
+     "nota_historica": "Não circularam.",
+     "raridade": "Raríssima"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep18-100-reis",
+   "titulo": "100 réis — Efígie da República (cuproníquel, 1918–1935)",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — \"níqueis\" de troco (1918–1935)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1918,
+    "fim": 1935,
+    "texto": "1918–1935"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": 5,
+      "diametro_mm": 21,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Cabeça da República em colar de 21 estrelas.",
+   "historia": "O \"tostão\" de cuproníquel.",
+   "datas": [
+    {
+     "ano": 1918,
+     "ano_texto": "1918",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 600000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1919,
+     "ano_texto": "1919",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1219000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1920,
+     "ano_texto": "1920",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1251000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1921,
+     "ano_texto": "1921",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 853000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 547000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1923,
+     "ano_texto": "1923",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 956000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1924,
+     "ano_texto": "1924",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1478000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1925,
+     "ano_texto": "1925",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 2502000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1926,
+     "ano_texto": "1926",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1807000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1927,
+     "ano_texto": "1927",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1451000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1928,
+     "ano_texto": "1928",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1514000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1929,
+     "ano_texto": "1929",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 2503000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1930,
+     "ano_texto": "1930",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 2398000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1931,
+     "ano_texto": "1931",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 2500000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 948000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1933,
+     "ano_texto": "1933",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1314000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1934,
+     "ano_texto": "1934",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 3614000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1935,
+     "ano_texto": "1935",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 3442000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep18-200-reis",
+   "titulo": "200 réis — Efígie da República (cuproníquel, 1918–1935)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — \"níqueis\" de troco (1918–1935)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1918,
+    "fim": 1935,
+    "texto": "1918–1935"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": 8,
+      "diametro_mm": 25,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Cabeça da República em colar de 21 estrelas.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1918,
+     "ano_texto": "1918",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 625000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1919,
+     "ano_texto": "1919",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 882000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1920,
+     "ano_texto": "1920",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1657000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1921,
+     "ano_texto": "1921",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1135000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 678000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1923,
+     "ano_texto": "1923",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1655000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1924,
+     "ano_texto": "1924",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1750000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1925,
+     "ano_texto": "1925",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 2082000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1926,
+     "ano_texto": "1926",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 324000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1927,
+     "ano_texto": "1927",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1806000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1928,
+     "ano_texto": "1928",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 782000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1929,
+     "ano_texto": "1929",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 2440000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1930,
+     "ano_texto": "1930",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1697000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1931,
+     "ano_texto": "1931",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1830000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 761000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1933,
+     "ano_texto": "1933",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 173000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1934,
+     "ano_texto": "1934",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 612000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1935,
+     "ano_texto": "1935",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1329000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep18-400-reis",
+   "titulo": "400 réis — Efígie da República (cuproníquel, 1918–1935)",
+   "denominacoes": [
+    "400 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — \"níqueis\" de troco (1918–1935)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1918,
+    "fim": 1935,
+    "texto": "1918–1935"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "400 réis",
+      "peso_g": 12,
+      "diametro_mm": 30,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Cabeça da República em colar de 21 estrelas.",
+   "historia": "O \"quatrocentão\".",
+   "datas": [
+    {
+     "ano": 1918,
+     "ano_texto": "1918",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 491250,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1919,
+     "ano_texto": "1919",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 891000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1920,
+     "ano_texto": "1920",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 1521000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1921,
+     "ano_texto": "1921",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 870750,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 1275000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1923,
+     "ano_texto": "1923",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 764250,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1925,
+     "ano_texto": "1925",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 2047500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1926,
+     "ano_texto": "1926",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 1033500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1927,
+     "ano_texto": "1927",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 738000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1929,
+     "ano_texto": "1929",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 868500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1930,
+     "ano_texto": "1930",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 1031000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1931,
+     "ano_texto": "1931",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 1430500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 587500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1935,
+     "ano_texto": "1935",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 225000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep22-500-reis",
+   "titulo": "500 réis — Centenário da Independência (bronze-alumínio)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — Centenário da Independência (1922)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1922,
+    "fim": 1922,
+    "texto": "1922"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 910, Al 90",
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 4,
+      "diametro_mm": 22.5,
+      "observacao": "Espessura 1,5 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígies de D. Pedro I e de Epitácio Pessoa (\"duas caras\"); legenda com D. PEDRO I.",
+   "reverso": "Valor e as datas 1822–1922.",
+   "historia": "Primeira moeda brasileira de bronze-alumínio; comemorativa de circulação.",
+   "datas": [
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 13744000,
+     "nota_historica": "776.000 cunhadas em 1922 e 12.968.000 em 1923, todas com data 1922.",
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep22-500-reis-bbasil",
+     "tipo_anomalia": "erro_de_legenda",
+     "titulo": "BBASIL (KM 521.2)",
+     "descricao_tecnica": "Erro de legenda: BBASIL em vez de BRASIL.",
+     "anos": [
+      "1922"
+     ],
+     "raridade": "Rara",
+     "dica_foto": "Macro da palavra BBASIL.",
+     "confianca": "media"
+    },
+    {
+     "id": "rep22-500-reis-ponto-pedro",
+     "tipo_anomalia": "variante_de_legenda",
+     "titulo": "Com ou sem ponto após D. PEDRO I",
+     "descricao_tecnica": "Variação do ponto final em D. PEDRO I.",
+     "anos": [
+      "1922"
+     ],
+     "raridade": null,
+     "dica_foto": "Macro de D. PEDRO I.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep22-1000-reis",
+   "titulo": "1.000 réis — Centenário da Independência (bronze-alumínio)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — Centenário da Independência (1922)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1922,
+    "fim": 1922,
+    "texto": "1922"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 910, Al 90",
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 8,
+      "diametro_mm": 26.7,
+      "observacao": "Espessura 2,2 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígies de D. Pedro I e de Epitácio Pessoa (\"duas caras\"); legenda com D. PEDRO I.",
+   "reverso": "Valor e as datas 1822–1922.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 16698000,
+     "nota_historica": "1.409.000 cunhadas em 1922 e 15.289.000 em 1923, todas com data 1922.",
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep22-1000-reis-bbasil",
+     "tipo_anomalia": "erro_de_legenda",
+     "titulo": "BBASIL (KM 522.2)",
+     "descricao_tecnica": "Erro de legenda: BBASIL em vez de BRASIL.",
+     "anos": [
+      "1922"
+     ],
+     "raridade": "Rara",
+     "dica_foto": "Macro da palavra BBASIL.",
+     "confianca": "media"
+    },
+    {
+     "id": "rep22-1000-reis-disco-fino",
+     "tipo_anomalia": "variante_de_desenho",
+     "titulo": "Disco fino",
+     "descricao_tecnica": "Variante em disco mais fino citada pela fonte.",
+     "anos": [
+      "1922"
+     ],
+     "raridade": null,
+     "dica_foto": "Foto da borda ao lado de uma comum.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep22-2000-reis-prata-900",
+   "titulo": "2.000 réis — Centenário da Independência (prata 900)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — Centenário da Independência (1922)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1922,
+    "fim": 1922,
+    "texto": "1922"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "900 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 8,
+      "diametro_mm": 26,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígies de D. Pedro I e de Epitácio Pessoa (\"duas caras\"); legenda com D. PEDRO I.",
+   "reverso": "Valor e as datas 1822–1922.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 359570,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep22-2000-reis-a-traco",
+     "tipo_anomalia": "variante_de_legenda",
+     "titulo": "A de REPÚBLICA com e sem traço",
+     "descricao_tecnica": "O A de REPÚBLICA aparece com e sem a barra.",
+     "anos": [
+      "1922"
+     ],
+     "raridade": null,
+     "dica_foto": "Macro do A.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep22-2000-reis-prata-500",
+   "titulo": "2.000 réis — Centenário da Independência (prata 500)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — Centenário da Independência (1922)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1922,
+    "fim": 1922,
+    "texto": "1922"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "500 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 8,
+      "diametro_mm": 26,
+      "observacao": "Espessura 1,9 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígies de D. Pedro I e de Epitácio Pessoa (\"duas caras\"); legenda com D. PEDRO I.",
+   "reverso": "Valor e as datas 1822–1922.",
+   "historia": "Mesma moeda em prata de título mais baixo (KM 523a).",
+   "datas": [
+    {
+     "ano": 1922,
+     "ano_texto": "1922",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 1200000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep24-500-reis",
+   "titulo": "500 réis — bronze-alumínio (1924–1930)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — bronze-alumínio e prata (1924–1934)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1924,
+    "fim": 1930,
+    "texto": "1924–1930"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República (a conferir).",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1924,
+     "ano_texto": "1924",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1925,
+     "ano_texto": "1925",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1926,
+     "ano_texto": "1926",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1927,
+     "ano_texto": "1927",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1928,
+     "ano_texto": "1928",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1929,
+     "ano_texto": "1929",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1930,
+     "ano_texto": "1930",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Faixa 1924–1930 conforme o catálogo KM (n.º 524). Peso, diâmetro e tiragens não obtidos."
+  },
+  {
+   "id": "rep24-1000-reis",
+   "titulo": "1.000 réis — bronze-alumínio (1924–1931)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — bronze-alumínio e prata (1924–1934)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1924,
+    "fim": 1931,
+    "texto": "1924–1931"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República (a conferir).",
+   "reverso": "Valor e ano; monograma JV.",
+   "historia": "A Wikipédia chama a peça de 1931 de \"Fortuna\".",
+   "datas": [
+    {
+     "ano": 1924,
+     "ano_texto": "1924",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1925,
+     "ano_texto": "1925",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1926,
+     "ano_texto": "1926",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1927,
+     "ano_texto": "1927",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1928,
+     "ano_texto": "1928",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1929,
+     "ano_texto": "1929",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1930,
+     "ano_texto": "1930",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1931,
+     "ano_texto": "1931",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Faixa 1924–1931 conforme o catálogo KM (n.º 525). Peso, diâmetro e tiragens não obtidos."
+  },
+  {
+   "id": "rep24-2000-reis",
+   "titulo": "2.000 réis — prata (1924–1934)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — bronze-alumínio e prata (1924–1934)",
+   "autoridade": "República dos Estados Unidos do Brasil (República Velha)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1924,
+    "fim": 1934,
+    "texto": "1924–1934"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República (a conferir).",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1924,
+     "ano_texto": "1924",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1925,
+     "ano_texto": "1925",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1926,
+     "ano_texto": "1926",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1927,
+     "ano_texto": "1927",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1928,
+     "ano_texto": "1928",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1929,
+     "ano_texto": "1929",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1930,
+     "ano_texto": "1930",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1931,
+     "ano_texto": "1931",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1933,
+     "ano_texto": "1933",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1934,
+     "ano_texto": "1934",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Faixa 1924–1934 conforme o catálogo KM (n.º 526). Metal, especificações e tiragens não obtidos."
+  },
+  {
+   "id": "rep32-100-reis-tibirica",
+   "titulo": "100 réis — Cacique Tibiriçá (Vicentina)",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário da Colonização, \"Vicentinas\" (1932)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1932,
+    "fim": 1932,
+    "texto": "1932"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": 5,
+      "diametro_mm": 21,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto do cacique Tibiriçá; IV CENTENARIO DA COLONIZAÇÃO DO BRASIL 1532–1932.",
+   "reverso": "Panóplia indígena e o valor.",
+   "historia": "Série comemorativa dos 400 anos da fundação de São Vicente (1532–1932). Desenhos de Calmon Barreto.",
+   "datas": [
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1012214,
+     "nota_historica": "Inclui 214 peças em estojos oficiais.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep32-200-reis-caravela",
+   "titulo": "200 réis — Esfera armilar e caravela (Vicentina)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário da Colonização, \"Vicentinas\" (1932)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1932,
+    "fim": 1932,
+    "texto": "1932"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": 8,
+      "diametro_mm": 25,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Esfera armilar.",
+   "reverso": "Caravela e o valor.",
+   "historia": "Série comemorativa dos 400 anos da fundação de São Vicente (1532–1932). Desenhos de Calmon Barreto.",
+   "datas": [
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 596214,
+     "nota_historica": "Inclui 214 peças em estojos oficiais.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep32-400-reis-mapa",
+   "titulo": "400 réis — Mapa e meridiano de Tordesilhas (Vicentina)",
+   "denominacoes": [
+    "400 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário da Colonização, \"Vicentinas\" (1932)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1932,
+    "fim": 1932,
+    "texto": "1932"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "400 réis",
+      "peso_g": 12,
+      "diametro_mm": 30,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Mapa da América do Sul com o meridiano de Tordesilhas.",
+   "reverso": "Cruz da Ordem de Cristo e o valor.",
+   "historia": "Série comemorativa dos 400 anos da fundação de São Vicente (1532–1932). Desenhos de Calmon Barreto.",
+   "datas": [
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 416214,
+     "nota_historica": "Inclui 214 peças em estojos oficiais.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep32-500-reis-joao-ramalho",
+   "titulo": "500 réis — João Ramalho, a \"casaquinha\" (Vicentina)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário da Colonização, \"Vicentinas\" (1932)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1932,
+    "fim": 1932,
+    "texto": "1932"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 910, Al 90",
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 4,
+      "diametro_mm": 22.5,
+      "observacao": "Espessura 1,5 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de João Ramalho.",
+   "reverso": "Gibão de bandeirante e o valor.",
+   "historia": "Série comemorativa dos 400 anos da fundação de São Vicente (1532–1932). Desenhos de Calmon Barreto.",
+   "datas": [
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 34214,
+     "nota_historica": "Inclui 214 peças em estojos oficiais.",
+     "raridade": "Escassa"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep32-1000-reis-martim-afonso",
+   "titulo": "1.000 réis — Martim Afonso de Sousa (Vicentina)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário da Colonização, \"Vicentinas\" (1932)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1932,
+    "fim": 1932,
+    "texto": "1932"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 910, Al 90",
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 8,
+      "diametro_mm": 26.7,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Martim Afonso de Sousa de corpo inteiro.",
+   "reverso": "Armas de Martim Afonso e o valor.",
+   "historia": "Série comemorativa dos 400 anos da fundação de São Vicente (1532–1932). Desenhos de Calmon Barreto.",
+   "datas": [
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 59214,
+     "nota_historica": "Inclui 214 peças em estojos oficiais.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep32-2000-reis-joao-iii",
+   "titulo": "2.000 réis — D. João III (Vicentina, prata)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "República — IV Centenário da Colonização, \"Vicentinas\" (1932)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1932,
+    "fim": 1932,
+    "texto": "1932"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "500 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 8,
+      "diametro_mm": 26,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. João III.",
+   "reverso": "Armas reais de D. João III; REI DPORTUGALL e o valor.",
+   "historia": "Série comemorativa dos 400 anos da fundação de São Vicente (1532–1932). Desenhos de Calmon Barreto.",
+   "datas": [
+    {
+     "ano": 1932,
+     "ano_texto": "1932",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 695214,
+     "nota_historica": "Inclui 214 peças em estojos oficiais.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep35-500-reis-feijo-disco-fino",
+   "titulo": "500 réis — Regente Feijó, 1ª emissão (1935)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1935,
+    "fim": 1935,
+    "texto": "1935"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Regente Feijó.",
+   "reverso": "Coluna coríntia e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1935,
+     "ano_texto": "1935",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "A fonte cita uma emissão de 1935 com relevo mais fraco que a de 1936–1938 (disco grosso). Especificações e tiragem não obtidas."
+  },
+  {
+   "id": "rep35-1000-reis-anchieta",
+   "titulo": "1.000 réis — Padre Anchieta, 1ª emissão (1935)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1935,
+    "fim": 1935,
+    "texto": "1935"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Padre José de Anchieta.",
+   "reverso": "Livro aberto e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1935,
+     "ano_texto": "1935",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Catálogo KM n.º 534. Especificações e tiragem não obtidas."
+  },
+  {
+   "id": "rep35-2000-reis-caxias",
+   "titulo": "2.000 réis — Duque de Caxias, 1ª emissão (1935)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1935,
+    "fim": 1935,
+    "texto": "1935"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Duque de Caxias.",
+   "reverso": "Punho de espada e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1935,
+     "ano_texto": "1935",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Catálogo KM n.º 535. Especificações e tiragem não obtidas."
+  },
+  {
+   "id": "rep36-100-reis-tamandare",
+   "titulo": "100 réis — Almirante Tamandaré",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1936,
+    "fim": 1938,
+    "texto": "1936–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": 4.5,
+      "diametro_mm": 20,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Almirante Tamandaré.",
+   "reverso": "Valor (desenho a conferir).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1936,
+     "ano_texto": "1936",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 2078500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 7905000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 8617500,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep36-200-reis-maua",
+   "titulo": "200 réis — Barão de Mauá",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1936,
+    "fim": 1938,
+    "texto": "1936–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": 6,
+      "diametro_mm": 23,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Barão de Mauá.",
+   "reverso": "Locomotiva e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1936,
+     "ano_texto": "1936",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 3028500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 6505500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 5787000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep36-300-reis-carlos-gomes",
+   "titulo": "300 réis — Carlos Gomes",
+   "denominacoes": [
+    "300 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1936,
+    "fim": 1938,
+    "texto": "1936–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "300 réis",
+      "peso_g": 8,
+      "diametro_mm": 25,
+      "observacao": "Espessura 2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Antônio Carlos Gomes.",
+   "reverso": "Lira e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1936,
+     "ano_texto": "1936",
+     "letra_monetaria": null,
+     "valores": [
+      "300 réis"
+     ],
+     "tiragem": 2256000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "300 réis"
+     ],
+     "tiragem": 4507000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "300 réis"
+     ],
+     "tiragem": 3752500,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep36-400-reis-oswaldo-cruz",
+   "titulo": "400 réis — Oswaldo Cruz",
+   "denominacoes": [
+    "400 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1936,
+    "fim": 1938,
+    "texto": "1936–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "400 réis",
+      "peso_g": 10,
+      "diametro_mm": 28,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Oswaldo Cruz.",
+   "reverso": "Lamparina e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1936,
+     "ano_texto": "1936",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 3927500,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 3111000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 2680500,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": "Outro catálogo dá 2.079.000 para 1936."
+  },
+  {
+   "id": "rep36-500-reis-feijo",
+   "titulo": "500 réis — Regente Feijó (disco grosso, 1936–1938)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1936,
+    "fim": 1938,
+    "texto": "1936–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 910, Al 90",
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 5,
+      "diametro_mm": 22.5,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Regente Feijó.",
+   "reverso": "Coluna coríntia e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1936,
+     "ano_texto": "1936",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "1.326.000 somando 1936 e 1937.",
+     "raridade": null
+    },
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "1.326.000 somando 1936 e 1937.",
+     "raridade": null
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 4451000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep36-1000-reis-anchieta",
+   "titulo": "1.000 réis — Padre Anchieta (1936–1938)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1936,
+    "fim": 1938,
+    "texto": "1936–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 900, Al 100",
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 7,
+      "diametro_mm": 24.5,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Padre José de Anchieta.",
+   "reverso": "Livro aberto e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1936,
+     "ano_texto": "1936",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "926.000 somando 1936 e 1937.",
+     "raridade": null
+    },
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "926.000 somando 1936 e 1937.",
+     "raridade": null
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 4157000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "rep36-1000-reis-anchieta-borda-poligonal",
+     "tipo_anomalia": "outro",
+     "titulo": "1938 com borda poligonal",
+     "descricao_tecnica": "Borda poligonal em vez de serrilhada (Amato V-159A; Bentes 632.04). A fonte pergunta se é rara ou falsa.",
+     "anos": [
+      "1938"
+     ],
+     "raridade": "Rara (autenticidade discutida)",
+     "dica_foto": "Foto da borda.",
+     "confianca": "media"
+    }
+   ],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep36-2000-reis-caxias",
+   "titulo": "2.000 réis — Duque de Caxias, borda serrilhada (1936–1938)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1936,
+    "fim": 1938,
+    "texto": "1936–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 900, Al 80, Zn 20",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 9,
+      "diametro_mm": 26.5,
+      "observacao": "Espessura 2,35 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Duque de Caxias.",
+   "reverso": "Punho de espada e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1936,
+     "ano_texto": "1936",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "665.000 somando 1936 e 1937.",
+     "raridade": null
+    },
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "665.000 somando 1936 e 1937.",
+     "raridade": null
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "2.543.000 somando bordas serrilhada e poligonal.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep37-2000-reis-caxias-poligonal",
+   "titulo": "2.000 réis — Duque de Caxias, borda poligonal (KM 548)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1937,
+    "fim": 1938,
+    "texto": "1937–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 900, Al 80, Zn 20",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 9,
+      "diametro_mm": 26.5,
+      "observacao": "Espessura 2,35 mm"
+     }
+    ],
+    "borda": "Poligonal",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Duque de Caxias.",
+   "reverso": "Punho de espada e o valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Caffarelli acredita que não foi cunhada e que os exemplares seriam falsos.",
+     "raridade": "Rara (autenticidade discutida)",
+     "confirmada": false
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "2.543.000 somando bordas serrilhada e poligonal.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep36-5000-reis-santos-dumont",
+   "titulo": "5.000 réis — Santos Dumont (prata)",
+   "denominacoes": [
+    "5.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 1ª série (1935–1938)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1936,
+    "fim": 1938,
+    "texto": "1936–1938"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "600 ‰",
+    "especificacoes_por_valor": [
+     {
+      "valor": "5.000 réis",
+      "peso_g": 10,
+      "diametro_mm": 27.5,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Alberto Santos Dumont.",
+   "reverso": "Valor (desenho a conferir).",
+   "historia": "Última emissão de prata em réis (Ag 600).",
+   "datas": [
+    {
+     "ano": 1936,
+     "ano_texto": "1936",
+     "letra_monetaria": null,
+     "valores": [
+      "5.000 réis"
+     ],
+     "tiragem": 1986000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1937,
+     "ano_texto": "1937",
+     "letra_monetaria": null,
+     "valores": [
+      "5.000 réis"
+     ],
+     "tiragem": 414000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "5.000 réis"
+     ],
+     "tiragem": 994000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep38-100-reis-vargas",
+   "titulo": "100 réis — Getúlio Vargas (cuproníquel, 1938–1940)",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — série Getúlio Vargas (1938–1942)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1938,
+    "fim": 1940,
+    "texto": "1938–1940"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": 2.5,
+      "diametro_mm": 17,
+      "observacao": "Espessura 1,5 mm"
+     }
+    ],
+    "borda": "Ondulada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Getúlio Vargas à esquerda, legenda interrompida.",
+   "reverso": "Valor e ano.",
+   "historia": "Lançada para comemorar o 1º aniversário da Constituição de 10/11/1937.",
+   "datas": [
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 8106000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1940,
+     "ano_texto": "1940",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 8797000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep42-100-reis-vargas-rosa",
+   "titulo": "100 réis — Getúlio Vargas (cuproníquel \"rosa\", 1942)",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — série Getúlio Vargas (1938–1942)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1942,
+    "texto": "1942"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel rosa",
+    "teor": "Cu 880, Ni 120",
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": 2.5,
+      "diametro_mm": 17,
+      "observacao": "Espessura 1,5 mm"
+     }
+    ],
+    "borda": "Ondulada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Getúlio Vargas à esquerda, legenda interrompida.",
+   "reverso": "Valor e ano.",
+   "historia": "Mais cobre na liga, daí a cor rosada. Última emissão em réis.",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": 1285000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep38-200-reis-vargas",
+   "titulo": "200 réis — Getúlio Vargas (cuproníquel, 1938–1940)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — série Getúlio Vargas (1938–1942)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1938,
+    "fim": 1940,
+    "texto": "1938–1940"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": 3.5,
+      "diametro_mm": 19,
+      "observacao": "Espessura 1,5 mm"
+     }
+    ],
+    "borda": "Ondulada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Getúlio Vargas à esquerda, legenda interrompida.",
+   "reverso": "Valor e ano.",
+   "historia": "Lançada para comemorar o 1º aniversário da Constituição de 10/11/1937.",
+   "datas": [
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 7666000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1940,
+     "ano_texto": "1940",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 10161000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep42-200-reis-vargas-rosa",
+   "titulo": "200 réis — Getúlio Vargas (cuproníquel \"rosa\", 1942)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — série Getúlio Vargas (1938–1942)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1942,
+    "texto": "1942"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel rosa",
+    "teor": "Cu 880, Ni 120",
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": 3.5,
+      "diametro_mm": 19,
+      "observacao": "Espessura 1,5 mm"
+     }
+    ],
+    "borda": "Ondulada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Getúlio Vargas à esquerda, legenda interrompida.",
+   "reverso": "Valor e ano.",
+   "historia": "Mais cobre na liga, daí a cor rosada. Última emissão em réis.",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": 1966000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep38-300-reis-vargas",
+   "titulo": "300 réis — Getúlio Vargas (cuproníquel, 1938–1940)",
+   "denominacoes": [
+    "300 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — série Getúlio Vargas (1938–1942)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1938,
+    "fim": 1940,
+    "texto": "1938–1940"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "300 réis",
+      "peso_g": 4.5,
+      "diametro_mm": 21,
+      "observacao": "Espessura 1,7 mm"
+     }
+    ],
+    "borda": "Ondulada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Getúlio Vargas à esquerda, legenda interrompida.",
+   "reverso": "Valor e ano.",
+   "historia": "Lançada para comemorar o 1º aniversário da Constituição de 10/11/1937.",
+   "datas": [
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "300 réis"
+     ],
+     "tiragem": 12080000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1940,
+     "ano_texto": "1940",
+     "letra_monetaria": null,
+     "valores": [
+      "300 réis"
+     ],
+     "tiragem": 8124000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep42-300-reis-vargas-rosa",
+   "titulo": "300 réis — Getúlio Vargas (cuproníquel \"rosa\", 1942)",
+   "denominacoes": [
+    "300 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — série Getúlio Vargas (1938–1942)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1942,
+    "texto": "1942"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel rosa",
+    "teor": "Cu 880, Ni 120",
+    "especificacoes_por_valor": [
+     {
+      "valor": "300 réis",
+      "peso_g": 4.5,
+      "diametro_mm": 21,
+      "observacao": "Espessura 1,7 mm"
+     }
+    ],
+    "borda": "Ondulada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Getúlio Vargas à esquerda, legenda interrompida.",
+   "reverso": "Valor e ano.",
+   "historia": "Mais cobre na liga, daí a cor rosada. Última emissão em réis.",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "300 réis"
+     ],
+     "tiragem": 2020000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep38-400-reis-vargas",
+   "titulo": "400 réis — Getúlio Vargas (cuproníquel, 1938–1940)",
+   "denominacoes": [
+    "400 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — série Getúlio Vargas (1938–1942)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1938,
+    "fim": 1940,
+    "texto": "1938–1940"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": "Cu 750, Ni 250",
+    "especificacoes_por_valor": [
+     {
+      "valor": "400 réis",
+      "peso_g": 5.5,
+      "diametro_mm": 23,
+      "observacao": "Espessura 1,9 mm"
+     }
+    ],
+    "borda": "Ondulada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Getúlio Vargas à esquerda, legenda interrompida.",
+   "reverso": "Valor e ano.",
+   "historia": "Lançada para comemorar o 1º aniversário da Constituição de 10/11/1937.",
+   "datas": [
+    {
+     "ano": 1938,
+     "ano_texto": "1938",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 10620000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1940,
+     "ano_texto": "1940",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 7312000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep42-400-reis-vargas-rosa",
+   "titulo": "400 réis — Getúlio Vargas (cuproníquel \"rosa\", 1942)",
+   "denominacoes": [
+    "400 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — série Getúlio Vargas (1938–1942)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1942,
+    "texto": "1942"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel rosa",
+    "teor": "Cu 880, Ni 120",
+    "especificacoes_por_valor": [
+     {
+      "valor": "400 réis",
+      "peso_g": 5.5,
+      "diametro_mm": 23,
+      "observacao": "Espessura 1,9 mm"
+     }
+    ],
+    "borda": "Ondulada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Getúlio Vargas à esquerda, legenda interrompida.",
+   "reverso": "Valor e ano.",
+   "historia": "Mais cobre na liga, daí a cor rosada. Última emissão em réis.",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "400 réis"
+     ],
+     "tiragem": 1496000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep39-500-reis-machado-de-assis",
+   "titulo": "500 réis — Machado de Assis (1939)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 2ª série: centenários (1939)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1939,
+    "fim": 1939,
+    "texto": "1939"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 900, Al 80, Zn 20",
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 5,
+      "diametro_mm": 22.5,
+      "observacao": "Espessura 1,8 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Machado de Assis.",
+   "reverso": "Valor e as datas 1839–1939.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1939,
+     "ano_texto": "1939",
+     "letra_monetaria": null,
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": 5928000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep39-1000-reis-tobias-barreto",
+   "titulo": "1.000 réis — Tobias Barreto (1939)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 2ª série: centenários (1939)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1939,
+    "fim": 1939,
+    "texto": "1939"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 900, Al 80, Zn 20",
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": 7,
+      "diametro_mm": 24.5,
+      "observacao": "Espessura 2,1 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Tobias Barreto; marca do gravador BR (Benedito Ribeiro).",
+   "reverso": "Valor e as datas 1839–1939.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1939,
+     "ano_texto": "1939",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": 9586000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rep39-2000-reis-floriano",
+   "titulo": "2.000 réis — Floriano Peixoto (1939)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "República — Brasileiros Ilustres, 2ª série: centenários (1939)",
+   "autoridade": "Era Vargas",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1939,
+    "fim": 1939,
+    "texto": "1939"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": "Cu 900, Al 80, Zn 20",
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": 9,
+      "diametro_mm": 26.5,
+      "observacao": "Espessura 2,35 mm"
+     }
+    ],
+    "borda": "Poligonal (conforme a fonte)",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Floriano Peixoto; marca do gravador OM (Orlando Maia).",
+   "reverso": "Valor e as datas 1839–1939.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1939,
+     "ano_texto": "1939",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": 5048000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "mdb",
+    "km",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "alta",
+   "notas_pesquisa": ""
+  }
+ ]
+}

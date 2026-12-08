@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' http: data: blob: https://generativelanguage.googleapis.com https://api.anthropic.com https://commons.wikimedia.org https://upload.wikimedia.org https://api.numista.com https://*.numista.com">
+  <title>Catálogo Numismático Brasileiro</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/vitrine.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0e0c09">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <span class="moeda-icone" aria-hidden="true"></span>
+      <div>
+        <h1>Catálogo Numismático Brasileiro</h1>
+        <p class="sub">Tipos, datas, variantes e erros — com suas fotos, offline</p>
+      </div>
+    </div>
+    <div class="busca">
+      <input id="busca" type="search" placeholder="Buscar: denominação, monarca, casa, ano, erro…" autocomplete="off">
+    </div>
+    <nav class="acoes">
+      <button id="btn-nova-moeda" title="Cadastrar moeda, prova, ensaio ou prova de material">+ Nova moeda</button>
+      <button id="btn-importar" class="primario">Importar pacote</button>
+      <button id="btn-celular">📱 Celular</button>
+      <button id="btn-ia">📷 Fotos com IA</button>
+      <button id="btn-exportar">Exportar período</button>
+      <div class="menu">
+        <button id="btn-mais" aria-haspopup="true" aria-expanded="false">Mais ▾</button>
+        <div id="menu-mais" class="menu-lista" hidden>
+          <button data-acao="validar">Validar arquivo JSON…</button>
+          <button data-acao="modelo">Baixar modelo de pacote vazio</button>
+          <button data-acao="backup">Backup completo (com fotos)</button>
+          <button data-acao="restaurar">Restaurar backup…</button>
+          <button data-acao="fabrica">Reinstalar exemplos de fábrica</button>
+          <button data-acao="historico">Histórico de importações</button>
+          <hr>
+          <button data-acao="remover-periodo" class="perigo">Remover período selecionado</button>
+          <button data-acao="apagar" class="perigo">Apagar todo o catálogo</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="corpo">
+    <aside class="lateral">
+      <section>
+        <h2>Períodos</h2>
+        <ul id="lista-periodos" class="periodos"></ul>
+      </section>
+      <section>
+        <h2>Filtros</h2>
+        <label>Categoria <select id="f-categoria"><option value="">Todas</option></select></label>
+        <label>Metal <select id="f-metal"><option value="">Todos</option></select></label>
+        <label>Origem
+          <select id="f-origem"><option value="">Todas</option><option value="nacional">Brasil / Coroa portuguesa</option><option value="estrangeira">Estrangeira circulante</option></select>
+        </label>
+        <label>Confiança do registro
+          <select id="f-confianca"><option value="">Todas</option><option value="alta">Alta</option><option value="media">Média</option><option value="baixa">Baixa (a conferir)</option></select>
+        </label>
+        <label class="chk"><input type="checkbox" id="f-com-variantes"> Só com variantes/erros</label>
+        <label class="chk"><input type="checkbox" id="f-sem-foto"> Só sem foto do Tipo</label>
+        <label class="chk"><input type="checkbox" id="f-possuo"> Só o que eu possuo</label>
+        <button id="btn-limpar-filtros" class="link">Limpar filtros</button>
+      </section>
+      <section id="painel-periodo" class="painel-periodo"></section>
+    </aside>
+
+    <main>
+      <section id="hero" class="hero"></section>
+      <div id="resumo" class="resumo"></div>
+      <div id="grade" class="grade" aria-live="polite"></div>
+      <div id="vazio" class="vazio" hidden>
+        <h2>Catálogo vazio</h2>
+        <p>Importe um pacote de período (<code>.json</code>) ou reinstale os exemplos de fábrica.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Detalhe do Tipo -->
+  <dialog id="dlg-tipo" class="dlg dlg-grande">
+    <div id="tipo-conteudo"></div>
+  </dialog>
+
+  <!-- Importação -->
+  <dialog id="dlg-importar" class="dlg">
+    <form method="dialog" id="form-importar">
+      <h2>Importar pacote de período</h2>
+      <p>Selecione um ou mais arquivos <code>.json</code> no formato <em>pacote-periodo</em>. Cada arquivo é validado antes de entrar no catálogo.</p>
+      <input type="file" id="arq-importar" accept=".json,application/json" multiple>
+      <fieldset>
+        <legend>Se o período já existir</legend>
+        <label class="chk"><input type="radio" name="modo" value="mesclar" checked> <strong>Mesclar</strong> — acrescenta Tipos, datas e variantes novas e atualiza os campos preenchidos; nada é apagado.</label>
+        <label class="chk"><input type="radio" name="modo" value="substituir"> <strong>Substituir</strong> — os Tipos do período passam a ser exatamente os do pacote.</label>
+        <p class="nota">Fotos e dados da sua coleção (possuo / estado / notas) são sempre preservados.</p>
+      </fieldset>
+      <div id="importar-relatorio" class="relatorio"></div>
+      <menu>
+        <button value="cancelar" formnovalidate>Fechar</button>
+        <button id="btn-confirmar-importar" class="primario" value="ok" disabled>Importar</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <!-- Fotos com IA -->
+  <dialog id="dlg-ia" class="dlg dlg-grande">
+    <header class="dlg-topo">
+      <div><h2>Fotos com IA</h2><p class="nota">A IA busca e confere as fotos e grava direto no catálogo. Suas fotos colocadas à mão nunca são trocadas.</p></div>
+      <button id="ia-btn-fechar" class="fechar" aria-label="Fechar">×</button>
+    </header>
+    <nav class="abas">
+      <button data-aba="ref">Fotos de catálogo</button>
+      <button data-aba="minhas">Minhas moedas</button>
+      <button data-aba="site">De outros sites</button>
+      <button data-aba="revisar">Para conferir<span id="ia-n-revisar"></span></button>
+      <button data-aba="conf">Configuração</button>
+    </nav>
+
+    <section class="ia-aba" data-aba="ref">
+      <p>Para cada Tipo sem foto, busca imagens no Wikimedia Commons (e no Numista, se tiver chave), a IA escolhe o anverso e o reverso certos e grava com autor e licença.</p>
+      <div class="ia-linha">
+        <label>Quais Tipos <select id="ia-escopo"><option value="periodo">Período selecionado</option><option value="todos">Todos os períodos</option></select></label>
+        <label>Limite (0 = todos) <input id="ia-limite" type="number" min="0" value="0"></label>
+        <label class="chk"><input type="checkbox" id="ia-refazer"> Refazer também os que já têm foto</label>
+      </div>
+      <menu><button id="ia-btn-ref" class="primario">Buscar fotos de catálogo</button></menu>
+    </section>
+
+    <section class="ia-aba" data-aba="minhas" hidden>
+      <div id="ia-soltar" class="ia-soltar">
+        <p><b>Arraste aqui as fotos das suas moedas</b> (pode ser uma pasta inteira de uma vez)</p>
+        <p class="nota">Uma moeda por foto, ou anverso e reverso lado a lado. A IA identifica Tipo, ano e variante, recorta e grava na data certa.</p>
+        <button id="ia-btn-minhas" class="primario">…ou escolher fotos</button>
+        <input type="file" id="ia-arquivos" accept="image/*" multiple hidden>
+      </div>
+      <label class="chk"><input type="checkbox" id="ia-possuo" checked> Marcar "possuo" nas moedas identificadas</label>
+    </section>
+
+    <section class="ia-aba" data-aba="site" hidden>
+      <div class="ia-linha">
+        <label>Nome do site <input id="ia-site-nome" type="text" placeholder="ex.: Moedas do Brasil"></label>
+        <label>Endereço da página (opcional) <input id="ia-site-url" type="url" placeholder="https://…"></label>
+      </div>
+      <div id="ia-site-soltar" class="ia-soltar" tabindex="0">
+        <p><b>No site, clique com o botão direito na foto → "Copiar imagem" e aperte Ctrl+V aqui</b></p>
+        <p class="nota">Também pode arrastar fotos salvas ou o .zip do seu puxador de fotos. A IA identifica a moeda, recorta e grava como <b>foto de catálogo</b>, com o nome do site no crédito. Não marca "possuo".</p>
+        <button id="ia-btn-site" class="primario">…ou escolher arquivos (fotos ou .zip)</button>
+        <input type="file" id="ia-site-arquivos" accept="image/*,.zip,application/zip" multiple hidden>
+      </div>
+      <p class="nota">As fotos desses sites pertencem a eles. Use só no seu catálogo pessoal. Fotos suas nunca são trocadas.</p>
+    </section>
+
+    <section class="ia-aba" data-aba="revisar" hidden>
+      <div id="ia-revisar-barra" class="ia-barra" hidden>
+        <span class="nota">Clique numa foto para ampliar. Marque a caixinha para escolher várias.</span>
+        <button id="ia-btn-todas-rev">Selecionar todas</button>
+        <button id="ia-btn-aceitar-sel" class="primario" disabled>Aceitar selecionadas</button>
+        <button id="ia-btn-descartar-sel" class="perigo" disabled>Descartar selecionadas</button>
+      </div>
+      <div id="ia-revisar" class="ia-minis"></div>
+    </section>
+
+    <section class="ia-aba" data-aba="conf" hidden>
+      <div class="ia-linha">
+        <label>IA usada <select id="ia-provedor"><option value="gemini">Gemini (Google)</option><option value="claude">Claude (Anthropic)</option></select></label>
+        <label>Itens ao mesmo tempo <input id="ia-paralelo" type="number" min="1" max="8" value="4"></label>
+      </div>
+      <div class="ia-linha">
+        <label>Chave do Gemini <input id="ia-chave-gemini" type="password" autocomplete="off" placeholder="AIza…"></label>
+        <label>Modelo do Gemini <input id="ia-modelo-gemini" type="text" placeholder="gemini-3.5-flash-lite"></label>
+      </div>
+      <div class="ia-linha">
+        <label>Chave do Claude <input id="ia-chave-claude" type="password" autocomplete="off" placeholder="sk-ant-…"></label>
+        <label>Modelo do Claude <input id="ia-modelo-claude" type="text" placeholder="claude-opus-5-5"></label>
+      </div>
+      <div class="ia-linha">
+        <label>Chave do Numista (opcional) <input id="ia-chave-numista" type="password" autocomplete="off"></label>
+        <label class="chk"><input type="checkbox" id="ia-livre"> Só fotos de licença livre (CC / domínio público)</label>
+      </div>
+      <p class="nota">As chaves ficam guardadas só neste navegador, neste computador. Não use este app num computador compartilhado com as chaves salvas.</p>
+      <menu><button id="ia-btn-salvar" class="primario">Salvar configuração</button></menu>
+    </section>
+
+    <div class="ia-andamento">
+      <progress id="ia-progresso" value="0" max="1"></progress> <span id="ia-status"></span>
+      <button id="ia-btn-parar" class="perigo" hidden>Parar</button>
+    </div>
+    <div id="ia-galeria-barra" class="ia-barra" hidden>
+      <span id="ia-galeria-info" class="nota"></span>
+      <button id="ia-btn-todas">Selecionar todas</button>
+      <button id="ia-btn-manter-sel" disabled>✓ Manter selecionadas</button>
+      <button id="ia-btn-excluir-sel" class="perigo" disabled>Excluir selecionadas</button>
+    </div>
+    <div id="ia-minis" class="ia-minis"></div>
+    <ul id="ia-log" class="ia-log"></ul>
+  </dialog>
+
+  <!-- Fotos com IA: visor ampliado -->
+  <dialog id="dlg-ia-ver" class="dlg ia-ver">
+    <header class="dlg-topo">
+      <div><h2 id="ia-ver-titulo"></h2><p id="ia-ver-pos" class="nota"></p></div>
+      <button id="ia-ver-fechar" class="fechar" aria-label="Fechar">×</button>
+    </header>
+    <div class="ia-ver-corpo">
+      <button id="ia-ver-ant" class="ia-seta" aria-label="Anterior">‹</button>
+      <img id="ia-ver-img" alt="">
+      <button id="ia-ver-prox" class="ia-seta" aria-label="Próxima">›</button>
+    </div>
+    <div id="ia-ver-info"></div>
+    <menu>
+      <button id="ia-ver-nao" class="perigo"></button>
+      <button id="ia-ver-sim" class="primario"></button>
+    </menu>
+    <p class="nota">Teclado: ← → navegar · Enter aceita/mantém · Delete exclui/descarta</p>
+  </dialog>
+
+  <!-- Mensagens genéricas -->
+  <dialog id="dlg-msg" class="dlg">
+    <form method="dialog">
+      <h2 id="msg-titulo"></h2>
+      <div id="msg-corpo"></div>
+      <menu id="msg-botoes"><button value="ok" class="primario">OK</button></menu>
+    </form>
+  </dialog>
+
+  <!-- Visualizador de foto -->
+  <dialog id="dlg-foto" class="dlg dlg-foto">
+    <form method="dialog"><button class="fechar" aria-label="Fechar">×</button></form>
+    <img id="foto-grande" alt="">
+    <p id="foto-legenda"></p>
+  </dialog>
+
+  <input type="file" id="arq-foto" accept="image/*" hidden>
+  <input type="file" id="arq-generico" accept=".json,application/json" hidden>
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="js/schema.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/imagens.js"></script>
+  <script src="js/dados.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/ia.js"></script>
+  <script src="js/qr.js"></script>
+  <script src="js/ponte.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/ponte-ui.js"></script>
+  <script src="js/vistas.js"></script>
+  <script src="js/apk-nativo.js"></script>
+</body>
+</html>

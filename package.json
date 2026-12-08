@@ -1,0 +1,75 @@
+{
+  "name": "catalogo-numismatico-br",
+  "productName": "Catalogo Numismatico BR",
+  "version": "2.1.0",
+  "description": "Catálogo numismático brasileiro offline: tipos, datas, variantes/erros e fotos, importados por pacotes de período em JSON.",
+  "main": "electron/main.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "seed": "node ferramentas/gerar-seed.js",
+    "validar": "node ferramentas/validar-pacotes.js",
+    "dist": "npm run seed && electron-builder --win nsis portable --publish never",
+    "dist:portable": "npm run seed && electron-builder --win portable --publish never",
+    "moderno": "node ferramentas/gerar-moderno.js && npm run seed",
+    "www": "npm run seed && node ferramentas/preparar-www.js",
+    "android:preparar": "npm run www && npx cap sync android",
+    "fotos:referencias": "node ferramentas/fotos/buscar-referencias.mjs",
+    "fotos:minhas": "node ferramentas/fotos/classificar-minhas-fotos.mjs",
+    "fotos:montar": "node ferramentas/fotos/montar-saida.mjs",
+    "test:ponte": "node ferramentas/testar-ponte.js"
+  },
+  "dependencies": {
+    "@capacitor-mlkit/barcode-scanning": "^7.0.0",
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/filesystem": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "@anthropic-ai/sdk": "^1.17.0",
+    "sharp": "^0.35.6"
+  },
+  "build": {
+    "appId": "br.local.catalogo-numismatico",
+    "productName": "Catalogo Numismatico BR",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "manifest.webmanifest",
+      "css/**",
+      "js/**",
+      "assets/**",
+      "schema/**",
+      "exemplos/**",
+      "dados/**",
+      "electron/**",
+      "package.json",
+      "!apk/**",
+      "!android/**",
+      "!www/**",
+      "!node_modules/@capacitor/**",
+      "!node_modules/@capacitor-mlkit/**"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Catálogo Numismático"
+    },
+    "portable": {
+      "artifactName": "CatalogoNumismatico-Portatil-${version}.exe"
+    }
+  }
+}

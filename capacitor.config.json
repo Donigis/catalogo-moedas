@@ -1,0 +1,12 @@
+{
+  "appId": "br.local.catalogonumismatico",
+  "appName": "Numismática BR",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

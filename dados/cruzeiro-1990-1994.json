@@ -1,0 +1,1090 @@
+{
+ "formato": "catalogo-numismatico-br/pacote-periodo",
+ "versao_schema": "1.3.0",
+ "versao_pacote": "2026.12.08-1",
+ "gerado_em": "2026-12-08",
+ "periodo": {
+  "id": "cruzeiro-1990-1994",
+  "nome": "Cruzeiro (1990) e Cruzeiro Real (1993–1994)",
+  "inicio": 1990,
+  "fim": 1994,
+  "ordem": 8,
+  "descricao": "Cruzeiro do Plano Collor (16/03/1990; 1 cruzeiro = 1 cruzado novo) e Cruzeiro Real (01/08/1993; 1 CR$ = 1.000 Cr$), até o Real."
+ },
+ "aviso_metodologico": "Desenhos e anos conforme a Wikipédia; pesos e diâmetros não publicados ali. Há conflito entre fontes sobre qual face traz o animal (anverso/reverso).",
+ "fontes": [
+  {
+   "id": "bentes",
+   "referencia": "BENTES, Rodrigo Maldonado. Moedas Brasileiras — Catálogo Bentes (edições sucessivas).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "lmb",
+   "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "km",
+   "referencia": "Standard Catalog of World Coins (Krause/KM) — Brasil.",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "bcb",
+   "referencia": "Banco Central do Brasil — Cédulas e Moedas.",
+   "tipo": "oficial",
+   "url": "https://www.bcb.gov.br/cedulasemoedas"
+  },
+  {
+   "id": "wiki",
+   "referencia": "Wikipédia: \"Cruzeiro (1990–1993)\" e \"Cruzeiro real\".",
+   "tipo": "enciclopedia",
+   "url": "https://pt.wikipedia.org/wiki/Cruzeiro_(1990%E2%80%931993)"
+  }
+ ],
+ "tipos_obsoletos": [
+  "cz2-1990"
+ ],
+ "tipos": [
+  {
+   "id": "cr90-1-cruzeiro",
+   "titulo": "1 cruzeiro — Cruzeiro do Sul / losango da bandeira (1990)",
+   "denominacoes": [
+    "1 cruzeiro"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1990) — 1ª família: trabalhadores",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1990,
+    "fim": 1990,
+    "texto": "1990"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Trecho do losango da Bandeira com a constelação do Cruzeiro do Sul.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "cr90-5-cruzeiros",
+   "titulo": "5 cruzeiros — Salineiro",
+   "denominacoes": [
+    "5 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1990) — 1ª família: trabalhadores",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1990,
+    "fim": 1992,
+    "texto": "1990–1992"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Trabalhador de salina (salineiro).",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1991,
+     "ano_texto": "1991",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1992,
+     "ano_texto": "1992",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada. Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cr90-10-cruzeiros",
+   "titulo": "10 cruzeiros — Seringueiro",
+   "denominacoes": [
+    "10 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1990) — 1ª família: trabalhadores",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1990,
+    "fim": 1992,
+    "texto": "1990–1992"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Seringueiro.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1991,
+     "ano_texto": "1991",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1992,
+     "ano_texto": "1992",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Anos não informados na fonte. Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "cr90-50-cruzeiros",
+   "titulo": "50 cruzeiros — Baiana (vendedora de feira)",
+   "denominacoes": [
+    "50 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1990) — 1ª família: trabalhadores",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1990,
+    "fim": 1992,
+    "texto": "1990–1992"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Baiana vendendo em feira livre.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1991,
+     "ano_texto": "1991",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1992,
+     "ano_texto": "1992",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Fonte só mostra 1991. Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "cr90-100-cruzeiros",
+   "titulo": "100 cruzeiros — Peixe-boi",
+   "denominacoes": [
+    "100 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1992) — 2ª família: fauna ameaçada",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1992,
+    "fim": 1993,
+    "texto": "1992–1993"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Peixe-boi.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1992,
+     "ano_texto": "1992",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1993,
+     "ano_texto": "1993",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "cr90-500-cruzeiros",
+   "titulo": "500 cruzeiros — Tartaruga-marinha",
+   "denominacoes": [
+    "500 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1992) — 2ª família: fauna ameaçada",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1992,
+    "fim": 1993,
+    "texto": "1992–1993"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Tartaruga-marinha.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1992,
+     "ano_texto": "1992",
+     "letra_monetaria": null,
+     "valores": [
+      "500 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1993,
+     "ano_texto": "1993",
+     "letra_monetaria": null,
+     "valores": [
+      "500 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "cr90-1000-cruzeiros",
+   "titulo": "1.000 cruzeiros — Acará (peixe-anjo)",
+   "denominacoes": [
+    "1.000 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1992) — 2ª família: fauna ameaçada",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1992,
+    "fim": 1993,
+    "texto": "1992–1993"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Acará (peixe-anjo).",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "Lançada no fim de 1992.",
+   "datas": [
+    {
+     "ano": 1992,
+     "ano_texto": "1992",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1993,
+     "ano_texto": "1993",
+     "letra_monetaria": null,
+     "valores": [
+      "1.000 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "cr90-5000-cruzeiros-tiradentes",
+   "titulo": "5.000 cruzeiros — Bicentenário da morte de Tiradentes (1992)",
+   "denominacoes": [
+    "5.000 cruzeiros"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro (1990–1993) — comemorativas",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1992,
+    "fim": 1992,
+    "texto": "1992"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5.000 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Busto de Tiradentes; LIBERDADE · CIDADANIA · TIRADENTES.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "Comemorativa de circulação comum: 200 anos da morte de Tiradentes (1792–1992).",
+   "datas": [
+    {
+     "ano": 1992,
+     "ano_texto": "1992",
+     "letra_monetaria": null,
+     "valores": [
+      "5.000 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "cr90-500-cruzeiros-americas",
+   "titulo": "500 cruzeiros prata — 500 anos do Descobrimento da América",
+   "denominacoes": [
+    "500 cruzeiros"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro (1990–1993) — coleção (prata)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1991,
+    "fim": 1991,
+    "texto": "1991"
+   },
+   "situacao_legal": "Não circulante.",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "500 anos do Descobrimento da América (1492–1992).",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1991,
+     "ano_texto": "1991",
+     "letra_monetaria": null,
+     "valores": [
+      "500 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "As tabelas da fonte dão 1991; o texto diz 1992.",
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cr90-2000-cruzeiros-eco92",
+   "titulo": "2.000 cruzeiros prata — Eco-92",
+   "denominacoes": [
+    "2.000 cruzeiros"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro (1990–1993) — coleção (prata)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1992,
+    "fim": 1992,
+    "texto": "1992"
+   },
+   "situacao_legal": "Não circulante.",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Conferência da ONU sobre Meio Ambiente (Rio de Janeiro, 1992).",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1992,
+     "ano_texto": "1992",
+     "letra_monetaria": null,
+     "valores": [
+      "2.000 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "crr-5-cruzeiros-reais",
+   "titulo": "5 cruzeiros reais — Araras",
+   "denominacoes": [
+    "5 cruzeiros reais"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro Real (1993–1994) — fauna",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1993,
+    "fim": 1994,
+    "texto": "1993–1994"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 cruzeiros reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Araras.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1993,
+     "ano_texto": "1993",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "crr-10-cruzeiros-reais",
+   "titulo": "10 cruzeiros reais — Tamanduá-bandeira",
+   "denominacoes": [
+    "10 cruzeiros reais"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro Real (1993–1994) — fauna",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1993,
+    "fim": 1994,
+    "texto": "1993–1994"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 cruzeiros reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Tamanduá-bandeira.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1993,
+     "ano_texto": "1993",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "crr-50-cruzeiros-reais",
+   "titulo": "50 cruzeiros reais — Onças-pintadas",
+   "denominacoes": [
+    "50 cruzeiros reais"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro Real (1993–1994) — fauna",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1993,
+    "fim": 1994,
+    "texto": "1993–1994"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 cruzeiros reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Onças-pintadas.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1993,
+     "ano_texto": "1993",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "crr-100-cruzeiros-reais",
+   "titulo": "100 cruzeiros reais — Lobo-guará",
+   "denominacoes": [
+    "100 cruzeiros reais"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro Real (1993–1994) — fauna",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1993,
+    "fim": 1994,
+    "texto": "1993–1994"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 cruzeiros reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Lobo-guará.",
+   "reverso": "Valor, BRASIL e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1993,
+     "ano_texto": "1993",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzeiros reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzeiros reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  }
+ ]
+}

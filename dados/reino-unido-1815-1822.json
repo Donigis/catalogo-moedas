@@ -1,0 +1,404 @@
+{
+  "formato": "catalogo-numismatico-br/pacote-periodo",
+  "versao_schema": "1.0.0",
+  "versao_pacote": "2026.12.06-1",
+  "gerado_em": "2026-12-06",
+  "periodo": {
+    "id": "reino-unido-1815-1822",
+    "nome": "Reino Unido de Portugal, Brasil e Algarves (1815–1822)",
+    "inicio": 1815,
+    "fim": 1822,
+    "ordem": 2,
+    "descricao": "Da elevação do Brasil a Reino Unido (16/12/1815) à Independência (07/09/1822). Abrange o fim da regência de D. João (até a morte de D. Maria I, 20/03/1816), a aclamação de D. João VI no Rio (06/02/1818), a volta do rei a Lisboa (26/04/1821) e a regência de D. Pedro. A Peça da Coroação (6.400 réis de 1822, D. Pedro I) e as demais moedas imperiais ficam no pacote do Império."
+  },
+  "aviso_metodologico": "Tiragens anuais por casa da moeda não estão publicadas para este período e aparecem como 'Desconhecida / Não documentada'. Um total de 29.154 peças de 6.400 réis (1818–1822) citado por um comerciante europeu não foi confirmado em catálogo e por isso está só na nota do Tipo, sem entrar em 'tiragem'. Peso só foi informado quando deriva do padrão legal (peça de 6.400 réis = 4 oitavas de ouro de 22 quilates ≈ 14,34 g). Os sites de catálogo (Numista, ResearchGate) não puderam ser abertos diretamente nesta pesquisa. As atribuições de casa da moeda e ano vêm de trechos de busca desses sites e de um artigo de numismática brasileira ('Noções de Numismática Brasileira IV'). Toda combinação marcada 'a conferir' deve ser checada no Bentes ou no Livro das Moedas do Brasil.",
+  "fontes": [
+    { "id": "bentes", "referencia": "BENTES, Rodrigo Maldonado. Moedas do Brasil / Catálogo Bentes.", "tipo": "catalogo", "url": null },
+    { "id": "lmb", "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).", "tipo": "catalogo", "url": null },
+    { "id": "prober", "referencia": "PROBER, Kurt. Catálogo das Moedas Brasileiras.", "tipo": "catalogo", "url": null },
+    { "id": "km", "referencia": "Standard Catalog of World Coins (Krause/KM), 1801–1900 — Brasil: KM 324 (320 réis), 325 (640 réis), 326 (960 réis), 327 (4000 réis), 328 (6400 réis).", "tipo": "catalogo", "url": null },
+    { "id": "numista", "referencia": "Numista — fichas de D. João VI (Brasil): 960 réis, 640 réis, 320 réis, 75 réis (Minas) e 37½ réis.", "tipo": "base_online", "url": "https://en.numista.com/catalogue/brazil_section-7.html" },
+    { "id": "nocoes-iv", "referencia": "Noções de Numismática Brasileira (IV) — lista das moedas de prata e cobre do reinado de D. João VI por casa da moeda.", "tipo": "artigo_academico", "url": "https://www.researchgate.net/publication/322609674_Nocoes_de_Numismatica_Brasileira_IV" },
+    { "id": "vintem-ouro", "referencia": "O vintém de ouro (37½ e 75 réis) — artigo de divulgação numismática.", "tipo": "artigo_academico", "url": "https://hinsching.wordpress.com/2020/06/22/o-vintem-de-ouro-37-reis-75-reis/" },
+    { "id": "numis-mus", "referencia": "Numis.mus.br — coleção D. João VI: 960 réis com carimbo Cuyabá e Mato Grosso (1820).", "tipo": "base_online", "url": "https://numis.mus.br/colecao-de-moedas-d-joao-vi/moeda-960-reis-carimbo-cuyaba-e-mato-grosso-d-j-vi-reino-unido-1820/" },
+    { "id": "bdor", "referencia": "BDOR (comércio de ouro, França) — ficha do 6400 réis 1818–1822 (cita tiragem total).", "tipo": "leilao", "url": "https://www.bdor.fr/numismatique/6400-reis-or-1818-a-1822" },
+    { "id": "leiloes", "referencia": "Catálogos de leilões (Heritage, NumisBids, Moeda & Metal) — confirmação de existência de peças.", "tipo": "leilao", "url": null },
+    { "id": "pkg-colonia", "referencia": "Pacote 'colonia-1500-1815' deste catálogo (Tipos anteriores ainda em circulação).", "tipo": "outro", "url": null }
+  ],
+  "tipos": [
+    {
+      "id": "ru-6400-pr",
+      "titulo": "Peça de 6.400 réis do Príncipe Regente (últimas datas, 1815–1817)",
+      "denominacoes": ["6.400 réis (peça)"],
+      "categoria": "moeda_nacional",
+      "familia": "Sistema de escudos (1727+)",
+      "autoridade": "D. João, Príncipe Regente (rei de fato a partir de 20/03/1816, aclamado em 06/02/1818)",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B) — a conferir"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1815, "fim": 1817, "texto": "1815–1817 neste pacote (o Tipo começa em 1805; ver pacote Colônia, Tipo col-escudos-pr-joao)" },
+      "situacao_legal": "Curso legal em todo o Reino Unido.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "6.400 réis", "peso_g": 14.34, "diametro_mm": null, "observacao": "4 oitavas (padrão legal)." } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Busto do Príncipe Regente à direita; legenda JOANNES D G PORT ET ALG P REGENS.",
+      "reverso": "Armas coroadas de Portugal; data e letra monetária.",
+      "historia": "A legenda de Príncipe Regente continuou em uso mesmo depois que D. João se tornou rei de fato, com a morte de D. Maria I em 1816. Só mudou com a aclamação de 1818. Por isso, peças de 1816 e 1817 ainda trazem P REGENS.",
+      "datas": [
+        { "ano": 1815, "ano_texto": "1815", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "16/12/1815: o Brasil é elevado a Reino Unido de Portugal, Brasil e Algarves.", "raridade": null },
+        { "ano": 1816, "ano_texto": "1816", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "20/03/1816: morte de D. Maria I no Rio. D. João passa a rei, mas a legenda P REGENS é mantida.", "raridade": null },
+        { "ano": 1817, "ano_texto": "1817", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Revolução Pernambucana (mar.–mai. 1817). Último ano com busto de Príncipe Regente.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "ru-6400-pr-data-emendada", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Cunhos de reverso reaproveitados com o último algarismo regravado. Os anos exatos devem ser conferidos no Bentes.", "anos": [], "raridade": null, "dica_foto": "Macro da data mostrando o algarismo subjacente.", "confianca": "media" },
+        { "id": "ru-6400-pr-falsas", "tipo_anomalia": "falsificacao_moderna", "titulo": "Falsificações modernas", "descricao_tecnica": "Peça de ouro muito copiada. Os indícios são peso fora de ≈ 14,3 g, serrilha irregular e relevo pastoso, típico de fundição.", "anos": [], "raridade": null, "dica_foto": "Borda e peça na balança.", "confianca": "alta" }
+      ],
+      "referencias": ["bentes", "lmb", "km", "pkg-colonia"],
+      "confianca": "media",
+      "notas_pesquisa": "Confirmar se a Bahia (B) cunhou peças de 6.400 réis de PR em 1815–1817."
+    },
+    {
+      "id": "ru-6400-jvi",
+      "titulo": "Peça de 6.400 réis de D. João VI (1818–1822)",
+      "denominacoes": ["6.400 réis (peça)"],
+      "categoria": "moeda_nacional",
+      "familia": "Sistema de escudos (1727+)",
+      "autoridade": "D. João VI",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1818, "fim": 1822, "texto": "1818–1822" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "6.400 réis", "peso_g": 14.34, "diametro_mm": null, "observacao": "Padrão legal de 4 oitavas; KM 328." } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Busto laureado de D. João VI à direita; legenda JOANNES VI D G PORT BRAS ET ALG REX.",
+      "reverso": "Armas coroadas e ornamentadas do Reino Unido; data e letra R.",
+      "historia": "Primeiras peças com o título de rei e a menção ao Brasil (BRAS) na legenda, refletindo o Reino Unido. Fontes de catálogo registram apenas a Casa do Rio de Janeiro para este Tipo.",
+      "datas": [
+        { "ano": 1818, "ano_texto": "1818", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "06/02/1818: aclamação de D. João VI no Rio de Janeiro. Primeiro ano do busto real com BRAS na legenda.", "raridade": null },
+        { "ano": 1819, "ano_texto": "1819", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": 1820, "ano_texto": "1820", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Agosto de 1820: Revolução Liberal do Porto, que exige a volta do rei.", "raridade": null },
+        { "ano": 1821, "ano_texto": "1821", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "26/04/1821: D. João VI volta a Lisboa e leva parte das reservas metálicas do Banco do Brasil. Começa a escassez de moeda. D. Pedro fica como regente.", "raridade": null },
+        { "ano": 1822, "ano_texto": "1822", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Último ano com efígie de D. João VI no Brasil. 07/09/1822: Independência. Em dezembro de 1822 é cunhada a Peça da Coroação de D. Pedro I (pacote do Império).", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "ru-6400-jvi-data-emendada", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Algarismo final regravado no cunho do reverso. Os anos exatos devem ser conferidos no Bentes.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" },
+        { "id": "ru-6400-jvi-confusao-lisboa", "tipo_anomalia": "outro", "titulo": "Não confundir com a peça de Lisboa (KM 364 de Portugal)", "descricao_tecnica": "Lisboa também cunhou peças de 6.400 réis de D. João VI (ex.: 1822), sem letra monetária e catalogadas em Portugal. A peça brasileira tem a letra R no reverso.", "anos": ["1822"], "raridade": null, "dica_foto": "Reverso mostrando a presença ou ausência da letra R.", "confianca": "alta" },
+        { "id": "ru-6400-jvi-falsas", "tipo_anomalia": "falsificacao_moderna", "titulo": "Falsificações modernas", "descricao_tecnica": "Os mesmos indícios da peça de PR: peso, serrilha e relevo de fundição.", "anos": [], "raridade": null, "dica_foto": "Borda e balança.", "confianca": "alta" }
+      ],
+      "referencias": ["km", "bentes", "lmb", "bdor", "leiloes"],
+      "confianca": "alta",
+      "notas_pesquisa": "Um comerciante francês (BDOR) cita a tiragem total de 29.154 peças para 1818–1822, sem fonte primária e sem divisão por ano. Por isso o número não foi lançado nas datas."
+    },
+    {
+      "id": "ru-4000-jvi",
+      "titulo": "4.000 réis de ouro de D. João VI (1818–1822)",
+      "denominacoes": ["4.000 réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Ouro de padrão provincial",
+      "autoridade": "D. João VI",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "outras casas — a conferir (o KM numera o tipo como 327.1, o que indica mais de uma variedade de casa)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1818, "fim": 1822, "texto": "1818–1822" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Ouro", "teor": "22 quilates (≈ 916,7‰)", "especificacoes_por_valor": [ { "valor": "4.000 réis", "peso_g": null, "diametro_mm": null, "observacao": "Peso não confirmado nas fontes consultadas." } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Armas coroadas do Reino Unido com o valor 4000 e legenda de D. João VI (desenho a conferir).",
+      "reverso": "Cruz da Ordem de Cristo com data e letra (desenho a conferir).",
+      "historia": "Valor herdado do padrão provincial de ouro, sem efígie, coexistindo com a peça de 6.400 réis.",
+      "datas": [
+        { "ano": null, "ano_texto": "1818–1822 (anos e letras a conferir)", "letra_monetaria": "R (outras a conferir)", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1818: aclamação de D. João VI.", "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["km", "bentes"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Só a existência do tipo (KM 327.1, 1818–1822) foi confirmada. Desenho, casas e anos precisam de conferência no Bentes ou no LMB."
+    },
+    {
+      "id": "ru-960-pr",
+      "titulo": "960 réis recunhado do Príncipe Regente (últimas datas, 1815–1818)",
+      "denominacoes": ["960 réis (patacão)"],
+      "categoria": "recunho",
+      "familia": "Recunhos sobre 8 reales",
+      "autoridade": "D. João, Príncipe Regente",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": "8 reales hispano-americanos (busto de Carlos III, Carlos IV e Fernando VII; colunários)" },
+      "periodo_emissao": { "inicio": 1815, "fim": 1818, "texto": "1815–1818 neste pacote (o Tipo começa em 1810; ver pacote Colônia, Tipo col-960-recunho-pr)" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Prata", "teor": "O da moeda hospedeira (≈ 896–903‰ nos 8 reales de busto)", "especificacoes_por_valor": [ { "valor": "960 réis", "peso_g": null, "diametro_mm": null, "observacao": "Herdados do 8 reales (≈ 27 g, ≈ 39–40 mm); não fixados." } ], "borda": "Herdada da hospedeira ou nova serrilha", "tecnica_fabrico": "Recunho em balancim sem refundição", "observacao": "" },
+      "anverso": "Armas coroadas entre o valor 960; legenda com P REGENS.",
+      "reverso": "Cruz da Ordem de Cristo sobre esfera armilar; data e letra.",
+      "historia": "Mantido como no período anterior até a adoção do desenho de D. João VI (1818).",
+      "datas": [
+        { "ano": 1815, "ano_texto": "1815", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Elevação a Reino Unido (16/12/1815).", "raridade": null },
+        { "ano": 1816, "ano_texto": "1816", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Morte de D. Maria I.", "raridade": null },
+        { "ano": 1817, "ano_texto": "1817", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Revolução Pernambucana; ocupação da Banda Oriental (futura Cisplatina) pelas tropas luso-brasileiras desde 1816–17, o que reforça a entrada de prata platina.", "raridade": null },
+        { "ano": 1818, "ano_texto": "1818 (a conferir)", "letra_monetaria": "R / B — a conferir", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Ano de transição para a legenda de D. João VI. Confirmar a existência de 960 réis PR datados de 1818.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "ru-960-pr-subtipo", "tipo_anomalia": "recunho", "titulo": "Subtipo visível do 8 reales", "descricao_tecnica": "Restos do busto, das colunas, da legenda ou da data espanhola sob o desenho brasileiro, porque o disco não foi refundido. Peças com a data da hospedeira legível são as mais procuradas.", "anos": ["1815", "1816", "1817"], "raridade": null, "dica_foto": "Luz rasante sobre a área com o desenho antigo, anotando o que se lê.", "confianca": "alta" },
+        { "id": "ru-960-pr-data-emendada", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Algarismo final regravado no cunho do reverso.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" }
+      ],
+      "referencias": ["bentes", "lmb", "km", "pkg-colonia"],
+      "confianca": "media",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "ru-960-jvi",
+      "titulo": "960 réis recunhado de D. João VI (1818–1822)",
+      "denominacoes": ["960 réis (patacão)"],
+      "categoria": "recunho",
+      "familia": "Recunhos sobre 8 reales",
+      "autoridade": "D. João VI",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": "8 reales hispano-americanos e outras moedas de prata de módulo semelhante" },
+      "periodo_emissao": { "inicio": 1818, "fim": 1822, "texto": "1818–1822 (KM 326.1 Rio; KM 326.2 Bahia)" },
+      "situacao_legal": "Curso legal. A diferença entre o custo do 8 reales e o valor de 960 réis era lucro de senhoriagem da Fazenda.",
+      "tecnico": { "metal": "Prata", "teor": "O da moeda hospedeira", "especificacoes_por_valor": [ { "valor": "960 réis", "peso_g": null, "diametro_mm": null, "observacao": "Herdados da hospedeira (≈ 27 g); não fixados." } ], "borda": "Herdada ou nova serrilha", "tecnica_fabrico": "Recunho em balancim", "observacao": "" },
+      "anverso": "Armas coroadas do Reino Unido de Portugal, Brasil e Algarves (escudo português sobre esfera armilar) entre o valor 960; legenda JOANNES VI D G PORT BRAS ET ALG REX.",
+      "reverso": "Cruz da Ordem de Cristo sobre esfera armilar; legenda com data e letra monetária (detalhes da legenda a conferir).",
+      "historia": "O novo desenho incorpora as armas do Reino Unido, criadas em 1816, com a esfera armilar representando o Brasil. Foi o carro-chefe da prata circulante até a Independência e, com novas legendas, continuou no Império.",
+      "datas": [
+        { "ano": 1818, "ano_texto": "1818", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano com o nome de D. João VI rei, após a aclamação de 06/02/1818.", "raridade": null },
+        { "ano": 1819, "ano_texto": "1819", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": 1820, "ano_texto": "1820", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Segundo o artigo 'Noções IV', a Bahia começa a cunhar a prata de D. João VI em 1820. Revolução do Porto.", "raridade": null },
+        { "ano": 1821, "ano_texto": "1821", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Volta do rei a Portugal. Crise do Banco do Brasil e fuga de metal.", "raridade": null },
+        { "ano": 1822, "ano_texto": "1822", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Independência em 07/09/1822. Último ano com o nome de D. João VI.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "ru-960-jvi-subtipo", "tipo_anomalia": "recunho", "titulo": "Subtipo visível do 8 reales", "descricao_tecnica": "O mesmo fenômeno do Tipo anterior: restos da moeda base espanhola, ou de república hispano-americana, legíveis sob o recunho.", "anos": ["1818", "1819", "1820", "1821", "1822"], "raridade": null, "dica_foto": "Luz rasante, anotando a hospedeira identificada (casa e ano).", "confianca": "alta" },
+        { "id": "ru-960-jvi-hospedeira-republicana", "tipo_anomalia": "recunho", "titulo": "Recunho sobre moeda de república hispano-americana", "descricao_tecnica": "Com as guerras de independência, moedas das novas repúblicas (Rio da Prata, Chile, Peru) também entraram no Brasil e podem aparecer como hospedeiras. Cada exemplar exige identificação positiva do subtipo.", "anos": [], "raridade": "Rara", "dica_foto": "Todos os traços do desenho subjacente.", "confianca": "baixa" },
+        { "id": "ru-960-jvi-data-emendada", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Algarismo final regravado no cunho do reverso.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" },
+        { "id": "ru-960-jvi-eixo", "tipo_anomalia": "eixo_girado", "titulo": "Cunhos rodados", "descricao_tecnica": "Anverso e reverso fora do alinhamento padrão.", "anos": [], "raridade": null, "dica_foto": "As duas faces com a orientação indicada.", "confianca": "media" }
+      ],
+      "referencias": ["km", "numista", "nocoes-iv", "bentes", "lmb"],
+      "confianca": "alta",
+      "notas_pesquisa": "A Numista lista R e B até 1822. O artigo 'Noções IV' dá Bahia só a partir de 1820. Conferir no Bentes se existem 960 réis B de 1818–1819."
+    },
+    {
+      "id": "ru-prata-pr-menores",
+      "titulo": "Prata menor do Príncipe Regente (640 a 80 réis) — últimas datas",
+      "denominacoes": ["640 réis", "320 réis", "160 réis", "80 réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Prata colonial / Reino Unido",
+      "autoridade": "D. João, Príncipe Regente",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1815, "fim": 1817, "texto": "1815–1817 (anos a conferir)" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Prata", "teor": "11 dinheiros (≈ 916,7‰)", "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Armas coroadas e valor; legenda de Príncipe Regente.",
+      "reverso": "Cruz da Ordem de Cristo; data.",
+      "historia": "Continuação da série de prata colonial. A produção era pequena, porque a casa da moeda priorizava o recunho de 960 réis.",
+      "datas": [
+        { "ano": null, "ano_texto": "1815–1817 (faixa a conferir)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["bentes", "pkg-colonia"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Confirmar quais valores e anos de PR existem depois de 1815."
+    },
+    {
+      "id": "ru-prata-jvi-640-80",
+      "titulo": "Prata de D. João VI — 640, 320, 160 e 80 réis (1818–1822)",
+      "denominacoes": ["640 réis", "320 réis", "160 réis", "80 réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Prata do Reino Unido",
+      "autoridade": "D. João VI",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)", "Minas Gerais / Vila Rica (M)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1818, "fim": 1822, "texto": "Rio 1818–1822; Bahia 1820–1822; Minas só 1818 (640 e 320 réis)" },
+      "situacao_legal": "Curso legal.",
+      "tecnico": { "metal": "Prata", "teor": "≈ 916,7‰ (padrão legal; a conferir)", "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Balancim", "observacao": "KM 325 (640 réis) e KM 324 (320 réis), subdivididos por casa." },
+      "anverso": "Armas coroadas do Reino Unido entre o valor; legenda de D. João VI.",
+      "reverso": "Cruz da Ordem de Cristo sobre esfera armilar; data e letra.",
+      "historia": "Mesmo desenho do 960 réis, mas em discos novos (não recunhos). A breve participação de Vila Rica (M) em 1818 é uma das últimas cunhagens de prata em Minas.",
+      "datas": [
+        { "ano": 1818, "ano_texto": "1818", "letra_monetaria": "R", "valores": ["640", "320", "160", "80"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeiro ano do tipo, após a aclamação.", "raridade": null },
+        { "ano": 1818, "ano_texto": "1818", "letra_monetaria": "M", "valores": ["640", "320"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Única data de Vila Rica (KM 325.1 e 324.1).", "raridade": "Rara" },
+        { "ano": 1819, "ano_texto": "1819", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": null, "ano_texto": "1820–1822", "letra_monetaria": "R", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Combinações valor × ano a conferir.", "raridade": null },
+        { "ano": null, "ano_texto": "1820–1822", "letra_monetaria": "B", "valores": ["640", "320", "160", "80"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Casa da Bahia passa a cunhar a prata do reinado em 1820.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "ru-prata-jvi-data-emendada", "tipo_anomalia": "data_emendada", "titulo": "Datas emendadas", "descricao_tecnica": "Algarismo final regravado no cunho.", "anos": [], "raridade": null, "dica_foto": "Macro da data.", "confianca": "media" }
+      ],
+      "referencias": ["nocoes-iv", "numista", "km", "bentes"],
+      "confianca": "media",
+      "notas_pesquisa": "Distribuição por casa segundo 'Noções IV' e Numista (KM 324.1/324.2, 325.1)."
+    },
+    {
+      "id": "ru-cobre-pr",
+      "titulo": "Cobre do Príncipe Regente — XL, XX e X réis (últimas datas)",
+      "denominacoes": ["XL réis", "XX réis", "X réis"],
+      "categoria": "moeda_nacional",
+      "familia": "Cobre",
+      "autoridade": "D. João, Príncipe Regente",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1815, "fim": 1818, "texto": "1815–1818 (anos a conferir)" },
+      "situacao_legal": "Moeda de troco.",
+      "tecnico": { "metal": "Cobre", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Valor em algarismos romanos e legenda do Príncipe Regente (desenho a conferir).",
+      "reverso": "Armas e esfera armilar; data e letra (desenho a conferir).",
+      "historia": "Continuação do cobre de PR do período anterior.",
+      "datas": [
+        { "ano": null, "ano_texto": "1815–1818 (faixa a conferir)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["bentes", "pkg-colonia"],
+      "confianca": "baixa",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "ru-cobre-jvi",
+      "titulo": "Cobre de D. João VI — XL, XX e X réis (1818–1822)",
+      "denominacoes": ["XL réis", "XX réis", "X réis", "LXXX réis — a conferir"],
+      "categoria": "moeda_nacional",
+      "familia": "Cobre",
+      "autoridade": "D. João VI",
+      "origem": { "pais": "Brasil", "casas_da_moeda": ["Rio de Janeiro (R)", "Bahia (B)"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1818, "fim": 1822, "texto": "1818–1822" },
+      "situacao_legal": "Moeda de troco. Em 1821–1822, com a fuga do ouro e da prata, o cobre ganha peso no meio circulante.",
+      "tecnico": { "metal": "Cobre", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Balancim", "observacao": "Pesos não preenchidos (a conferir)." },
+      "anverso": "Valor em algarismos romanos dentro de coroa de ramos, com legenda de D. João VI (a conferir).",
+      "reverso": "Armas do Reino Unido sobre esfera armilar; data e letra (a conferir).",
+      "historia": "Moeda de troco do Reino Unido, depois revalidada ou substituída no Império, onde o cobre se tornou o grande problema monetário da década de 1820.",
+      "datas": [
+        { "ano": null, "ano_texto": "1818–1822 (faixa a conferir)", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1821: D. João VI parte para Lisboa e começa a escassez de metal nobre.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "ru-cobre-jvi-falsas-epoca", "tipo_anomalia": "falsificacao_de_epoca", "titulo": "Falsificações de época do cobre", "descricao_tecnica": "Cobre falso foi comum no fim do período colonial e no Primeiro Reinado. Costuma ter gravação tosca, legenda deformada e peso irregular.", "anos": [], "raridade": null, "dica_foto": "As duas faces e o peso.", "confianca": "media" }
+      ],
+      "referencias": ["nocoes-iv", "bentes"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Desenho exato e anos por casa a conferir. Também a eventual existência de LXXX réis de D. João VI."
+    },
+    {
+      "id": "ru-minas-cobre-vintem-ouro",
+      "titulo": "Cobre para Minas Gerais — 75 réis e 37½ réis ('vintém de ouro')",
+      "denominacoes": ["75 réis (2 vinténs de ouro)", "37½ réis (vintém de ouro)"],
+      "categoria": "moeda_provincial",
+      "familia": "Moedas para a região mineradora",
+      "autoridade": "D. João VI",
+      "origem": { "pais": "Brasil (Capitania/Província de Minas Gerais)", "casas_da_moeda": ["Minas Gerais (Intendências / Casa de Minas)", "Rio de Janeiro — segundo algumas fontes, a conferir"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1818, "fim": 1821, "texto": "1818–1821 (fontes divergem: alguns autores estendem até 1823)" },
+      "situacao_legal": "Circulação restrita a Minas Gerais.",
+      "tecnico": { "metal": "Cobre", "teor": null, "especificacoes_por_valor": [], "borda": "Lisa", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Valor (75 ou 37½) e legenda de D. João VI (desenho a conferir).",
+      "reverso": "Armas e data (desenho a conferir).",
+      "historia": "Em Minas, os preços eram contados em ouro em pó, a 1.200 réis por oitava. O 'vintém de ouro' era 1/32 da oitava, ou seja, 37,5 réis. As moedas de cobre de 37½ e 75 réis permitiam dar troco nessa conta sem pesar ouro. Um aviso de 11/04/1818 mandou preparar máquinas para cunhá-las nas Intendências mineiras.",
+      "datas": [
+        { "ano": 1818, "ano_texto": "1818", "letra_monetaria": null, "valores": ["75", "37½"], "tiragem": "Desconhecida / Não documentada", "nota_historica": "Aviso de 11/04/1818 manda preparar máquinas. Início da cunhagem.", "raridade": null },
+        { "ano": null, "ano_texto": "1819–1821", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Combinações valor × ano a conferir.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "ru-minas-cobre-nome-enganoso", "tipo_anomalia": "outro", "titulo": "'Vintém de ouro' é de cobre", "descricao_tecnica": "O nome indica a unidade de conta (fração da oitava de ouro), não o metal. Não existe 'vintém de ouro' em ouro neste Tipo.", "anos": [], "raridade": null, "dica_foto": null, "confianca": "alta" }
+      ],
+      "referencias": ["nocoes-iv", "numista", "vintem-ouro"],
+      "confianca": "media",
+      "notas_pesquisa": "A Numista dá 1818–1821 para os 75 réis. Outra fonte cita cunhagens de 1818–1821 e de 1823–1828; as posteriores a 1822 pertencem ao pacote do Império. O local de cunhagem (Minas ou Rio) diverge entre as fontes."
+    },
+    {
+      "id": "ru-carimbo-mato-grosso-960",
+      "titulo": "Carimbo de Cuiabá / Mato Grosso — 960 réis sobre 8 reales",
+      "denominacoes": ["960 réis (sobre 8 reales)"],
+      "categoria": "contramarca_carimbo",
+      "familia": "Carimbos regionais",
+      "autoridade": "D. João VI (autoridades da Capitania de Mato Grosso)",
+      "origem": { "pais": "Brasil (Capitania de Mato Grosso)", "casas_da_moeda": ["Cuiabá (oficina de fundição/carimbo)"], "estrangeira": false, "base_hospedeira": "8 reales hispano-americanos (exemplo de museu sobre 8 reales do México)" },
+      "periodo_emissao": { "inicio": null, "fim": null, "texto": "c. 1818–1821 (exemplar de museu associado a 1820; datação a conferir)" },
+      "situacao_legal": "Revalidação regional para suprir a falta de moeda no interior.",
+      "tecnico": { "metal": "Prata (moeda hospedeira)", "teor": null, "especificacoes_por_valor": [], "borda": "A da hospedeira", "tecnica_fabrico": "Punção a frio", "observacao": "Descrição exata dos punções a conferir." },
+      "anverso": "Punções de revalidação aplicados sobre o 8 reales (descrição a conferir).",
+      "reverso": "Moeda hospedeira.",
+      "historia": "As capitanias do interior, longe das casas da moeda do litoral, recorriam a carimbos locais sobre a prata espanhola que chegava por contrabando e comércio. A coleção Numis.mus.br registra um 960 réis com 'carimbo Cuyabá e Mato Grosso' de 1820 sobre 8 reales mexicano.",
+      "datas": [
+        { "ano": null, "ano_texto": "Sem data (c. 1818–1821)", "letra_monetaria": null, "tiragem": "Desconhecida / Não documentada", "nota_historica": "Exemplar de museu atribuído a 1820.", "raridade": "Rara" }
+      ],
+      "variantes": [
+        { "id": "ru-carimbo-mt-confusao-minas", "tipo_anomalia": "contramarca_carimbo", "titulo": "Confusão com o carimbo de Minas (1808)", "descricao_tecnica": "Alguns comerciantes atribuem peças semelhantes a Minas Gerais. Diferenciar pelo desenho dos punções, comparando com o Tipo col-car-minas-960-1808 do pacote Colônia.", "anos": [], "raridade": null, "dica_foto": "Macro de cada punção.", "confianca": "media" },
+        { "id": "ru-carimbo-mt-falsos", "tipo_anomalia": "falsificacao_moderna", "titulo": "Carimbos falsos modernos", "descricao_tecnica": "Punções aplicados recentemente sobre 8 reales autênticos para simular carimbos regionais raros.", "anos": [], "raridade": null, "dica_foto": "Pátina do punção comparada com a do campo.", "confianca": "alta" }
+      ],
+      "referencias": ["numis-mus", "prober", "lmb"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Atribuição e datação conflitantes entre as fontes. Conferir em Prober e no LMB antes de catalogar exemplares."
+    },
+    {
+      "id": "ru-est-8r-fernando7",
+      "titulo": "8 reales de busto de Fernando VII (Espanha e América espanhola)",
+      "denominacoes": ["8 reales", "4 reales", "2 reales", "1 real", "1/2 real"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Patacas espanholas",
+      "autoridade": "Fernando VII de Espanha",
+      "origem": { "pais": "Império Espanhol", "casas_da_moeda": ["México (Mo)", "Lima (LIMAE)", "Potosí (PTS)", "Santiago (So)", "Guatemala (NG)", "Zacatecas e outras casas provisórias mexicanas"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1808, "fim": 1822, "texto": "1808 em diante (no Brasil, todo o período)" },
+      "situacao_legal": "Circulação corrente e principal matéria-prima do recunho de 960 réis.",
+      "tecnico": { "metal": "Prata", "teor": "≈ 903‰ (padrão de 1772)", "especificacoes_por_valor": [ { "valor": "8 reales", "peso_g": 27.07, "diametro_mm": 39, "observacao": "Valores aproximados segundo o KM." } ], "borda": "Serrilhada com motivo ornamental", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Busto de Fernando VII (bustos 'imaginários' nas primeiras datas, antes que os retratos chegassem às casas americanas).",
+      "reverso": "Escudo coroado entre colunas com PLVS VLTRA.",
+      "historia": "As guerras de independência hispano-americanas desorganizaram as casas da moeda, mas a prata continuou chegando ao Brasil pelo Prata e pelo Pacífico. Foi recunhada aos milhares como 960 réis.",
+      "datas": [
+        { "ano": null, "ano_texto": "1808–1815 (circulantes no início do período)", "letra_monetaria": "várias", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": null },
+        { "ano": null, "ano_texto": "1816–1822", "letra_monetaria": "várias", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1821: independência do México. Fim das cunhagens régias em várias casas americanas.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "ru-est-8r-f7-busto-imaginario", "tipo_anomalia": "variante_de_desenho", "titulo": "Busto 'imaginário' / busto de Carlos IV com nome de Fernando VII", "descricao_tecnica": "Sem retratos oficiais do novo rei, algumas casas usaram bustos inventados ou reaproveitaram o punção de Carlos IV com a legenda de Fernando VII.", "anos": ["1808", "1809", "1810", "1811"], "raridade": null, "dica_foto": "Anverso com busto e legenda.", "confianca": "alta" }
+      ],
+      "referencias": ["km"],
+      "confianca": "alta",
+      "notas_pesquisa": ""
+    },
+    {
+      "id": "ru-est-republicas-hispano",
+      "titulo": "Prata das novas repúblicas hispano-americanas (Rio da Prata, Chile, Peru)",
+      "denominacoes": ["8 soles / 8 reales e frações"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Patacas platinas e andinas",
+      "autoridade": "Governos independentes (Províncias Unidas do Rio da Prata, Chile, Peru etc.)",
+      "origem": { "pais": "Repúblicas hispano-americanas", "casas_da_moeda": ["Potosí (sob as Províncias Unidas, 1813–1815)", "Santiago", "Lima"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1813, "fim": 1822, "texto": "1813–1822 (datas por emissor)" },
+      "situacao_legal": "Circulação de fato no sul do Brasil e na Província Cisplatina (anexada em 1821). O curso legal formal não foi confirmado.",
+      "tecnico": { "metal": "Prata", "teor": null, "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Variável por emissor (ex.: sol de maio e legenda PROVINCIAS DEL RIO DE LA PLATA).",
+      "reverso": "Variável (ex.: escudo com mãos e barrete frígio).",
+      "historia": "A ocupação da Banda Oriental (1816–1821) e o comércio com Buenos Aires trouxeram a prata das novas repúblicas para o Rio Grande e o Rio de Janeiro.",
+      "datas": [
+        { "ano": null, "ano_texto": "1813–1815 (Rio da Prata, Potosí)", "letra_monetaria": "PTS", "tiragem": "Desconhecida / Não documentada", "nota_historica": "Primeira moeda patriótica do Rio da Prata (1813).", "raridade": null },
+        { "ano": null, "ano_texto": "1817–1822 (Chile, Peru e outros)", "letra_monetaria": "várias", "tiragem": "Desconhecida / Não documentada", "nota_historica": "31/07/1821: a Banda Oriental é anexada como Província Cisplatina.", "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["km"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Tipo de circulação baseado no contexto histórico. A presença documentada de cada emissor no Brasil precisa de fonte específica."
+    },
+    {
+      "id": "ru-pt-lisboa-jvi",
+      "titulo": "Moedas portuguesas de Lisboa de D. João VI (ouro e prata)",
+      "denominacoes": ["6.400 réis (peça)", "Cruzado novo (480 réis) e frações de prata — a conferir"],
+      "categoria": "moeda_estrangeira_circulante",
+      "familia": "Moedas do Reino (Portugal)",
+      "autoridade": "D. João VI",
+      "origem": { "pais": "Portugal (parte europeia do Reino Unido)", "casas_da_moeda": ["Lisboa (sem letra)"], "estrangeira": true, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": 1818, "fim": 1822, "texto": "1818–1822" },
+      "situacao_legal": "Moeda do mesmo Reino Unido. O curso no Brasil é presumido pela unidade monetária comum (réis); circulação efetiva a conferir.",
+      "tecnico": { "metal": "Ouro / Prata", "teor": "Ouro 22 quilates na peça", "especificacoes_por_valor": [ { "valor": "6.400 réis (Lisboa)", "peso_g": 14.34, "diametro_mm": null, "observacao": "Mesmo padrão legal da peça brasileira; KM 364 de Portugal." } ], "borda": "Serrilhada", "tecnica_fabrico": "Balancim", "observacao": "" },
+      "anverso": "Busto de D. João VI.",
+      "reverso": "Armas coroadas, sem letra monetária.",
+      "historia": "Durante o Reino Unido, o réis era a unidade comum aos dois lados do Atlântico. As peças de Lisboa distinguem-se das brasileiras pela ausência de letra monetária.",
+      "datas": [
+        { "ano": null, "ano_texto": "1818–1822", "letra_monetaria": "sem letra", "tiragem": "Desconhecida / Não documentada", "nota_historica": "1820: Revolução do Porto. 1821: volta da Corte a Lisboa.", "raridade": null }
+      ],
+      "variantes": [],
+      "referencias": ["km", "leiloes"],
+      "confianca": "baixa",
+      "notas_pesquisa": "Confirmar a lista de valores de Lisboa e a evidência de circulação no Brasil."
+    },
+    {
+      "id": "ru-circulacao-residual-colonial",
+      "titulo": "Numerário colonial anterior ainda em circulação",
+      "denominacoes": ["Peças de 6.400 réis e frações (1727–1815)", "960 réis PR (1810–1815)", "Carimbos de Minas (1808) e escudete sobre cobre (1809)", "Prata e cobre coloniais"],
+      "categoria": "outra",
+      "familia": "Circulação herdada",
+      "autoridade": "D. João V a Príncipe Regente",
+      "origem": { "pais": "Brasil / Portugal", "casas_da_moeda": ["Rio de Janeiro", "Bahia", "Vila Rica", "Lisboa"], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": null, "fim": 1815, "texto": "Cunhadas antes de 1815, mas com curso legal neste período" },
+      "situacao_legal": "Curso legal mantido. Nenhuma desmonetização geral do numerário colonial ocorreu entre 1815 e 1822 nas fontes consultadas.",
+      "tecnico": { "metal": "Ouro / Prata / Cobre", "teor": null, "especificacoes_por_valor": [], "borda": null, "tecnica_fabrico": null, "observacao": "Ver os Tipos detalhados no pacote 'colonia-1500-1815'." },
+      "anverso": "Variável.",
+      "reverso": "Variável.",
+      "historia": "Registro de ligação, para lembrar que o meio circulante de 1815–1822 era, em grande parte, formado por moedas do período colonial.",
+      "datas": [],
+      "variantes": [],
+      "referencias": ["pkg-colonia"],
+      "confianca": "media",
+      "notas_pesquisa": "Tipo de referência cruzada. Não anexe fotos aqui: use os Tipos do pacote Colônia."
+    }
+  ]
+}

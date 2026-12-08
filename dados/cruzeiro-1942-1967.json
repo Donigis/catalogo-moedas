@@ -1,0 +1,2657 @@
+{
+ "formato": "catalogo-numismatico-br/pacote-periodo",
+ "versao_schema": "1.3.0",
+ "versao_pacote": "2026.12.08-1",
+ "gerado_em": "2026-12-08",
+ "periodo": {
+  "id": "cruzeiro-1942-1967",
+  "nome": "Cruzeiro (1942–1967)",
+  "inicio": 1942,
+  "fim": 1967,
+  "ordem": 5,
+  "descricao": "O cruzeiro, instituído pelo DL 4.791/1942 em substituição ao mil-réis (1 cruzeiro = 1.000 réis), e suas moedas até a reforma de 1967. Os centavos foram desmonetizados em 1964."
+ },
+ "aviso_metodologico": "Diâmetros e faixas de anos conforme a Wikipédia (inglês). Pesos não publicados. Anos dentro de faixas aparecem \"a confirmar\".",
+ "fontes": [
+  {
+   "id": "bentes",
+   "referencia": "BENTES, Rodrigo Maldonado. Moedas Brasileiras — Catálogo Bentes (edições sucessivas).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "lmb",
+   "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "km",
+   "referencia": "Standard Catalog of World Coins (Krause/KM) — Brasil.",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "bcb",
+   "referencia": "Banco Central do Brasil — Cédulas e Moedas.",
+   "tipo": "oficial",
+   "url": "https://www.bcb.gov.br/cedulasemoedas"
+  },
+  {
+   "id": "wiki",
+   "referencia": "Wikipédia: \"Brazilian cruzeiro (1942–1967)\" e \"Cruzeiro (1942–1967)\".",
+   "tipo": "enciclopedia",
+   "url": "https://en.wikipedia.org/wiki/Brazilian_cruzeiro_(1942%E2%80%931967)"
+  },
+  {
+   "id": "dl4791",
+   "referencia": "Decreto-Lei n.º 4.791, de 05/10/1942 — institui o cruzeiro.",
+   "tipo": "legislacao",
+   "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4791-5-outubro-1942-414513-publicacaooriginal-1-pe.html"
+  }
+ ],
+ "tipos_obsoletos": [
+  "cz-centavos-1942",
+  "cz-cruzeiros-1942",
+  "cz-altos-1956"
+ ],
+ "tipos": [
+  {
+   "id": "cz42-10-centavos-vargas-cuproniquel",
+   "titulo": "10 centavos — Getúlio Vargas (cuproníquel)",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — 1ª emissão: Getúlio Vargas",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1943,
+    "texto": "1942–1943"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": null,
+      "diametro_mm": 17,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de Getúlio Vargas.",
+   "reverso": "Valor e ano.",
+   "historia": "Primeiras moedas de centavos do cruzeiro saíram em cuproníquel; a liga passou a bronze-alumínio em 1943.",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz42-10-centavos-vargas",
+   "titulo": "10 centavos — Getúlio Vargas (bronze-alumínio)",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — 1ª emissão: Getúlio Vargas",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1943,
+    "fim": 1947,
+    "texto": "1943–1947"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": null,
+      "diametro_mm": 17,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de Getúlio Vargas.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1944,
+     "ano_texto": "1944",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1945,
+     "ano_texto": "1945",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1946,
+     "ano_texto": "1946",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1947,
+     "ano_texto": "1947",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz42-20-centavos-vargas-cuproniquel",
+   "titulo": "20 centavos — Getúlio Vargas (cuproníquel)",
+   "denominacoes": [
+    "20 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — 1ª emissão: Getúlio Vargas",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1943,
+    "texto": "1942–1943"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 centavos",
+      "peso_g": null,
+      "diametro_mm": 19,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de Getúlio Vargas.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz42-20-centavos-vargas",
+   "titulo": "20 centavos — Getúlio Vargas (bronze-alumínio)",
+   "denominacoes": [
+    "20 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — 1ª emissão: Getúlio Vargas",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1943,
+    "fim": 1948,
+    "texto": "1943–1948"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 centavos",
+      "peso_g": null,
+      "diametro_mm": 19,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de Getúlio Vargas.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1944,
+     "ano_texto": "1944",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1945,
+     "ano_texto": "1945",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1946,
+     "ano_texto": "1946",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1947,
+     "ano_texto": "1947",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1948,
+     "ano_texto": "1948",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz42-50-centavos-vargas-cuproniquel",
+   "titulo": "50 centavos — Getúlio Vargas (cuproníquel)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — 1ª emissão: Getúlio Vargas",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1943,
+    "texto": "1942–1943"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": null,
+      "diametro_mm": 21,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de Getúlio Vargas.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz42-50-centavos-vargas",
+   "titulo": "50 centavos — Getúlio Vargas (bronze-alumínio)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — 1ª emissão: Getúlio Vargas",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1943,
+    "fim": 1947,
+    "texto": "1943–1947"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": null,
+      "diametro_mm": 21,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de Getúlio Vargas.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1944,
+     "ano_texto": "1944",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1945,
+     "ano_texto": "1945",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1946,
+     "ano_texto": "1946",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1947,
+     "ano_texto": "1947",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz47-10-centavos-jose-bonifacio",
+   "titulo": "10 centavos — José Bonifácio",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1947) — 2ª emissão: vultos da República",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1947,
+    "fim": 1955,
+    "texto": "1947–1955"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": null,
+      "diametro_mm": 17,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de José Bonifácio.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1947,
+     "ano_texto": "1947",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1948,
+     "ano_texto": "1948",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1949,
+     "ano_texto": "1949",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1950,
+     "ano_texto": "1950",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1951,
+     "ano_texto": "1951",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1952,
+     "ano_texto": "1952",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1953,
+     "ano_texto": "1953",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1954,
+     "ano_texto": "1954",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1955,
+     "ano_texto": "1955",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cz48-20-centavos-rui-barbosa",
+   "titulo": "20 centavos — Rui Barbosa",
+   "denominacoes": [
+    "20 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1947) — 2ª emissão: vultos da República",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1948,
+    "fim": 1956,
+    "texto": "1948–1956"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 centavos",
+      "peso_g": null,
+      "diametro_mm": 19,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de Rui Barbosa.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1948,
+     "ano_texto": "1948",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1949,
+     "ano_texto": "1949",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1950,
+     "ano_texto": "1950",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1951,
+     "ano_texto": "1951",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1952,
+     "ano_texto": "1952",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1953,
+     "ano_texto": "1953",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1954,
+     "ano_texto": "1954",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1955,
+     "ano_texto": "1955",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cz48-50-centavos-dutra",
+   "titulo": "50 centavos — Eurico Gaspar Dutra",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1947) — 2ª emissão: vultos da República",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1948,
+    "fim": 1956,
+    "texto": "1948–1956"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": null,
+      "diametro_mm": 21,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie do presidente Eurico Gaspar Dutra.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1948,
+     "ano_texto": "1948",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1949,
+     "ano_texto": "1949",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1950,
+     "ano_texto": "1950",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1951,
+     "ano_texto": "1951",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1952,
+     "ano_texto": "1952",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1953,
+     "ano_texto": "1953",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1954,
+     "ano_texto": "1954",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1955,
+     "ano_texto": "1955",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cz42-1-cruzeiro-mapa",
+   "titulo": "1 cruzeiro — Mapa do Brasil (bronze-alumínio)",
+   "denominacoes": [
+    "1 cruzeiro"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — Mapa do Brasil",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1956,
+    "texto": "1942–1956"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro",
+      "peso_g": null,
+      "diametro_mm": 23,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Mapa do Brasil em relevo.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1944,
+     "ano_texto": "1944",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1945,
+     "ano_texto": "1945",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1946,
+     "ano_texto": "1946",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1947,
+     "ano_texto": "1947",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1948,
+     "ano_texto": "1948",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1949,
+     "ano_texto": "1949",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1950,
+     "ano_texto": "1950",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1951,
+     "ano_texto": "1951",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1952,
+     "ano_texto": "1952",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1953,
+     "ano_texto": "1953",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1954,
+     "ano_texto": "1954",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1955,
+     "ano_texto": "1955",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cz42-2-cruzeiros-mapa",
+   "titulo": "2 cruzeiros — Mapa do Brasil (bronze-alumínio)",
+   "denominacoes": [
+    "2 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — Mapa do Brasil",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1956,
+    "texto": "1942–1956"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": 25,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Mapa do Brasil em relevo.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1944,
+     "ano_texto": "1944",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1945,
+     "ano_texto": "1945",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1946,
+     "ano_texto": "1946",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1947,
+     "ano_texto": "1947",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1948,
+     "ano_texto": "1948",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1949,
+     "ano_texto": "1949",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1950,
+     "ano_texto": "1950",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1951,
+     "ano_texto": "1951",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1952,
+     "ano_texto": "1952",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1953,
+     "ano_texto": "1953",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1954,
+     "ano_texto": "1954",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1955,
+     "ano_texto": "1955",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Faixa de anos não publicada; 1945 confirmado."
+  },
+  {
+   "id": "cz42-5-cruzeiros-mapa",
+   "titulo": "5 cruzeiros — Mapa do Brasil (bronze-alumínio)",
+   "denominacoes": [
+    "5 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1942) — Mapa do Brasil",
+   "autoridade": "Estado Novo (Getúlio Vargas)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1942,
+    "fim": 1943,
+    "texto": "1942–1943"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Mapa do Brasil em relevo.",
+   "reverso": "Valor e ano.",
+   "historia": "Não foi cunhada depois de 1943.",
+   "datas": [
+    {
+     "ano": 1942,
+     "ano_texto": "1942",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1943,
+     "ano_texto": "1943",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz56-10-centavos-armas",
+   "titulo": "10 centavos — Armas Nacionais (alumínio)",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1956) — 3ª emissão: Armas Nacionais",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1956,
+    "fim": 1961,
+    "texto": "1956–1961"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": null,
+      "diametro_mm": 17,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1957,
+     "ano_texto": "1957",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1958,
+     "ano_texto": "1958",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1959,
+     "ano_texto": "1959",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1960,
+     "ano_texto": "1960",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1961,
+     "ano_texto": "1961",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cz56-20-centavos-armas",
+   "titulo": "20 centavos — Armas Nacionais (alumínio)",
+   "denominacoes": [
+    "20 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1956) — 3ª emissão: Armas Nacionais",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1956,
+    "fim": 1961,
+    "texto": "1956–1961"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1957,
+     "ano_texto": "1957",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1958,
+     "ano_texto": "1958",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1959,
+     "ano_texto": "1959",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1960,
+     "ano_texto": "1960",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1961,
+     "ano_texto": "1961",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Anos e diâmetro não publicados na fonte."
+  },
+  {
+   "id": "cz56-50-centavos-armas-pequena",
+   "titulo": "50 centavos — Armas Nacionais, módulo 17 mm (1956)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1956) — 3ª emissão: Armas Nacionais",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1956,
+    "fim": 1956,
+    "texto": "1956"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": null,
+      "diametro_mm": 17,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz57-50-centavos-armas",
+   "titulo": "50 centavos — Armas Nacionais, módulo 21 mm (alumínio)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1956) — 3ª emissão: Armas Nacionais",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1957,
+    "fim": 1961,
+    "texto": "1957–1961"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": null,
+      "diametro_mm": 21,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1957,
+     "ano_texto": "1957",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1958,
+     "ano_texto": "1958",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1959,
+     "ano_texto": "1959",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1960,
+     "ano_texto": "1960",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1961,
+     "ano_texto": "1961",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cz56-1-cruzeiro-armas",
+   "titulo": "1 cruzeiro — Armas Nacionais, 19 mm (bronze-alumínio, 1956)",
+   "denominacoes": [
+    "1 cruzeiro"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1956) — 3ª emissão: Armas Nacionais",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1956,
+    "fim": 1956,
+    "texto": "1956"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro",
+      "peso_g": null,
+      "diametro_mm": 19,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz57-1-cruzeiro-armas",
+   "titulo": "1 cruzeiro — Armas Nacionais, 23 mm (alumínio)",
+   "denominacoes": [
+    "1 cruzeiro"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1956) — 3ª emissão: Armas Nacionais",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1957,
+    "fim": 1961,
+    "texto": "1957–1961"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro",
+      "peso_g": null,
+      "diametro_mm": 23,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1957,
+     "ano_texto": "1957",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1958,
+     "ano_texto": "1958",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1959,
+     "ano_texto": "1959",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1960,
+     "ano_texto": "1960",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1961,
+     "ano_texto": "1961",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cz56-2-cruzeiros-armas",
+   "titulo": "2 cruzeiros — Armas Nacionais, 21 mm (bronze-alumínio, 1956)",
+   "denominacoes": [
+    "2 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1956) — 3ª emissão: Armas Nacionais",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1956,
+    "fim": 1956,
+    "texto": "1956"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze-alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": 21,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1956,
+     "ano_texto": "1956",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz57-2-cruzeiros-armas",
+   "titulo": "2 cruzeiros — Armas Nacionais, 25 mm (alumínio)",
+   "denominacoes": [
+    "2 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1956) — 3ª emissão: Armas Nacionais",
+   "autoridade": "República de 1946",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1957,
+    "fim": 1961,
+    "texto": "1957–1961"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Alumínio",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": 25,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1957,
+     "ano_texto": "1957",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1958,
+     "ano_texto": "1958",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1959,
+     "ano_texto": "1959",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1960,
+     "ano_texto": "1960",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1961,
+     "ano_texto": "1961",
+     "letra_monetaria": null,
+     "valores": [
+      "2 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês). Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cz65-10-cruzeiros",
+   "titulo": "10 cruzeiros — Mapa do Brasil (1965)",
+   "denominacoes": [
+    "10 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1965) — Banco Central",
+   "autoridade": "Banco Central do Brasil (Regime militar)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1965,
+    "fim": 1965,
+    "texto": "1965"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": 23,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Mapa do Brasil em relevo.",
+   "reverso": "Valor e ano.",
+   "historia": "Primeiras moedas do Banco Central. Perderam valor em fevereiro de 1968.",
+   "datas": [
+    {
+     "ano": 1965,
+     "ano_texto": "1965",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz65-20-cruzeiros",
+   "titulo": "20 cruzeiros (1965)",
+   "denominacoes": [
+    "20 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1965) — Banco Central",
+   "autoridade": "Banco Central do Brasil (Regime militar)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1965,
+    "fim": 1965,
+    "texto": "1965"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": 25,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Desenho a conferir.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1965,
+     "ano_texto": "1965",
+     "letra_monetaria": null,
+     "valores": [
+      "20 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz65-50-cruzeiros",
+   "titulo": "50 cruzeiros — Efígie da República (1965)",
+   "denominacoes": [
+    "50 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1965) — Banco Central",
+   "autoridade": "Banco Central do Brasil (Regime militar)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1965,
+    "fim": 1965,
+    "texto": "1965"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": 17,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1965,
+     "ano_texto": "1965",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso não publicado na fonte consultada (diâmetro conforme a Wikipédia em inglês)."
+  },
+  {
+   "id": "cz64-100-200-cruzeiros-ensaio",
+   "titulo": "100 e 200 cruzeiros — projeto de 1964 (não emitido)",
+   "denominacoes": [
+    "100 cruzeiros"
+   ],
+   "categoria": "ensaio_monetario",
+   "familia": "Cruzeiro (1942–1967) — ensaios e provas",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1964,
+    "fim": 1964,
+    "texto": "1964"
+   },
+   "situacao_legal": "Nunca circulou.",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "A conferir.",
+   "reverso": "Valor e ano.",
+   "historia": "A Lei 4.511/1964 previa moedas de 100, 200 e 500 cruzeiros; só as de 10, 20 e 50 saíram em 1965. Os projetos de 100 e 200 foram suspensos.",
+   "datas": [
+    {
+     "ano": 1964,
+     "ano_texto": "1964",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "ensaio",
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Registro para catalogar eventuais ensaios ou provas desses projetos. Confirme a existência de peças no Bentes/LMB antes de tratar como moeda conhecida."
+  }
+ ]
+}

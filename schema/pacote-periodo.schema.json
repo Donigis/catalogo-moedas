@@ -1,0 +1,522 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://catalogo-numismatico-br.local/schema/pacote-periodo.schema.json",
+  "title": "Pacote de Período — Catálogo Numismático Brasileiro",
+  "description": "Um pacote reúne todos os Tipos de moeda (nacionais e estrangeiras circulantes) de UM período histórico. Um Tipo = mesmo desenho + mesma liga + mesmo módulo; os anos ficam dentro de 'datas'. Versão 1.1: campo opcional 'imagens' em Tipos, datas e variantes.",
+  "type": "object",
+  "required": [
+    "formato",
+    "versao_schema",
+    "periodo",
+    "tipos"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "formato": {
+      "const": "catalogo-numismatico-br/pacote-periodo"
+    },
+    "versao_schema": {
+      "type": "string",
+      "pattern": "^1\\.\\d+\\.\\d+$"
+    },
+    "gerado_em": {
+      "type": "string",
+      "format": "date"
+    },
+    "versao_pacote": {
+      "type": "string",
+      "description": "Versão do conteúdo deste pacote (ex.: 2026.12.06-1). Usada para saber se uma mesclagem é mais nova."
+    },
+    "periodo": {
+      "type": "object",
+      "required": [
+        "id",
+        "nome",
+        "inicio",
+        "fim"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "nome": {
+          "type": "string",
+          "minLength": 3
+        },
+        "inicio": {
+          "type": "integer"
+        },
+        "fim": {
+          "type": "integer"
+        },
+        "descricao": {
+          "type": "string"
+        },
+        "ordem": {
+          "type": "integer",
+          "description": "Posição do período na linha do tempo do catálogo."
+        }
+      }
+    },
+    "aviso_metodologico": {
+      "type": "string"
+    },
+    "fontes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "referencia"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/slug"
+          },
+          "referencia": {
+            "type": "string"
+          },
+          "tipo": {
+            "enum": [
+              "catalogo",
+              "oficial",
+              "artigo_academico",
+              "base_online",
+              "leilao",
+              "legislacao",
+              "outro"
+            ]
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "tipos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tipo"
+      }
+    },
+    "tipos_obsoletos": {
+      "description": "Schema 1.3: ids de Tipos antigos (agrupadores) substituídos por fichas individuais. São removidos na importação se não tiverem fotos nem coleção.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/slug" }
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "textoOuNulo": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "numeroOuNulo": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "tiragem": {
+      "description": "Inteiro quando documentado; caso contrário EXATAMENTE a frase padrão.",
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "const": "Desconhecida / Não documentada"
+        }
+      ]
+    },
+    "confianca": {
+      "enum": [
+        "alta",
+        "media",
+        "baixa"
+      ]
+    },
+    "tipo": {
+      "type": "object",
+      "required": [
+        "id",
+        "denominacoes",
+        "categoria",
+        "origem",
+        "periodo_emissao",
+        "tecnico",
+        "datas",
+        "variantes",
+        "confianca"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "denominacoes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "categoria": {
+          "enum": [
+            "moeda_nacional",
+            "moeda_estrangeira_circulante",
+            "contramarca_carimbo",
+            "recunho",
+            "obsidional",
+            "moeda_provincial", "moeda_comemorativa",
+            "moeda_de_prova", "ensaio_monetario", "prova_de_material",
+            "outra"
+          ]
+        },
+        "familia": {
+          "type": "string"
+        },
+        "autoridade": {
+          "type": "string",
+          "description": "Monarca, regente, governo ou companhia emissora."
+        },
+        "origem": {
+          "type": "object",
+          "required": [
+            "pais",
+            "casas_da_moeda",
+            "estrangeira"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "pais": {
+              "type": "string"
+            },
+            "casas_da_moeda": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "estrangeira": {
+              "type": "boolean"
+            },
+            "base_hospedeira": {
+              "$ref": "#/$defs/textoOuNulo",
+              "description": "Para carimbos/recunhos: que moedas serviram de base."
+            }
+          }
+        },
+        "periodo_emissao": {
+          "type": "object",
+          "required": [
+            "inicio",
+            "fim"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "inicio": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "fim": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "texto": {
+              "type": "string"
+            }
+          }
+        },
+        "situacao_legal": {
+          "type": "string"
+        },
+        "tecnico": {
+          "type": "object",
+          "required": [
+            "metal"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "metal": {
+              "type": "string"
+            },
+            "teor": {
+              "$ref": "#/$defs/textoOuNulo"
+            },
+            "especificacoes_por_valor": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "valor"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "valor": {
+                    "type": "string"
+                  },
+                  "peso_g": {
+                    "$ref": "#/$defs/numeroOuNulo"
+                  },
+                  "diametro_mm": {
+                    "$ref": "#/$defs/numeroOuNulo"
+                  },
+                  "observacao": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "borda": {
+              "$ref": "#/$defs/textoOuNulo"
+            },
+            "tecnica_fabrico": {
+              "$ref": "#/$defs/textoOuNulo"
+            },
+            "observacao": {
+              "type": "string"
+            }
+          }
+        },
+        "anverso": {
+          "type": "string"
+        },
+        "reverso": {
+          "type": "string"
+        },
+        "historia": {
+          "type": "string"
+        },
+        "datas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "ano",
+              "ano_texto",
+              "tiragem"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "ano": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "description": "Ano gravado; null para peças sem data ou faixas."
+              },
+              "ano_texto": {
+                "type": "string",
+                "description": "Como exibir (ex.: '1695', 'Sem data', '1729–1749 (faixa)'). Junto com letra_monetaria forma a chave de mesclagem."
+              },
+              "letra_monetaria": {
+                "$ref": "#/$defs/textoOuNulo"
+              },
+              "acabamento": {
+                "description": "Schema 1.3: circulação, flor de cunho, prova, prova de material, ensaio ou espécime. Datas não-circulação têm chave e fotos próprias.",
+                "enum": ["circulacao", "flor_de_cunho", "prova", "prova_de_material", "ensaio", "especime", null]
+              },
+              "confirmada": {
+                "description": "Schema 1.3: false = a existência desta data ainda não foi confirmada numa fonte primária.",
+                "type": "boolean"
+              },
+              "valores": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Valores do Tipo cunhados nesta data, quando sabido."
+              },
+              "tiragem": {
+                "$ref": "#/$defs/tiragem"
+              },
+              "nota_historica": {
+                "$ref": "#/$defs/textoOuNulo"
+              },
+              "raridade": {
+                "$ref": "#/$defs/textoOuNulo"
+              },
+              "imagens": {
+                "$ref": "#/$defs/imagens",
+                "description": "Fotos desta data."
+              }
+            }
+          }
+        },
+        "variantes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "tipo_anomalia",
+              "titulo",
+              "descricao_tecnica"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/slug"
+              },
+              "tipo_anomalia": {
+                "enum": [
+                  "recunho",
+                  "contramarca_carimbo",
+                  "carimbo_duplo",
+                  "carimbo_invertido",
+                  "data_emendada",
+                  "erro_de_legenda",
+                  "variante_de_legenda",
+                  "variante_de_desenho",
+                  "mula_hibrida",
+                  "cunho_trocado",
+                  "eixo_girado",
+                  "cunhagem_descentrada",
+                  "dupla_cunhagem",
+                  "cunho_quebrado",
+                  "refabricacao_restrike",
+                  "falsificacao_de_epoca",
+                  "falsificacao_moderna",
+                  "outro"
+                ]
+              },
+              "titulo": {
+                "type": "string"
+              },
+              "descricao_tecnica": {
+                "type": "string"
+              },
+              "anos": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "raridade": {
+                "$ref": "#/$defs/textoOuNulo"
+              },
+              "dica_foto": {
+                "$ref": "#/$defs/textoOuNulo",
+                "description": "O que deve aparecer na foto para comprovar a variante."
+              },
+              "confianca": {
+                "$ref": "#/$defs/confianca"
+              },
+              "imagens": {
+                "$ref": "#/$defs/imagens",
+                "description": "Fotos desta variante."
+              }
+            }
+          }
+        },
+        "referencias": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "ids de 'fontes'."
+        },
+        "confianca": {
+          "$ref": "#/$defs/confianca"
+        },
+        "notas_pesquisa": {
+          "type": "string",
+          "description": "Pontos controversos ou a conferir."
+        },
+        "imagens": {
+          "$ref": "#/$defs/imagens",
+          "description": "Fotos do Tipo."
+        }
+      }
+    },
+    "imagem": {
+      "description": "Foto anexada (versão 1.1+). 'dataUrl' traz a imagem embutida; sem ele o registro guarda só o crédito. O app copia a imagem para o banco de fotos e NUNCA substitui uma foto que você colocou à mão.",
+      "type": "object",
+      "required": [
+        "lado"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lado": {
+          "enum": [
+            "anverso",
+            "reverso",
+            "detalhe",
+            "borda"
+          ]
+        },
+        "origem": {
+          "enum": [
+            "referencia",
+            "colecao"
+          ],
+          "description": "referencia = foto de catálogo/base online; colecao = foto da sua própria peça."
+        },
+        "dataUrl": {
+          "type": "string",
+          "pattern": "^data:image/(jpeg|png|webp);base64,"
+        },
+        "fonte": {
+          "type": "string",
+          "description": "Ex.: Wikimedia Commons, Numista, foto própria."
+        },
+        "autor": {
+          "$ref": "#/$defs/textoOuNulo"
+        },
+        "licenca": {
+          "$ref": "#/$defs/textoOuNulo"
+        },
+        "url_origem": {
+          "$ref": "#/$defs/textoOuNulo"
+        },
+        "possuo": {
+          "type": "boolean",
+          "description": "Só para origem=colecao: marca 'possuo' no alvo se ainda não houver marcação."
+        },
+        "verificacao": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "por": {
+              "type": "string"
+            },
+            "confianca": {
+              "$ref": "#/$defs/confianca"
+            },
+            "motivo": {
+              "type": "string"
+            },
+            "em": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "imagens": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/imagem"
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+/* vitrine.css — camada visual "vitrine numismática" (carregada depois de estilo.css) */
+:root { --vinho: #5b1a1f; --noite: #0e0c09; --ouro-claro: #f3d68a; }
+.topo { background: linear-gradient(180deg, #1b1610, #0e0c09); color: #f1e7cf; border-bottom: 2px solid var(--ouro); }
+.topo .sub { color: #b9ad92; }
+.topo input[type=search] { background: #231d14; border-color: #3d3322; color: #f1e7cf; }
+.topo button { background: #231d14; border-color: #3d3322; color: #f1e7cf; }
+.topo button:hover { border-color: var(--ouro); }
+.topo button.primario { background: linear-gradient(180deg, #d7a93b, #a67a1d); color: #1b1305; border-color: #d7a93b; font-weight: 600; }
+.topo .menu-lista button { background: var(--papel); color: var(--tinta); }
+.moeda-icone { width: 40px; height: 40px; box-shadow: inset 0 0 0 3px rgba(255,255,255,.4), 0 0 0 2px #8a6418, 0 2px 8px rgba(0,0,0,.5); }
+.marca h1 { letter-spacing: .02em; color: var(--ouro-claro); }
+
+/* vitrine (hero) */
+.hero { margin: 0 0 1rem; padding: 1.1rem 1.3rem; border-radius: 14px; color: #f6ecd2; position: relative; overflow: hidden;
+  background: radial-gradient(circle at 12% 20%, rgba(243,214,138,.18), transparent 45%), linear-gradient(135deg, #2a1a12, #0e0c09 70%); border: 1px solid #3d3322; box-shadow: var(--sombra); }
+.hero::after { content: ""; position: absolute; right: -50px; top: -50px; width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #f6e2a8, #c9a14a 55%, #8a6418); opacity: .22; box-shadow: inset 0 0 0 10px rgba(255,255,255,.15); }
+.hero h2 { font-size: 1.5rem; color: var(--ouro-claro); }
+.hero p { margin: .25rem 0 .8rem; color: #cbbd9d; max-width: 60ch; }
+.hero .stats { display: flex; gap: .7rem; flex-wrap: wrap; position: relative; z-index: 1; }
+.stat { background: rgba(255,255,255,.06); border: 1px solid rgba(243,214,138,.25); border-radius: 10px; padding: .45rem .8rem; min-width: 90px; }
+.stat b { display: block; font-family: Georgia, serif; font-size: 1.4rem; color: var(--ouro-claro); line-height: 1.1; }
+.stat span { font-size: .75rem; color: #b9ad92; text-transform: uppercase; letter-spacing: .06em; }
+.hero .atalhos { margin-top: .8rem; display: flex; gap: .5rem; flex-wrap: wrap; position: relative; z-index: 1; }
+.hero .atalhos button { background: rgba(255,255,255,.08); border-color: rgba(243,214,138,.35); color: #f6ecd2; }
+
+/* linha do tempo dos períodos */
+.linha-tempo { display: flex; gap: 3px; margin: .6rem 0 0; position: relative; z-index: 1; }
+.linha-tempo button { flex: var(--peso, 1); min-width: 0; padding: .3rem .4rem; font-size: .7rem; border-radius: 6px; border: 0; color: #1b1305;
+  background: linear-gradient(180deg, #e2bb5c, #b8892b); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.linha-tempo button.ativo { outline: 2px solid #fff; }
+
+/* cartões: moeda com face virtual */
+.cartao { transition: transform .15s, box-shadow .15s; }
+.cartao:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+.mini { position: relative; display: grid; place-items: center; box-shadow: inset 0 0 0 3px rgba(255,255,255,.35), inset 0 0 0 6px rgba(0,0,0,.12), 0 2px 6px rgba(0,0,0,.25); }
+.mini:not([style*="url"])::after { content: attr(data-valor); font-family: Georgia, serif; font-weight: 700; font-size: .78rem; text-align: center; padding: 0 .5rem; line-height: 1.1; color: rgba(0,0,0,.55); text-shadow: 0 1px 0 rgba(255,255,255,.4); }
+.mini.metal-aco, .mini.metal-acoinox, .mini.metal-cuproniquel, .mini.metal-niquel, .mini.metal-aluminio { background-image: radial-gradient(circle at 35% 35%, #fafafa, #b4bcc2 62%, #747c83); }
+.mini.metal-bronze, .mini.metal-aluminiobronze, .mini.metal-latao { background-image: radial-gradient(circle at 35% 35%, #f6dca0, #b98a3c 62%, #6e4c17); }
+.et { border-radius: 999px; }
+.et.cat-moeda_comemorativa { background: var(--vinho); color: #f6ecd2; }
+.et.rara { background: linear-gradient(180deg, #d7a93b, #a67a1d); color: #1b1305; font-weight: 600; }
+
+/* diálogos de vistas */
+.vista-abas { display: flex; gap: .4rem; flex-wrap: wrap; margin: .6rem 0; }
+.vista-abas button.ativo { background: var(--ouro); color: #fff; border-color: var(--ouro); }
+.tabela-ref { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.tabela-ref th, .tabela-ref td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid var(--linha); vertical-align: top; }
+.tabela-ref th { font-family: Georgia, serif; color: var(--ouro-esc); }
+.glossario dt { font-weight: 700; margin-top: .6rem; }
+.glossario dd { margin: .1rem 0 0 0; color: var(--suave); }
+.calc-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .6rem; }
+.calc-grade label { font-size: .85rem; color: var(--suave); }
+.calc-grade input, .calc-grade select { width: 100%; padding: .4rem; border: 1px solid var(--linha); border-radius: 8px; background: var(--papel); }
+.calc-res { margin-top: .8rem; padding: .8rem; border-radius: 10px; background: rgba(184,137,43,.12); font-size: 1.05rem; }
+.painel-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .6rem; margin: .6rem 0 1rem; }
+.painel-col .stat { background: var(--papel); border-color: var(--linha); }
+.painel-col .stat b { color: var(--ouro-esc); } .painel-col .stat span { color: var(--suave); }
+.barra-prog { height: 10px; background: var(--linha); border-radius: 999px; overflow: hidden; margin: .2rem 0 .6rem; }
+.barra-prog i { display: block; height: 100%; background: linear-gradient(90deg, #d7a93b, #8a6418); }
+
+/* ponte */
+.ponte-corpo h3 { margin: 1rem 0 .4rem; font-size: 1.05rem; }
+.ponte-topo { display: grid; grid-template-columns: auto 1fr; gap: 1.2rem; align-items: start; }
+.ponte-qr { background: #fff; padding: .5rem; border-radius: 10px; border: 1px solid var(--linha); line-height: 0; }
+.ponte-qr svg { width: 220px; height: 220px; }
+.ponte-codigo { font-size: 1.2rem; letter-spacing: .1em; }
+.ponte-botoes { display: flex; gap: .5rem; flex-wrap: wrap; margin: .5rem 0; }
+.ponte-lista, .ponte-urls, .ponte-log { list-style: none; padding: 0; margin: 0; }
+.ponte-lista li { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .35rem 0; border-bottom: 1px solid var(--linha); }
+.ponte-log li { font-size: .82rem; color: var(--suave); padding: .1rem 0; }
+.ponte-duas { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.ponte-acoes { display: flex; gap: .3rem; }
+.ponte-prog progress { width: 100%; }
+.ponte-opcoes { display: flex; gap: 1rem; flex-wrap: wrap; }
+@media (max-width: 720px) { .ponte-topo, .ponte-duas { grid-template-columns: 1fr; } .ponte-qr svg { width: 100%; height: auto; max-width: 260px; } }
+
+/* metais das moedas modernas (classe gerada a partir do nome do metal) */
+.mini.metal-acoinoxidavel, .mini.metal-acoinoxidavelaconfirmar { background-image: radial-gradient(circle at 35% 35%, #ffffff, #c3cad0 60%, #7d868e); }
+.mini.metal-acorevestidodecobre { background-image: radial-gradient(circle at 35% 35%, #f6c3a0, #b5683f 62%, #6e3a1c); }
+.mini.metal-acorevestidodebronze, .mini.metal-bronzealuminio, .mini.metal-bronzealuminioaconfirmar { background-image: radial-gradient(circle at 35% 35%, #f8e2a6, #c4974a 62%, #7a5520); }
+.mini[class*="metal-bimetalica"] { background-image: radial-gradient(circle at 50% 50%, #eef1f3 0 38%, #8c949a 39% 40%, #e7c46b 41%, #b88a2c 70%, #7a5520); }
+.mini.metal-prata, .mini.metal-prata925, .mini.metal-prata999 { background-image: radial-gradient(circle at 35% 35%, #ffffff, #d5d9dc 55%, #8e959c); }
+.mini.metal-ouro900 { background-image: radial-gradient(circle at 35% 35%, #fff0b8, #d9ae3f 60%, #8a6418); }
+
+/* grupos (famílias / séries) na grade */
+.grupo-titulo { grid-column: 1 / -1; font-size: 1.1rem; margin: 1rem 0 .1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--linha); color: var(--ouro-esc); display: flex; align-items: baseline; gap: .3rem; flex-wrap: wrap; }
+.grupo-titulo:first-child { margin-top: 0; }
+.grupo-titulo .nota { font-family: system-ui, sans-serif; font-weight: 400; }
+@media (prefers-color-scheme: dark) { .grupo-titulo { color: var(--ouro-claro); } }
+.cartao.especial { background-image: repeating-linear-gradient(135deg, rgba(91,26,31,.05) 0 10px, transparent 10px 20px); }
+.cartao.obsoleto { opacity: .65; border-style: dashed; }
+.et.cat-moeda_de_prova, .et.cat-ensaio_monetario, .et.cat-prova_de_material { background: #2c3e66; color: #e8eefc; }
+.et.obs { background: #6b655a; color: #fff; }
+.progresso-datas { position: relative; height: 16px; margin-top: .45rem; background: var(--linha); border-radius: 999px; overflow: hidden; }
+.progresso-datas i { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, #2f7d4f, #4fae74); }
+.progresso-datas span { position: relative; display: block; text-align: center; font-size: .7rem; line-height: 16px; font-weight: 600; }
+
+/* álbum de datas */
+.album-topo { display: flex; align-items: center; gap: .3rem 1rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.album-topo p { margin: 0; }
+.album-topo .nota { flex: 1 1 320px; }
+.album-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .7rem; }
+.album-item { background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; padding: .6rem; display: flex; flex-direction: column; gap: .35rem; box-shadow: var(--sombra); }
+.album-item.possuo { border-color: var(--verde); box-shadow: 0 0 0 1px var(--verde) inset, var(--sombra); }
+.album-item.especial { background-image: repeating-linear-gradient(135deg, rgba(44,62,102,.07) 0 8px, transparent 8px 16px); }
+.album-item.a-confirmar { border-style: dashed; }
+.album-item header { display: flex; align-items: center; gap: .3rem; flex-wrap: wrap; }
+.album-ano { font-family: Georgia, serif; font-size: 1.25rem; font-weight: 700; margin-right: auto; }
+.album-fotos { display: flex; justify-content: center; gap: .5rem; }
+.album-slot { position: relative; width: 78px; height: 78px; border-radius: 50%; border: 2px dashed var(--linha); display: grid; place-items: center; overflow: hidden; background: rgba(0,0,0,.03); }
+.album-slot.cheio { border: 2px solid var(--ouro); }
+.album-slot.arrastando { border-color: var(--ouro); background: rgba(184,137,43,.18); }
+.album-slot img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
+.album-slot .vazio-slot { width: 100%; height: 100%; border: 0; border-radius: 50%; background: none; font-size: 1.6rem; color: var(--suave); }
+.album-slot .rot { position: absolute; bottom: 2px; right: 8px; font-size: .65rem; font-weight: 700; color: var(--suave); background: var(--papel); border-radius: 4px; padding: 0 3px; pointer-events: none; }
+.album-tiragem { margin: 0; font-size: .8rem; text-align: center; color: var(--suave); }
+.album-rar { margin: 0; font-size: .8rem; text-align: center; color: var(--ouro-esc); font-weight: 600; }
+.album-nota { margin: 0; font-size: .75rem; }
+.album-item footer { display: flex; align-items: center; gap: .3rem; margin-top: auto; }
+.album-item footer .chk { margin: 0; font-size: .85rem; }
+.album-estado { width: auto; flex: 1; padding: .2rem .3rem; font-size: .8rem; }
+.faixa-obs { margin: .5rem 0; padding: .6rem .8rem; border-radius: 8px; background: rgba(183,121,31,.12); }
+
+/* formulários de cadastro */
+.form-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .6rem; min-width: min(640px, 80vw); }
+.form-grade label { display: flex; flex-direction: column; gap: .2rem; font-size: .85rem; color: var(--suave); }
+.form-grade label.chk { flex-direction: row; color: var(--tinta); }
+.form-grade label.largo { grid-column: 1 / -1; }
+.form-grade input:not([type=checkbox]), .form-grade select, .form-grade textarea { width: 100%; padding: .4rem .5rem; border: 1px solid var(--linha); border-radius: 8px; background: var(--papel); }
+
+/* celular */
+@media (max-width: 800px) {
+  .corpo { grid-template-columns: 1fr; }
+  .lateral { border-right: 0; border-bottom: 1px solid var(--linha); max-height: 42vh; }
+  .grade { grid-template-columns: 1fr; }
+  .acoes { flex-wrap: wrap; width: 100%; }
+  .acoes button { flex: 1 1 auto; }
+  .hero h2 { font-size: 1.2rem; }
+  .album-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .album-item { min-width: 0; padding: .45rem; }
+  .album-item footer { flex-wrap: wrap; }
+  .album-estado { min-width: 0; }
+  .album-slot { width: 58px; height: 58px; }
+  .album-ano { font-size: 1.1rem; }
+  .topo { padding: .5rem .7rem; gap: .5rem; }
+  .topo .sub { display: none; }
+  .marca h1 { font-size: 1.05rem; }
+  .moeda-icone { width: 30px; height: 30px; }
+  .acoes { gap: .35rem; }
+  .acoes button { padding: .35rem .5rem; font-size: .85rem; }
+  .lateral { max-height: 34vh; }
+  .form-grade { min-width: 0; }
+  .dlg { max-width: 100vw; width: 100vw; margin: 0; max-height: 100vh; }
+}

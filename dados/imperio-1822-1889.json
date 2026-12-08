@@ -1,0 +1,1815 @@
+{
+ "formato": "catalogo-numismatico-br/pacote-periodo",
+ "versao_schema": "1.2.0",
+ "versao_pacote": "2026.12.07-1",
+ "gerado_em": "2026-12-07",
+ "periodo": {
+  "id": "imperio-1822-1889",
+  "nome": "Império do Brasil (1822–1889)",
+  "inicio": 1822,
+  "fim": 1889,
+  "ordem": 3,
+  "descricao": "Da Independência (07/09/1822) e da Peça da Coroação à Proclamação da República (15/11/1889): Primeiro Reinado, Regência e Segundo Reinado de D. Pedro II. Inclui a reforma do mil-réis (Lei n.º 59, de 08/10/1833), o ouro de 20.000 réis, a ampla série de prata de Pedro II e as primeiras moedas de cuproníquel e bronze."
+ },
+ "aviso_metodologico": "As tiragens por ano/casa deste período não foram confirmadas em fonte primária e aparecem como 'Desconhecida / Não documentada'. Faixas de anos vêm de catálogos secundários (WorldCoinsInfo, Wikipedia, Numista) e do artigo 'Noções de Numismática Brasileira' (Revista de História, USP); devem ser conferidas no Bentes ou no LMB. Peso, diâmetro e teor só foram preenchidos quando constam de fonte citada. As séries de 1833–1835 (sistema de 1833) listadas em fontes secundárias não foram catalogadas por falta de confirmação das peças efetivamente cunhadas. Tipos marcados com confiança baixa são agrupadores provisórios.",
+ "fontes": [
+  {
+   "id": "bentes",
+   "referencia": "BENTES, Rodrigo Maldonado. Moedas Brasileiras — Livro Oficial / Catálogo Bentes (edições sucessivas).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "lmb",
+   "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "km",
+   "referencia": "Standard Catalog of World Coins (Krause/KM) — Brasil.",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "nocoes-v",
+   "referencia": "Noções de Numismática Brasileira (V) — Brasil independente, o Império e o Primeiro Reinado. Revista de História (USP).",
+   "tipo": "artigo_academico",
+   "url": "https://revhistoria2.webhostusp.sti.usp.br/wp-content/uploads/revistas/041/A012N041op.pdf"
+  },
+  {
+   "id": "nocoes-vi",
+   "referencia": "Noções de Numismática Brasileira (VI) — Reinado de D. Pedro II (1ª parte). Revista de História (USP).",
+   "tipo": "artigo_academico",
+   "url": "https://revhistoria2.webhostusp.sti.usp.br/wp-content/uploads/revistas/042/A014N042op.pdf"
+  },
+  {
+   "id": "worldcoins",
+   "referencia": "WorldCoinsInfo — Catálogo de moedas: réis brasileiros (lista por valor, metal e faixa de anos).",
+   "tipo": "base_online",
+   "url": "https://worldcoinsinfo.com/pt/brasil-reis-moedas.html"
+  },
+  {
+   "id": "wiki-real-antigo",
+   "referencia": "Wikipedia — Brazilian real (old): moedas por metal e ano de introdução.",
+   "tipo": "base_online",
+   "url": "https://en.wikipedia.org/wiki/Brazilian_real_(old)"
+  },
+  {
+   "id": "numista",
+   "referencia": "Numista — fichas de moedas de Pedro II (500 réis, 10 réis, 200 réis).",
+   "tipo": "base_online",
+   "url": "https://en.numista.com/catalogue/pieces36169.html"
+  }
+ ],
+ "tipos": [
+  {
+   "id": "imp-p1-coroacao-1822",
+   "titulo": "Peça da Coroação — 6.400 réis (1822)",
+   "denominacoes": [
+    "6.400 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Ouro do Primeiro Reinado",
+   "autoridade": "D. Pedro I, Imperador do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1822,
+    "fim": 1822,
+    "texto": "1822"
+   },
+   "situacao_legal": "Moeda de ouro do sistema do Primeiro Reinado.",
+   "tecnico": {
+    "metal": "Ouro",
+    "teor": "22 quilates (≈ 917‰)",
+    "especificacoes_por_valor": [
+     {
+      "valor": "6.400 réis",
+      "peso_g": 14.34,
+      "diametro_mm": null,
+      "observacao": "Peso derivado do padrão legal da peça (4 oitavas de ouro de 22 quilates ≈ 14,34 g); diâmetro não confirmado."
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Efígie do imperador D. Pedro I com legenda do título imperial.",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Primeira moeda do Brasil independente, cunhada no Rio de Janeiro para a coroação de D. Pedro I (1.º de dezembro de 1822). É a peça mais procurada do Império e uma das grandes raridades da numismática brasileira.",
+   "datas": [
+    {
+     "ano": 1822,
+     "ano_texto": "1822",
+     "letra_monetaria": "R",
+     "valores": [
+      "6.400 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Cunhagem comemorativa da Coroação; tiragem mínima, quase toda em mãos de colecionadores e museus.",
+     "raridade": "Raríssima"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "nocoes-v",
+    "bentes",
+    "lmb",
+    "km"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "A literatura costuma citar uma tiragem de algumas dezenas de exemplares (cifra tradicional próxima de 64) — NÃO confirmada nesta pesquisa; por isso a tiragem ficou como 'Desconhecida'. Conferir no Bentes. Atenção redobrada: é peça muito falsificada/refabricada; exigir certificação."
+  },
+  {
+   "id": "imp-p1-ouro",
+   "titulo": "Ouro 6.400 e 4.000 réis de Pedro I",
+   "denominacoes": [
+    "6.400 réis",
+    "4.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Ouro do Primeiro Reinado",
+   "autoridade": "D. Pedro I",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1823,
+    "fim": 1831,
+    "texto": "1823–1831"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Ouro",
+    "teor": "22 quilates (≈ 917‰)",
+    "especificacoes_por_valor": [
+     {
+      "valor": "6.400 réis",
+      "peso_g": 14.34,
+      "diametro_mm": null,
+      "observacao": "Padrão legal: 4 oitavas de ouro 22k."
+     },
+     {
+      "valor": "4.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Efígie de D. Pedro I e legenda PETRUS I D.G. CONST. IMP. ET PERP. BRAS. DEF.",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moedas de ouro do Primeiro Reinado, cunhadas no Rio de Janeiro. Seguem o padrão do ouro de 22 quilates herdado da fase colonial.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1823–1831 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "6.400 réis",
+      "4.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "nocoes-v",
+    "wiki-real-antigo",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Wikipedia dá ouro 4.000 e 6.400 réis em 1823–1833 (o fim do intervalo inclui a Regência, ver Tipo próprio). Desmembrar por ano, valor e variante no Bentes."
+  },
+  {
+   "id": "imp-regencia-ouro-1832",
+   "titulo": "Ouro 6.400 e 4.000 réis da Regência (1832–1833)",
+   "denominacoes": [
+    "6.400 réis",
+    "4.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Ouro da Regência",
+   "autoridade": "D. Pedro II menor, sob a Regência",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1832,
+    "fim": 1833,
+    "texto": "1832–1833"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Ouro",
+    "teor": "22 quilates (≈ 917‰)",
+    "especificacoes_por_valor": [
+     {
+      "valor": "6.400 réis",
+      "peso_g": 14.34,
+      "diametro_mm": null,
+      "observacao": "Padrão legal da peça."
+     },
+     {
+      "valor": "4.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Efígie e legenda com o nome de D. Pedro II (PETRUS II …).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "A Ordem n.º 101, de 10 de março de 1832, aprovou os novos cunhos das moedas de ouro de 6.400 e 4.000 réis, com o nome de Pedro II, cunhadas no Rio de Janeiro (letra R) em 1832–1833.",
+   "datas": [
+    {
+     "ano": 1832,
+     "ano_texto": "1832",
+     "letra_monetaria": "R",
+     "valores": [
+      "6.400 réis",
+      "4.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1833,
+     "ano_texto": "1833",
+     "letra_monetaria": "R",
+     "valores": [
+      "6.400 réis",
+      "4.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "nocoes-vi"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Dado extraído do artigo 'Noções de Numismática Brasileira (VI)'. Conferir quais combinações ano × valor existem no Bentes."
+  },
+  {
+   "id": "imp-p1-prata",
+   "titulo": "Prata 960, 640, 320, 160 e 80 réis de Pedro I",
+   "denominacoes": [
+    "960 réis",
+    "640 réis",
+    "320 réis",
+    "160 réis",
+    "80 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata do Primeiro Reinado",
+   "autoridade": "D. Pedro I",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro (R)",
+     "Bahia (B)",
+     "Pernambuco (P)"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1823,
+    "fim": 1833,
+    "texto": "1823–1833"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "960 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": "Peso a conferir."
+     },
+     {
+      "valor": "640 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     },
+     {
+      "valor": "320 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     },
+     {
+      "valor": "160 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     },
+     {
+      "valor": "80 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Efígie de D. Pedro I e legenda PETRUS I D.G. CONST. IMP. ET PERP. BRAS. DEF.",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Série de prata do Primeiro Reinado em cinco valores. A cunhagem de ouro e prata na Bahia foi suspensa por lei de 1830, e a de prata continuou no Rio de Janeiro; moedas de 1832–1833 passaram a trazer o nome de Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1823–1830 (faixa)",
+     "letra_monetaria": "R / B / P",
+     "valores": [
+      "960 réis",
+      "640 réis",
+      "320 réis",
+      "160 réis",
+      "80 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Casas e valores por ano a conferir.",
+     "raridade": null
+    },
+    {
+     "ano": null,
+     "ano_texto": "1831–1833 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "960 réis",
+      "640 réis",
+      "320 réis",
+      "160 réis",
+      "80 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Inclui as moedas da Regência com o nome de Pedro II; a Bahia já não cunhava prata.",
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "imp-p1-prata-960-recunho",
+     "tipo_anomalia": "recunho",
+     "titulo": "960 réis sobre peça de 8 reales (disco hospedeiro)",
+     "descricao_tecnica": "Parte das peças de 960 réis do período provém do recunho de patacas espanholas, com resquícios do desenho original visíveis sob o novo cunho.",
+     "anos": [
+      "1823–1830"
+     ],
+     "raridade": "Variável",
+     "dica_foto": "Foto macro nos campos e na orla, buscando resquícios da legenda ou das colunas do disco original.",
+     "confianca": "baixa"
+    }
+   ],
+   "referencias": [
+    "nocoes-v",
+    "nocoes-vi",
+    "wiki-real-antigo",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Agrupador provisório (baixa confiança): letras de casa (R/B/P) e a lista ano × valor precisam ser desmembradas pelo Bentes/LMB. A variante de recunho é citada na literatura geral sobre o 960 réis e deve ser confirmada antes de uso."
+  },
+  {
+   "id": "imp-p1-cobre",
+   "titulo": "Cobre de Pedro I: 80, 40, 20 e 10 réis",
+   "denominacoes": [
+    "80 réis",
+    "40 réis",
+    "20 réis",
+    "10 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cobre/bronze do Primeiro Reinado",
+   "autoridade": "D. Pedro I",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1823,
+    "fim": 1831,
+    "texto": "1823–1831 (circulou até a reforma de 1833–1835)"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cobre (alguns catálogos listam 'bronze')",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "80 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     },
+     {
+      "valor": "40 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     },
+     {
+      "valor": "20 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     },
+     {
+      "valor": "10 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Efígie de D. Pedro I e legenda PETRUS I D.G. CONST. IMP. ET PERP. BRAS. DEF.",
+   "reverso": "Valor e armas do Império conforme o tipo (a conferir).",
+   "historia": "Cobre do Primeiro Reinado, de grande circulação e com muitas variantes de cunho. Na reforma do troco de cobre (1833–1838) houve carimbagem para ajustar valores.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1823–1831 (faixa)",
+     "letra_monetaria": null,
+     "valores": [
+      "80 réis",
+      "40 réis",
+      "20 réis",
+      "10 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [
+    {
+     "id": "imp-p1-cobre-contramarca",
+     "tipo_anomalia": "contramarca_carimbo",
+     "titulo": "Contramarca de revalorização (40 → 20 réis; 20 → 10 réis)",
+     "descricao_tecnica": "Peças de 40 e 20 réis de 1823–1831 aparecem contramarcadas com valor menor (20 e 10 réis, respectivamente), conforme a lista do WorldCoinsInfo; o artigo da USP trata de 'carimbagem das moedas de cobre 1835–1838'.",
+     "anos": [
+      "1823–1831"
+     ],
+     "raridade": "A conferir",
+     "dica_foto": "Foto do carimbo em relevo ou do valor sobreposto, com luz rasante.",
+     "confianca": "baixa"
+    }
+   ],
+   "referencias": [
+    "worldcoins",
+    "nocoes-v",
+    "nocoes-vi",
+    "wiki-real-antigo"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Agrupador provisório. Separar por valor/desenho no Bentes e documentar carimbos locais e revolucionários."
+  },
+  {
+   "id": "imp-p2-ouro",
+   "titulo": "Ouro de Pedro II: 5.000, 10.000 e 20.000 réis",
+   "denominacoes": [
+    "5.000 réis",
+    "10.000 réis",
+    "20.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Ouro de Pedro II",
+   "autoridade": "D. Pedro II",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1848,
+    "fim": 1854,
+    "texto": "1848–1854 (a conferir)"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Ouro",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": "Maior valor da série."
+     },
+     {
+      "valor": "10.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     },
+     {
+      "valor": "5.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Ouro do padrão reduzido de meados do século XIX. A peça de 20.000 réis (Rio de Janeiro, 1849–1851) é muito procurada.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1849–1851 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "20.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Intervalo citado para o 20.000 réis em ficha de catálogo.",
+     "raridade": null
+    },
+    {
+     "ano": null,
+     "ano_texto": "1848–1854 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "10.000 réis",
+      "5.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Wikipedia lista 5.000, 10.000 e 20.000 réis em 1848–1854.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki-real-antigo",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Agrupador provisório. Confirmar teor, peso e ano de cada valor; a emissão de 10.000 réis pode continuar além de 1854."
+  },
+  {
+   "id": "imp-p2-prata-2000-a",
+   "titulo": "Prata 2.000 réis de Pedro II — tipo A (1851–1852)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1851,
+    "fim": 1852,
+    "texto": "1851–1852"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1851–1852 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-2000-b",
+   "titulo": "Prata 2.000 réis de Pedro II — tipo B (1853–1867)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1853,
+    "fim": 1867,
+    "texto": "1853–1867"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1853–1867 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-2000-c",
+   "titulo": "Prata 2.000 réis de Pedro II — tipo C (1886–1889)",
+   "denominacoes": [
+    "2.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1886,
+    "fim": 1889,
+    "texto": "1886–1889"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1886–1889 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "2.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-1000-a",
+   "titulo": "Prata 1.000 réis de Pedro II — tipo A (1849–1852)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1849,
+    "fim": 1852,
+    "texto": "1849–1852"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1849–1852 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-1000-b",
+   "titulo": "Prata 1.000 réis de Pedro II — tipo B (1853–1866)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1853,
+    "fim": 1866,
+    "texto": "1853–1866"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1853–1866 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-1000-c",
+   "titulo": "Prata 1.000 réis de Pedro II — tipo C (1867–1869)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1867,
+    "fim": 1869,
+    "texto": "1867–1869"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": "O WorldCoinsInfo mostra apenas 1869 para este tipo; o intervalo 1867–1869 é suposição a conferir."
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II. O WorldCoinsInfo mostra apenas 1869 para este tipo; o intervalo 1867–1869 é suposição a conferir.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1867–1869 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-1000-d",
+   "titulo": "Prata 1.000 réis de Pedro II — tipo D (1876–1889)",
+   "denominacoes": [
+    "1.000 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1876,
+    "fim": 1889,
+    "texto": "1876–1889"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1.000 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": "Traz a legenda 'DECRETO DE 1870'."
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II. Traz a legenda 'DECRETO DE 1870'.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1876–1889 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "1.000 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-500-a",
+   "titulo": "Prata 500 réis de Pedro II — tipo A (1848–1852)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1848,
+    "fim": 1852,
+    "texto": "1848–1852"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": "≈ 917‰ (Numista)",
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": 6.375,
+      "diametro_mm": null,
+      "observacao": "Numista: 6,375 g, prata .917, para 1848–1852."
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II. Numista: 6,375 g, prata .917, para 1848–1852.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1848–1852 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-500-b",
+   "titulo": "Prata 500 réis de Pedro II — tipo B (1853–1867)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1853,
+    "fim": 1867,
+    "texto": "1853–1867"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1853–1867 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-500-c",
+   "titulo": "Prata 500 réis de Pedro II — tipo C (1867–1868)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1867,
+    "fim": 1868,
+    "texto": "1867–1868"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1867–1868 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-500-d",
+   "titulo": "Prata 500 réis de Pedro II — tipo D (1876–1889)",
+   "denominacoes": [
+    "500 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1876,
+    "fim": 1889,
+    "texto": "1876–1889"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1876–1889 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "500 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-200-a",
+   "titulo": "Prata 200 réis de Pedro II — tipo A (1854–1867)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1854,
+    "fim": 1867,
+    "texto": "1854–1867"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": 2.5,
+      "diametro_mm": 20,
+      "observacao": "Numista cita ≈ 2,5 g e 20 mm para exemplar de 1862."
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II. Numista cita ≈ 2,5 g e 20 mm para exemplar de 1862.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1854–1867 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-p2-prata-200-b",
+   "titulo": "Prata 200 réis de Pedro II — tipo B (1867–1869)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Prata de Pedro II",
+   "autoridade": "D. Pedro II (1831–1889)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1867,
+    "fim": 1869,
+    "texto": "1867–1869"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilhada ou lisa conforme o tipo (a conferir)",
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a esquerda, com a data abaixo e a legenda do título imperial (PETRUS II D.G. C. IMP. ET PERP. BRAS. DEF.).",
+   "reverso": "Armas do Império do Brasil (escudo com orla de estrelas, coroa e ramos de café e tabaco) e a divisa IN HOC SIGNO VINCES.",
+   "historia": "Moeda de prata do padrão do mil-réis no reinado de D. Pedro II.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1867–1869 (faixa)",
+     "letra_monetaria": "R",
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "nocoes-vi",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não foram preenchidos por não terem fonte primária confirmada nesta pesquisa. Os rótulos 'tipo A/B/C' são deste catálogo, não do Bentes."
+  },
+  {
+   "id": "imp-cn-200-1871",
+   "titulo": "Cuproníquel 200 réis (Império, 1871–1885)",
+   "denominacoes": [
+    "200 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cuproníquel do Império",
+   "autoridade": "Império do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1871,
+    "fim": 1885,
+    "texto": "1871–1885"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Armas do Império do Brasil e a legenda IMPÉRIO DO BRAZIL (a conferir).",
+   "reverso": "Valor (200 réis) e data.",
+   "historia": "Primeiras moedas de cuproníquel do Brasil, introduzidas em 1871 para o troco no lugar da prata de baixo valor.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1871–1885 (faixa)",
+     "letra_monetaria": null,
+     "valores": [
+      "200 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "wiki-real-antigo"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso/diâmetro a conferir (a legenda exata varia conforme o tipo)."
+  },
+  {
+   "id": "imp-cn-100-1871",
+   "titulo": "Cuproníquel 100 réis (Império, 1871–1885)",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cuproníquel do Império",
+   "autoridade": "Império do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1871,
+    "fim": 1885,
+    "texto": "1871–1885"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Armas do Império do Brasil e a legenda IMPÉRIO DO BRAZIL (a conferir).",
+   "reverso": "Valor (100 réis) e data.",
+   "historia": "Primeiras moedas de cuproníquel do Brasil, introduzidas em 1871 para o troco no lugar da prata de baixo valor.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1871–1885 (faixa)",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "wiki-real-antigo"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso/diâmetro a conferir (a legenda exata varia conforme o tipo)."
+  },
+  {
+   "id": "imp-cn-100-1886",
+   "titulo": "Cuproníquel 100 réis (Império, 1886–1889)",
+   "denominacoes": [
+    "100 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cuproníquel do Império",
+   "autoridade": "Império do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1886,
+    "fim": 1889,
+    "texto": "1886–1889"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Armas do Império do Brasil e a legenda IMPÉRIO DO BRAZIL (a conferir).",
+   "reverso": "Valor (100 réis) e data.",
+   "historia": "Série de cuproníquel de 1886, com novo módulo. A Wikipedia registra o 50 réis em 1886.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1886–1889 (faixa)",
+     "letra_monetaria": null,
+     "valores": [
+      "100 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "wiki-real-antigo"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "imp-cn-50-1886",
+   "titulo": "Cuproníquel 50 réis (Império, 1886–1888)",
+   "denominacoes": [
+    "50 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cuproníquel do Império",
+   "autoridade": "Império do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1886,
+    "fim": 1888,
+    "texto": "1886–1888"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Armas do Império do Brasil e a legenda IMPÉRIO DO BRAZIL (a conferir).",
+   "reverso": "Valor (50 réis) e data.",
+   "historia": "Série de cuproníquel de 1886, com novo módulo. A Wikipedia registra o 50 réis em 1886.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1886–1888 (faixa)",
+     "letra_monetaria": null,
+     "valores": [
+      "50 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "wiki-real-antigo"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "imp-p2-bronze-10-20",
+   "titulo": "Bronze 10 e 20 réis de Pedro II (1868–1870)",
+   "denominacoes": [
+    "10 réis",
+    "20 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Bronze de Pedro II",
+   "autoridade": "D. Pedro II",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1868,
+    "fim": 1870,
+    "texto": "1868–1870"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 réis",
+      "peso_g": 3.5,
+      "diametro_mm": 20,
+      "observacao": "Numista: 3,5 g e 20 mm."
+     },
+     {
+      "valor": "20 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II voltado para a direita, data abaixo e legenda do título imperial.",
+   "reverso": "Valor e legenda (a conferir).",
+   "historia": "Bronze introduzido em 1868 para substituir o cobre; o 10 réis foi descontinuado em 1870. Gravador citado pelo Numista: Christian Luster.",
+   "datas": [
+    {
+     "ano": null,
+     "ano_texto": "1868–1870 (faixa)",
+     "letra_monetaria": null,
+     "valores": [
+      "10 réis",
+      "20 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Faixa de anos segundo catálogo secundário (WorldCoinsInfo/Wikipedia); a lista exata ano × casa deve ser conferida no Bentes ou no LMB.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "numista",
+    "worldcoins",
+    "wiki-real-antigo"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "imp-p2-bronze-40-1873",
+   "titulo": "Bronze 40 réis de Pedro II (1873)",
+   "denominacoes": [
+    "40 réis"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Bronze de Pedro II",
+   "autoridade": "D. Pedro II",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1873,
+    "fim": 1873,
+    "texto": "1873"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "40 réis",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Prensa de balancim/volante conforme a época",
+    "observacao": ""
+   },
+   "anverso": "Busto de D. Pedro II.",
+   "reverso": "Valor e legenda (a conferir).",
+   "historia": "Bronze de 40 réis registrado por Wikipedia (1873) e pelo WorldCoinsInfo, que apresenta o intervalo de forma inconsistente ('1873-1870').",
+   "datas": [
+    {
+     "ano": 1873,
+     "ano_texto": "1873",
+     "letra_monetaria": null,
+     "valores": [
+      "40 réis"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "Intervalo exato a conferir.",
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "worldcoins",
+    "wiki-real-antigo"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Fontes secundárias discordam do intervalo; confirmar no Bentes."
+  }
+ ]
+}

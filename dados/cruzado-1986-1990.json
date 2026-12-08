@@ -1,0 +1,1369 @@
+{
+ "formato": "catalogo-numismatico-br/pacote-periodo",
+ "versao_schema": "1.3.0",
+ "versao_pacote": "2026.12.08-1",
+ "gerado_em": "2026-12-08",
+ "periodo": {
+  "id": "cruzado-1986-1990",
+  "nome": "Cruzado (1986) e Cruzado Novo (1989–1990)",
+  "inicio": 1986,
+  "fim": 1990,
+  "ordem": 7,
+  "descricao": "Cruzado do Plano Cruzado (28/02/1986; 1 Cz$ = 1.000 Cr$) e Cruzado Novo do Plano Verão (15/01/1989; 1 NCz$ = 1.000 Cz$)."
+ },
+ "aviso_metodologico": "Pesos e diâmetros do Cruzado conforme a Wikipédia (tabela); Cruzado Novo sem especificações na fonte.",
+ "fontes": [
+  {
+   "id": "bentes",
+   "referencia": "BENTES, Rodrigo Maldonado. Moedas Brasileiras — Catálogo Bentes (edições sucessivas).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "lmb",
+   "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "km",
+   "referencia": "Standard Catalog of World Coins (Krause/KM) — Brasil.",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "bcb",
+   "referencia": "Banco Central do Brasil — Cédulas e Moedas.",
+   "tipo": "oficial",
+   "url": "https://www.bcb.gov.br/cedulasemoedas"
+  },
+  {
+   "id": "wiki",
+   "referencia": "Wikipédia: \"Cruzado (moeda brasileira)\" e \"Cruzado novo\".",
+   "tipo": "enciclopedia",
+   "url": "https://pt.wikipedia.org/wiki/Cruzado_(moeda_brasileira)"
+  }
+ ],
+ "tipos_obsoletos": [
+  "cr-cruzado-1986"
+ ],
+ "tipos": [
+  {
+   "id": "cz86-1-centavo",
+   "titulo": "1 centavo — Cruzado",
+   "denominacoes": [
+    "1 centavo"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado (1986) — aço inox",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1986,
+    "fim": 1986,
+    "texto": "1986"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 centavo",
+      "peso_g": 1.6,
+      "diametro_mm": 15,
+      "observacao": ""
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "BRASIL, valor e ano.",
+   "reverso": "Armas Nacionais.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cz86-5-centavos",
+   "titulo": "5 centavos — Cruzado",
+   "denominacoes": [
+    "5 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado (1986) — aço inox",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1986,
+    "fim": 1988,
+    "texto": "1986–1988"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 centavos",
+      "peso_g": 1.81,
+      "diametro_mm": 16,
+      "observacao": ""
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "BRASIL, valor e ano.",
+   "reverso": "Armas Nacionais.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1987,
+     "ano_texto": "1987",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1988,
+     "ano_texto": "1988",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Pequena emissão em 1987–1988."
+  },
+  {
+   "id": "cz86-10-centavos",
+   "titulo": "10 centavos — Cruzado",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado (1986) — aço inox",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1986,
+    "fim": 1987,
+    "texto": "1986–1987"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": 2.05,
+      "diametro_mm": 17,
+      "observacao": ""
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "BRASIL, valor e ano.",
+   "reverso": "Armas Nacionais.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1987,
+     "ano_texto": "1987",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cz86-20-centavos",
+   "titulo": "20 centavos — Cruzado",
+   "denominacoes": [
+    "20 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado (1986) — aço inox",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1986,
+    "fim": 1987,
+    "texto": "1986–1987"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 centavos",
+      "peso_g": 2.55,
+      "diametro_mm": 19,
+      "observacao": ""
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "BRASIL, valor e ano.",
+   "reverso": "Armas Nacionais.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1987,
+     "ano_texto": "1987",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cz86-50-centavos",
+   "titulo": "50 centavos — Cruzado",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado (1986) — aço inox",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1986,
+    "fim": 1988,
+    "texto": "1986–1988"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": 3.65,
+      "diametro_mm": 21,
+      "observacao": ""
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "BRASIL, valor e ano.",
+   "reverso": "Armas Nacionais.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1987,
+     "ano_texto": "1987",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1988,
+     "ano_texto": "1988",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cz86-1-cruzado",
+   "titulo": "1 cruzado — Cruzado",
+   "denominacoes": [
+    "1 cruzado"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado (1986) — aço inox",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1986,
+    "fim": 1988,
+    "texto": "1986–1988"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzado",
+      "peso_g": 4.38,
+      "diametro_mm": 23,
+      "observacao": ""
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "BRASIL, valor e ano.",
+   "reverso": "Armas Nacionais.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzado"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1987,
+     "ano_texto": "1987",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzado"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1988,
+     "ano_texto": "1988",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzado"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cz86-5-cruzados",
+   "titulo": "5 cruzados — Cruzado",
+   "denominacoes": [
+    "5 cruzados"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado (1986) — aço inox",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1986,
+    "fim": 1988,
+    "texto": "1986–1988"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 cruzados",
+      "peso_g": 5.21,
+      "diametro_mm": 25,
+      "observacao": ""
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "BRASIL, valor e ano.",
+   "reverso": "Armas Nacionais.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzados"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1987,
+     "ano_texto": "1987",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzados"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1988,
+     "ano_texto": "1988",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzados"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cz86-10-cruzados",
+   "titulo": "10 cruzados — Cruzado",
+   "denominacoes": [
+    "10 cruzados"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado (1986) — aço inox",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1987,
+    "fim": 1988,
+    "texto": "1987–1988"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 cruzados",
+      "peso_g": 6.06,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "BRASIL, valor e ano.",
+   "reverso": "Armas Nacionais.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1987,
+     "ano_texto": "1987",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzados"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1988,
+     "ano_texto": "1988",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzados"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cz86-100-cruzados-abolicao-crianca",
+   "titulo": "100 cruzados — Centenário da Abolição: Criança (1988)",
+   "denominacoes": [
+    "100 cruzados"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzado — Centenário da Abolição (3 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1988,
+    "fim": 1988,
+    "texto": "1988"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 cruzados",
+      "peso_g": 9.95,
+      "diametro_mm": 31,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Criança; CENTENÁRIO DA ABOLIÇÃO · 1888 1988 · AXÉ.",
+   "reverso": "Valor, BRASIL e padrão de estrelas em braile.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1988,
+     "ano_texto": "1988",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzados"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "A Wikipédia informa 200.000 por desenho; não lançado como tiragem até conferir."
+  },
+  {
+   "id": "cz86-100-cruzados-abolicao-homem",
+   "titulo": "100 cruzados — Centenário da Abolição: Homem (1988)",
+   "denominacoes": [
+    "100 cruzados"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzado — Centenário da Abolição (3 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1988,
+    "fim": 1988,
+    "texto": "1988"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 cruzados",
+      "peso_g": 9.95,
+      "diametro_mm": 31,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Homem; CENTENÁRIO DA ABOLIÇÃO · 1888 1988 · AXÉ.",
+   "reverso": "Valor, BRASIL e padrão de estrelas em braile.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1988,
+     "ano_texto": "1988",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzados"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "A Wikipédia informa 200.000 por desenho; não lançado como tiragem até conferir."
+  },
+  {
+   "id": "cz86-100-cruzados-abolicao-mulher",
+   "titulo": "100 cruzados — Centenário da Abolição: Mulher (1988)",
+   "denominacoes": [
+    "100 cruzados"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzado — Centenário da Abolição (3 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1988,
+    "fim": 1988,
+    "texto": "1988"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 cruzados",
+      "peso_g": 9.95,
+      "diametro_mm": 31,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Mulher; CENTENÁRIO DA ABOLIÇÃO · 1888 1988 · AXÉ.",
+   "reverso": "Valor, BRASIL e padrão de estrelas em braile.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1988,
+     "ano_texto": "1988",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzados"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "A Wikipédia informa 200.000 por desenho; não lançado como tiragem até conferir."
+  },
+  {
+   "id": "czn-1-centavo",
+   "titulo": "1 centavo — Boiadeiro",
+   "denominacoes": [
+    "1 centavo"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado Novo (1989) — profissões",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1989,
+    "fim": 1990,
+    "texto": "1989–1990"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 centavo",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Boiadeiro.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1989,
+     "ano_texto": "1989",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "czn-5-centavos",
+   "titulo": "5 centavos — Pescador",
+   "denominacoes": [
+    "5 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado Novo (1989) — profissões",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1989,
+    "fim": 1990,
+    "texto": "1989–1990"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Pescador.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1989,
+     "ano_texto": "1989",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "czn-10-centavos",
+   "titulo": "10 centavos — Garimpeiro",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado Novo (1989) — profissões",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1989,
+    "fim": 1990,
+    "texto": "1989–1990"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Garimpeiro.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1989,
+     "ano_texto": "1989",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "czn-50-centavos",
+   "titulo": "50 centavos — Rendeira",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzado Novo (1989) — profissões",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1989,
+    "fim": 1990,
+    "texto": "1989–1990"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rendeira.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1989,
+     "ano_texto": "1989",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro não publicados na fonte consultada."
+  },
+  {
+   "id": "czn-1-cruzado-novo-republica",
+   "titulo": "1 cruzado novo — Centenário da República (1989)",
+   "denominacoes": [
+    "1 cruzado novo"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzado Novo — comemorativas",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1989,
+    "fim": 1989,
+    "texto": "1989"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzado novo",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e datas 1889–1989.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1989,
+     "ano_texto": "1989",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzado novo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "czn-200-cruzados-novos-republica",
+   "titulo": "200 cruzados novos prata — Centenário da República (1989)",
+   "denominacoes": [
+    "200 cruzados novos"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzado Novo — comemorativas",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1989,
+    "fim": 1989,
+    "texto": "1989"
+   },
+   "situacao_legal": "Não circulante (estojo).",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 cruzados novos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1989,
+     "ano_texto": "1989",
+     "letra_monetaria": null,
+     "valores": [
+      "200 cruzados novos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "czn-1-cruzado-novo-cruz-de-cristo",
+   "titulo": "1 cruzado novo — Cruz de Cristo (não lançada)",
+   "denominacoes": [
+    "1 cruzado novo"
+   ],
+   "categoria": "moeda_de_prova",
+   "familia": "Cruzado Novo — provas e espécimes",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1989,
+    "fim": 1990,
+    "texto": "1989–1990"
+   },
+   "situacao_legal": "Nunca emitida.",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzado novo",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Cruz de Cristo sobre o mapa do Brasil.",
+   "reverso": "Valor e ano.",
+   "historia": "Moeda prevista para 1990 que não chegou a circular. Cerca de 56 exemplares conhecidos (41 no BC e cerca de 15 com colecionadores).",
+   "datas": [
+    {
+     "ano": 1989,
+     "ano_texto": "1989",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzado novo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "1 exemplar no acervo do Banco Central.",
+     "raridade": "Raríssima",
+     "acabamento": "especime"
+    },
+    {
+     "ano": 1990,
+     "ano_texto": "1990",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzado novo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": "40 exemplares no acervo do Banco Central.",
+     "raridade": "Raríssima",
+     "acabamento": "especime"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  }
+ ]
+}

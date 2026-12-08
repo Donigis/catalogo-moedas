@@ -1,0 +1,2602 @@
+{
+ "formato": "catalogo-numismatico-br/pacote-periodo",
+ "versao_schema": "1.3.0",
+ "versao_pacote": "2026.12.08-1",
+ "gerado_em": "2026-12-08",
+ "periodo": {
+  "id": "cruzeiro-novo-1967-1986",
+  "nome": "Cruzeiro Novo e Cruzeiro (1967–1986)",
+  "inicio": 1967,
+  "fim": 1986,
+  "ordem": 6,
+  "descricao": "Cruzeiro Novo (13/02/1967; 1 NCr$ = 1.000 Cr$), que voltou a se chamar cruzeiro em 15/05/1970, até o Plano Cruzado (1986)."
+ },
+ "aviso_metodologico": "Anos e desenhos conforme a Wikipédia (inglês e português). Metais, pesos e diâmetros não estão publicados ali: os metais trazem \"(a confirmar)\". Fichas com mais de uma liga devem ser desmembradas após conferir no Bentes/LMB.",
+ "fontes": [
+  {
+   "id": "bentes",
+   "referencia": "BENTES, Rodrigo Maldonado. Moedas Brasileiras — Catálogo Bentes (edições sucessivas).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "lmb",
+   "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "km",
+   "referencia": "Standard Catalog of World Coins (Krause/KM) — Brasil.",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "bcb",
+   "referencia": "Banco Central do Brasil — Cédulas e Moedas.",
+   "tipo": "oficial",
+   "url": "https://www.bcb.gov.br/cedulasemoedas"
+  },
+  {
+   "id": "wiki",
+   "referencia": "Wikipédia: \"Brazilian cruzeiro (1967–1986)\" e \"Cruzeiro novo\".",
+   "tipo": "enciclopedia",
+   "url": "https://en.wikipedia.org/wiki/Brazilian_cruzeiro_(1967%E2%80%931986)"
+  },
+  {
+   "id": "res1100",
+   "referencia": "Resolução do Banco Central sobre o cruzeiro novo (ver pacote anterior).",
+   "tipo": "legislacao",
+   "url": null
+  }
+ ],
+ "tipos_obsoletos": [
+  "cn-centavos-1967",
+  "cn-cruzeiro-1970"
+ ],
+ "tipos": [
+  {
+   "id": "cn67-1-centavo",
+   "titulo": "1 centavo — Efígie da República (Aço inoxidável)",
+   "denominacoes": [
+    "1 centavo"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1967) — 1ª série: Efígie da República",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1967,
+    "fim": 1975,
+    "texto": "1967–1975"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 centavo",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "Espessura reduzida de 1,4 para 1 mm em 1969. Recolhida em 31/12/1980.",
+   "datas": [
+    {
+     "ano": 1967,
+     "ano_texto": "1967",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1969,
+     "ano_texto": "1969",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn67-2-centavos",
+   "titulo": "2 centavos — Efígie da República (Aço inoxidável)",
+   "denominacoes": [
+    "2 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1967) — 1ª série: Efígie da República",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1967,
+    "fim": 1975,
+    "texto": "1967–1975"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1967,
+     "ano_texto": "1967",
+     "letra_monetaria": null,
+     "valores": [
+      "2 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1969,
+     "ano_texto": "1969",
+     "letra_monetaria": null,
+     "valores": [
+      "2 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "2 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn67-5-centavos",
+   "titulo": "5 centavos — Efígie da República (Aço inoxidável)",
+   "denominacoes": [
+    "5 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1967) — 1ª série: Efígie da República",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1967,
+    "fim": 1975,
+    "texto": "1967–1975"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1967,
+     "ano_texto": "1967",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1969,
+     "ano_texto": "1969",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn67-10-centavos",
+   "titulo": "10 centavos — Efígie da República (Cuproníquel / aço inox)",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1967) — 1ª série: Efígie da República",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1967,
+    "fim": 1979,
+    "texto": "1967–1979"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel / aço inox (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "Recolhida em 15/08/1984.",
+   "datas": [
+    {
+     "ano": 1967,
+     "ano_texto": "1967",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1970,
+     "ano_texto": "1970",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1974,
+     "ano_texto": "1974",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1976,
+     "ano_texto": "1976",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1977,
+     "ano_texto": "1977",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1978,
+     "ano_texto": "1978",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1979,
+     "ano_texto": "1979",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar. Provável troca de liga na década de 1970: desmembrar em fichas por liga após conferir."
+  },
+  {
+   "id": "cn67-20-centavos",
+   "titulo": "20 centavos — Efígie da República (Cuproníquel / aço inox)",
+   "denominacoes": [
+    "20 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1967) — 1ª série: Efígie da República",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1967,
+    "fim": 1979,
+    "texto": "1967–1979"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel / aço inox (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1967,
+     "ano_texto": "1967",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1970,
+     "ano_texto": "1970",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1976,
+     "ano_texto": "1976",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1977,
+     "ano_texto": "1977",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1978,
+     "ano_texto": "1978",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1979,
+     "ano_texto": "1979",
+     "letra_monetaria": null,
+     "valores": [
+      "20 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar. Provável troca de liga: desmembrar após conferir."
+  },
+  {
+   "id": "cn67-50-centavos",
+   "titulo": "50 centavos — Efígie da República (Cuproníquel / aço inox)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1967) — 1ª série: Efígie da República",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1967,
+    "fim": 1975,
+    "texto": "1967–1975"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel / aço inox (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1967,
+     "ano_texto": "1967",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1970,
+     "ano_texto": "1970",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn67-1-cruzeiro",
+   "titulo": "1 cruzeiro — Efígie da República (Níquel / aço inox)",
+   "denominacoes": [
+    "1 cruzeiro"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1967) — 1ª série: Efígie da República",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1970,
+    "fim": 1978,
+    "texto": "1970–1978"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Níquel / aço inox (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "Primeiro cruzeiro \"inteiro\" em moeda; reduzido em 1977–1978 por custo do metal. Recolhida em 28/02/1986. A fonte em português cita um ramo de café ao lado do valor.",
+   "datas": [
+    {
+     "ano": 1970,
+     "ano_texto": "1970",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1974,
+     "ano_texto": "1974",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1976,
+     "ano_texto": "1976",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1977,
+     "ano_texto": "1977",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1978,
+     "ano_texto": "1978",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn67-1-cruzeiro-novo-prova-1967",
+   "titulo": "1 cruzeiro novo — prova de 1967 (não circulou)",
+   "denominacoes": [
+    "1 cruzeiro novo"
+   ],
+   "categoria": "moeda_de_prova",
+   "familia": "Cruzeiro (1967–1986) — provas e ensaios",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1967,
+    "fim": 1967,
+    "texto": "1967"
+   },
+   "situacao_legal": "Não circulante.",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro novo",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República.",
+   "reverso": "Valor e ano.",
+   "historia": "Emitida somente como prova em 1967; a moeda de 1 cruzeiro só circulou a partir de 1970.",
+   "datas": [
+    {
+     "ano": 1967,
+     "ano_texto": "1967",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro novo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cn-fao-1-centavo",
+   "titulo": "1 centavo — FAO: Cana-de-açúcar",
+   "denominacoes": [
+    "1 centavo"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — série FAO (1975–1978)",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1975,
+    "fim": 1978,
+    "texto": "1975–1978"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 centavo",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Cana-de-açúcar (programa FAO \"alimentos para todos\").",
+   "reverso": "Valor e ano.",
+   "historia": "Moedas mais leves de 1, 2 e 5 centavos. Recolhidas em 31/12/1980.",
+   "datas": [
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1976,
+     "ano_texto": "1976",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1977,
+     "ano_texto": "1977",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1978,
+     "ano_texto": "1978",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn-fao-2-centavos",
+   "titulo": "2 centavos — FAO: Soja",
+   "denominacoes": [
+    "2 centavos"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — série FAO (1975–1978)",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1975,
+    "fim": 1978,
+    "texto": "1975–1978"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Soja (programa FAO \"alimentos para todos\").",
+   "reverso": "Valor e ano.",
+   "historia": "Moedas mais leves de 1, 2 e 5 centavos. Recolhidas em 31/12/1980.",
+   "datas": [
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "2 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1976,
+     "ano_texto": "1976",
+     "letra_monetaria": null,
+     "valores": [
+      "2 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1977,
+     "ano_texto": "1977",
+     "letra_monetaria": null,
+     "valores": [
+      "2 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1978,
+     "ano_texto": "1978",
+     "letra_monetaria": null,
+     "valores": [
+      "2 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn-fao-5-centavos",
+   "titulo": "5 centavos — FAO: Boi zebu",
+   "denominacoes": [
+    "5 centavos"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — série FAO (1975–1978)",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1975,
+    "fim": 1978,
+    "texto": "1975–1978"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Boi zebu (programa FAO \"alimentos para todos\").",
+   "reverso": "Valor e ano.",
+   "historia": "Moedas mais leves de 1, 2 e 5 centavos. Recolhidas em 31/12/1980.",
+   "datas": [
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1976,
+     "ano_texto": "1976",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1977,
+     "ano_texto": "1977",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1978,
+     "ano_texto": "1978",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn79-1-centavo-soja",
+   "titulo": "1 centavo — Soja",
+   "denominacoes": [
+    "1 centavo"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1979) — 2ª série: agricultura",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1979,
+    "fim": 1983,
+    "texto": "1979–1983"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 centavo",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Soja.",
+   "reverso": "Valor e ano.",
+   "historia": "Recolhida em 15/08/1984.",
+   "datas": [
+    {
+     "ano": 1979,
+     "ano_texto": "1979",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1980,
+     "ano_texto": "1980",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1981,
+     "ano_texto": "1981",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1982,
+     "ano_texto": "1982",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1983,
+     "ano_texto": "1983",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn79-1-cruzeiro-cana",
+   "titulo": "1 cruzeiro — Cana-de-açúcar",
+   "denominacoes": [
+    "1 cruzeiro"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1979) — 2ª série: agricultura",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1979,
+    "fim": 1984,
+    "texto": "1979–1984"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Cana-de-açúcar.",
+   "reverso": "Valor e ano.",
+   "historia": "Recolhida em 28/02/1986.",
+   "datas": [
+    {
+     "ano": 1979,
+     "ano_texto": "1979",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1980,
+     "ano_texto": "1980",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1981,
+     "ano_texto": "1981",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1982,
+     "ano_texto": "1982",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1983,
+     "ano_texto": "1983",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1984,
+     "ano_texto": "1984",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn79-10-centavos-peixes-prova",
+   "titulo": "10 centavos — Par de peixes (só prova, não lançada)",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_de_prova",
+   "familia": "Cruzeiro (1967–1986) — provas e ensaios",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1979,
+    "fim": 1979,
+    "texto": "1979"
+   },
+   "situacao_legal": "Não lançada (somente prova).",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Par de peixes.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1979,
+     "ano_texto": "1979",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova",
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Ano a confirmar."
+  },
+  {
+   "id": "cn79-50-centavos-boi-prova",
+   "titulo": "50 centavos — Boi (só prova, não lançada)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_de_prova",
+   "familia": "Cruzeiro (1967–1986) — provas e ensaios",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1979,
+    "fim": 1979,
+    "texto": "1979"
+   },
+   "situacao_legal": "Não lançada (somente prova).",
+   "tecnico": {
+    "metal": "A confirmar",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Boi.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1979,
+     "ano_texto": "1979",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova",
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Ano a confirmar."
+  },
+  {
+   "id": "cn80-5-cruzeiros-cafe",
+   "titulo": "5 cruzeiros — Pé de café",
+   "denominacoes": [
+    "5 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1980) — 3ª série: valores altos",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1980,
+    "fim": 1984,
+    "texto": "1980–1984"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Pé de café.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1980,
+     "ano_texto": "1980",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1981,
+     "ano_texto": "1981",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1982,
+     "ano_texto": "1982",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1983,
+     "ano_texto": "1983",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1984,
+     "ano_texto": "1984",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar. Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cn80-10-cruzeiros-rodovias",
+   "titulo": "10 cruzeiros — Plano rodoviário nacional",
+   "denominacoes": [
+    "10 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1980) — 3ª série: valores altos",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1980,
+    "fim": 1986,
+    "texto": "1980–1986"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Plano rodoviário nacional.",
+   "reverso": "Valor e ano.",
+   "historia": "Recolhida em 30/06/1987.",
+   "datas": [
+    {
+     "ano": 1980,
+     "ano_texto": "1980",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1981,
+     "ano_texto": "1981",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1982,
+     "ano_texto": "1982",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1983,
+     "ano_texto": "1983",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1984,
+     "ano_texto": "1984",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1985,
+     "ano_texto": "1985",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar. Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cn80-20-cruzeiros-igreja",
+   "titulo": "20 cruzeiros — Igreja de São Francisco de Assis",
+   "denominacoes": [
+    "20 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1980) — 3ª série: valores altos",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1981,
+    "fim": 1986,
+    "texto": "1981–1986"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Igreja de São Francisco de Assis.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1981,
+     "ano_texto": "1981",
+     "letra_monetaria": null,
+     "valores": [
+      "20 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1982,
+     "ano_texto": "1982",
+     "letra_monetaria": null,
+     "valores": [
+      "20 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1983,
+     "ano_texto": "1983",
+     "letra_monetaria": null,
+     "valores": [
+      "20 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1984,
+     "ano_texto": "1984",
+     "letra_monetaria": null,
+     "valores": [
+      "20 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1985,
+     "ano_texto": "1985",
+     "letra_monetaria": null,
+     "valores": [
+      "20 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "20 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Fontes divergem sobre a cidade da igreja (São João del-Rei ou Ouro Preto). Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn80-50-cruzeiros-brasilia",
+   "titulo": "50 cruzeiros — Plano Piloto de Brasília",
+   "denominacoes": [
+    "50 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1980) — 3ª série: valores altos",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1981,
+    "fim": 1986,
+    "texto": "1981–1986"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Plano Piloto de Brasília.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1981,
+     "ano_texto": "1981",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1982,
+     "ano_texto": "1982",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1983,
+     "ano_texto": "1983",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1984,
+     "ano_texto": "1984",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1985,
+     "ano_texto": "1985",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "50 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar. Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cn85-100-cruzeiros",
+   "titulo": "100 cruzeiros — Armas Nacionais",
+   "denominacoes": [
+    "100 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1980) — 3ª série: valores altos",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1985,
+    "fim": 1986,
+    "texto": "1985–1986"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "100 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Armas Nacionais.",
+   "reverso": "Valor e ano.",
+   "historia": "Lançada no fim de 1985, antecipando o desenho das moedas do Cruzado. Recolhida em 30/06/1987.",
+   "datas": [
+    {
+     "ano": 1985,
+     "ano_texto": "1985",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "100 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar. Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cn85-200-cruzeiros",
+   "titulo": "200 cruzeiros — Desenho a conferir",
+   "denominacoes": [
+    "200 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1980) — 3ª série: valores altos",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1985,
+    "fim": 1986,
+    "texto": "1985–1986"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "200 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Desenho a conferir.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1985,
+     "ano_texto": "1985",
+     "letra_monetaria": null,
+     "valores": [
+      "200 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "200 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar. Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cn85-500-cruzeiros",
+   "titulo": "500 cruzeiros — Desenho a conferir",
+   "denominacoes": [
+    "500 cruzeiros"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Cruzeiro (1980) — 3ª série: valores altos",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1985,
+    "fim": 1986,
+    "texto": "1985–1986"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "500 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Desenho a conferir.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1985,
+     "ano_texto": "1985",
+     "letra_monetaria": null,
+     "valores": [
+      "500 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1986,
+     "ano_texto": "1986",
+     "letra_monetaria": null,
+     "valores": [
+      "500 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar. Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "cn85-fao-1-cruzeiro",
+   "titulo": "1 cruzeiro — edição especial FAO (1985)",
+   "denominacoes": [
+    "1 cruzeiro"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — série FAO (1975–1978)",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1985,
+    "fim": 1985,
+    "texto": "1985"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Edição FAO.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1985,
+     "ano_texto": "1985",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn85-fao-5-cruzeiros",
+   "titulo": "5 cruzeiros — edição especial FAO (1985)",
+   "denominacoes": [
+    "5 cruzeiros"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — série FAO (1975–1978)",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1985,
+    "fim": 1985,
+    "texto": "1985"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Edição FAO.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1985,
+     "ano_texto": "1985",
+     "letra_monetaria": null,
+     "valores": [
+      "5 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Metal, peso e diâmetro não publicados na fonte consultada; metal informado a confirmar."
+  },
+  {
+   "id": "cn72-1-cruzeiro-sesquicentenario",
+   "titulo": "1 cruzeiro — Sesquicentenário da Independência (1972)",
+   "denominacoes": [
+    "1 cruzeiro"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — Sesquicentenário da Independência (1972)",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1972,
+    "fim": 1972,
+    "texto": "1972"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Níquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 cruzeiro",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "150 anos da Independência (1822–1972).",
+   "reverso": "Valor e ano.",
+   "historia": "Comemorativa de circulação. Recolhida em 28/02/1986.",
+   "datas": [
+    {
+     "ano": 1972,
+     "ano_texto": "1972",
+     "letra_monetaria": null,
+     "valores": [
+      "1 cruzeiro"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cn72-20-cruzeiros-sesquicentenario",
+   "titulo": "20 cruzeiros prata — Sesquicentenário da Independência (1972)",
+   "denominacoes": [
+    "20 cruzeiros"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — Sesquicentenário da Independência (1972)",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1972,
+    "fim": 1972,
+    "texto": "1972"
+   },
+   "situacao_legal": "Não circulante.",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "150 anos da Independência.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1972,
+     "ano_texto": "1972",
+     "letra_monetaria": null,
+     "valores": [
+      "20 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cn72-300-cruzeiros-sesquicentenario",
+   "titulo": "300 cruzeiros ouro — Sesquicentenário da Independência (1972)",
+   "denominacoes": [
+    "300 cruzeiros"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — Sesquicentenário da Independência (1972)",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1972,
+    "fim": 1972,
+    "texto": "1972"
+   },
+   "situacao_legal": "Não circulante; perdeu valor legal em 15/01/1989.",
+   "tecnico": {
+    "metal": "Ouro",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "300 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "150 anos da Independência.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1972,
+     "ano_texto": "1972",
+     "letra_monetaria": null,
+     "valores": [
+      "300 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "cn75-10-cruzeiros-bc",
+   "titulo": "10 cruzeiros prata — 10 anos do Banco Central (1975)",
+   "denominacoes": [
+    "10 cruzeiros"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Cruzeiro — comemorativas",
+   "autoridade": "Banco Central do Brasil",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1975,
+    "fim": 1975,
+    "texto": "1975"
+   },
+   "situacao_legal": "Não circulante.",
+   "tecnico": {
+    "metal": "Prata",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 cruzeiros",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "10 anos do Banco Central (1964–1974).",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1975,
+     "ano_texto": "1975",
+     "letra_monetaria": null,
+     "valores": [
+      "10 cruzeiros"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  }
+ ]
+}

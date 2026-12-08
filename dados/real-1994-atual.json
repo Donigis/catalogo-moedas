@@ -1,0 +1,5046 @@
+{
+ "formato": "catalogo-numismatico-br/pacote-periodo",
+ "versao_schema": "1.3.0",
+ "versao_pacote": "2026.12.08-1",
+ "gerado_em": "2026-12-08",
+ "periodo": {
+  "id": "real-1994-atual",
+  "nome": "Real (1994–atual)",
+  "inicio": 1994,
+  "fim": 2026,
+  "ordem": 9,
+  "descricao": "O real, moeda atual, criada pelo Plano Real (01/07/1994; 1 real = 2.750 cruzeiros reais). Duas famílias de circulação (1994 e 1998), comemorativas de circulação e de coleção."
+ },
+ "aviso_metodologico": "Especificações e tiragens conforme os artigos da Wikipédia de cada moeda (lidos em 12/2026). Tiragem por ano publicada só para 50 centavos e 1 real; as demais ficam \"Desconhecida\". Datas \"a confirmar\" vêm de faixas. Comemorativas de coleção de 2003 em diante ainda não catalogadas.",
+ "fontes": [
+  {
+   "id": "bentes",
+   "referencia": "BENTES, Rodrigo Maldonado. Moedas Brasileiras — Catálogo Bentes (edições sucessivas).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "lmb",
+   "referencia": "AMATO, Cláudio; NEVES, Irlei S.; SCHÜTZ, Júlio. Livro das Moedas do Brasil (LMB).",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "km",
+   "referencia": "Standard Catalog of World Coins (Krause/KM) — Brasil.",
+   "tipo": "catalogo",
+   "url": null
+  },
+  {
+   "id": "bcb",
+   "referencia": "Banco Central do Brasil — Cédulas e Moedas.",
+   "tipo": "oficial",
+   "url": "https://www.bcb.gov.br/cedulasemoedas"
+  },
+  {
+   "id": "wiki",
+   "referencia": "Wikipédia: artigos \"Real (moeda brasileira)\" e \"Moeda de um centavo/cinco/dez/vinte e cinco/cinquenta centavos do real\", \"Moeda de um real\".",
+   "tipo": "enciclopedia",
+   "url": "https://pt.wikipedia.org/wiki/Real_(moeda_brasileira)"
+  }
+ ],
+ "tipos_obsoletos": [
+  "rl-real-1994"
+ ],
+ "tipos": [
+  {
+   "id": "rl1-1-centavo",
+   "titulo": "1 centavo — 1ª família (aço inox)",
+   "denominacoes": [
+    "1 centavo"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 1ª família (1994)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1997,
+    "texto": "1994–1997"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 centavo",
+      "peso_g": 2.96,
+      "diametro_mm": 20,
+      "observacao": "Espessura 1,2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República com louros e a palavra BRASIL.",
+   "reverso": "Valor, \"centavo\", ano e ramos de louro.",
+   "historia": "Primeira família do Plano Real (01/07/1994). Emitida até 1997.",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1996,
+     "ano_texto": "1996",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1997,
+     "ano_texto": "1997",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "rl1-5-centavos",
+   "titulo": "5 centavos — 1ª família (aço inox)",
+   "denominacoes": [
+    "5 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 1ª família (1994)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1997,
+    "texto": "1994–1997"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 centavos",
+      "peso_g": 3.27,
+      "diametro_mm": 21,
+      "observacao": "Espessura 1,2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República com louros e a palavra BRASIL.",
+   "reverso": "Valor, \"centavos\", ano e ramos de louro.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1996,
+     "ano_texto": "1996",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1997,
+     "ano_texto": "1997",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "rl1-10-centavos",
+   "titulo": "10 centavos — 1ª família (aço inox)",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 1ª família (1994)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1997,
+    "texto": "1994–1997"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": 3.59,
+      "diametro_mm": 22,
+      "observacao": "Espessura 1,2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República com louros e a palavra BRASIL.",
+   "reverso": "Valor, \"centavos\", ano e ramos de louro.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1996,
+     "ano_texto": "1996",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 1997,
+     "ano_texto": "1997",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Os anos intermediários marcados \"a confirmar\" vêm de uma faixa publicada; confira cada data no Bentes/LMB."
+  },
+  {
+   "id": "rl1-25-centavos",
+   "titulo": "25 centavos — 1ª família (aço inox, campo heptagonal)",
+   "denominacoes": [
+    "25 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 1ª família (1994)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1995,
+    "texto": "1994–1995"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "25 centavos",
+      "peso_g": 4.78,
+      "diametro_mm": 23.5,
+      "observacao": "Espessura 1,4 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República ao centro, campo heptagonal, BRASIL e ano.",
+   "reverso": "Linhas onduladas, valor e \"centavos\".",
+   "historia": "Cunhada somente no biênio 1994–1995.",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl1-50-centavos",
+   "titulo": "50 centavos — 1ª família (aço inox)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 1ª família (1994)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1995,
+    "texto": "1994–1995"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": 3.92,
+      "diametro_mm": 23,
+      "observacao": "Espessura 1,2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República com louros e a palavra BRASIL.",
+   "reverso": "Valor, \"centavos\", ano e ramos de louro.",
+   "historia": "Cunhada só em 1994 e 1995.",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 421898000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 60000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl1-1-real",
+   "titulo": "1 real — 1ª família (aço inox)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 1ª família (1994)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1994,
+    "texto": "1994"
+   },
+   "situacao_legal": "Sem curso legal desde 23/12/2003.",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": 4.27,
+      "diametro_mm": 24,
+      "observacao": "Espessura 1,2 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República com louros e a palavra BRASIL.",
+   "reverso": "Valor, \"real\", ano e ramos de louro.",
+   "historia": "Cunhada somente com data 1994. Recolhida da circulação em 23/12/2003 por causa de falsificações.",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 215000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl1-10-centavos-fao",
+   "titulo": "10 centavos — 50 anos da FAO (1995)",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1995,
+    "fim": 1995,
+    "texto": "1995"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Comemorativa dos 50 anos da FAO.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": 1000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro presumidos iguais aos da 1ª família; conferir."
+  },
+  {
+   "id": "rl1-25-centavos-fao",
+   "titulo": "25 centavos — 50 anos da FAO (1995)",
+   "denominacoes": [
+    "25 centavos"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1995,
+    "fim": 1995,
+    "texto": "1995"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "25 centavos",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Comemorativa dos 50 anos da FAO.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": 1000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso e diâmetro presumidos iguais aos da 1ª família; conferir."
+  },
+  {
+   "id": "rl2-1-centavo",
+   "titulo": "1 centavo — Pedro Álvares Cabral",
+   "denominacoes": [
+    "1 centavo"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 2ª família (1998)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1998,
+    "fim": 2004,
+    "texto": "1998–2004"
+   },
+   "situacao_legal": "Inativa, com curso legal.",
+   "tecnico": {
+    "metal": "Aço revestido de cobre",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 centavo",
+      "peso_g": 2.43,
+      "diametro_mm": 17,
+      "observacao": "Espessura 1,65 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Pedro Álvares Cabral e caravela; BRASIL · CABRAL.",
+   "reverso": "Valor, \"centavo\", ano e faixa com o Cruzeiro do Sul.",
+   "historia": "Produção encerrada em dezembro de 2004; continua com curso legal.",
+   "datas": [
+    {
+     "ano": 1998,
+     "ano_texto": "1998",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1999,
+     "ano_texto": "1999",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2000,
+     "ano_texto": "2000",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2001,
+     "ano_texto": "2001",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2003,
+     "ano_texto": "2003",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2004,
+     "ano_texto": "2004",
+     "letra_monetaria": null,
+     "valores": [
+      "1 centavo"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl2-5-centavos",
+   "titulo": "5 centavos — Tiradentes",
+   "denominacoes": [
+    "5 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 2ª família (1998)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1998,
+    "fim": null,
+    "texto": "1998–atual"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço revestido de cobre",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 centavos",
+      "peso_g": 4.1,
+      "diametro_mm": 22,
+      "observacao": "Espessura 1,65 mm"
+     }
+    ],
+    "borda": "Lisa",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Tiradentes e o triângulo da Inconfidência com pomba; BRASIL · TIRADENTES.",
+   "reverso": "Valor, \"centavos\", ano e faixa com o Cruzeiro do Sul.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1998,
+     "ano_texto": "1998",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1999,
+     "ano_texto": "1999",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2000,
+     "ano_texto": "2000",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2001,
+     "ano_texto": "2001",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2003,
+     "ano_texto": "2003",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2004,
+     "ano_texto": "2004",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2005,
+     "ano_texto": "2005",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2006,
+     "ano_texto": "2006",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2007,
+     "ano_texto": "2007",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2008,
+     "ano_texto": "2008",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2009,
+     "ano_texto": "2009",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2010,
+     "ano_texto": "2010",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2011,
+     "ano_texto": "2011",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2012,
+     "ano_texto": "2012",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2013,
+     "ano_texto": "2013",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2017,
+     "ano_texto": "2017",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2018,
+     "ano_texto": "2018",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2019,
+     "ano_texto": "2019",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2020,
+     "ano_texto": "2020",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2021,
+     "ano_texto": "2021",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2022,
+     "ano_texto": "2022",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2023,
+     "ano_texto": "2023",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2024,
+     "ano_texto": "2024",
+     "letra_monetaria": null,
+     "valores": [
+      "5 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Emissão contínua; os anos sem tiragem publicada estão \"a confirmar\"."
+  },
+  {
+   "id": "rl2-10-centavos",
+   "titulo": "10 centavos — D. Pedro I",
+   "denominacoes": [
+    "10 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 2ª família (1998)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1998,
+    "fim": null,
+    "texto": "1998–atual"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "10 centavos",
+      "peso_g": 4.8,
+      "diametro_mm": 20,
+      "observacao": "Espessura 2,23 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de D. Pedro I e cena da Independência; BRASIL · PEDRO I.",
+   "reverso": "Valor, \"centavos\", ano e faixa com o Cruzeiro do Sul.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1998,
+     "ano_texto": "1998",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1999,
+     "ano_texto": "1999",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2000,
+     "ano_texto": "2000",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2001,
+     "ano_texto": "2001",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2003,
+     "ano_texto": "2003",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2004,
+     "ano_texto": "2004",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2005,
+     "ano_texto": "2005",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2006,
+     "ano_texto": "2006",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2007,
+     "ano_texto": "2007",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2008,
+     "ano_texto": "2008",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2009,
+     "ano_texto": "2009",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2010,
+     "ano_texto": "2010",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2011,
+     "ano_texto": "2011",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2012,
+     "ano_texto": "2012",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2013,
+     "ano_texto": "2013",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2017,
+     "ano_texto": "2017",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2018,
+     "ano_texto": "2018",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2019,
+     "ano_texto": "2019",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2020,
+     "ano_texto": "2020",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2021,
+     "ano_texto": "2021",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2022,
+     "ano_texto": "2022",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2023,
+     "ano_texto": "2023",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2024,
+     "ano_texto": "2024",
+     "letra_monetaria": null,
+     "valores": [
+      "10 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Novos lotes saem todo ano, mas a tiragem por ano não foi publicada na fonte consultada."
+  },
+  {
+   "id": "rl2-25-centavos",
+   "titulo": "25 centavos — Marechal Deodoro",
+   "denominacoes": [
+    "25 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 2ª família (1998)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1998,
+    "fim": null,
+    "texto": "1998–atual"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "25 centavos",
+      "peso_g": 7.55,
+      "diametro_mm": 25,
+      "observacao": "Espessura 2,25 mm"
+     }
+    ],
+    "borda": "Serrilhada",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie do Marechal Deodoro da Fonseca e Armas Nacionais; BRASIL · DEODORO.",
+   "reverso": "Valor, \"centavos\", ano e faixa com o Cruzeiro do Sul.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1998,
+     "ano_texto": "1998",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1999,
+     "ano_texto": "1999",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2000,
+     "ano_texto": "2000",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2001,
+     "ano_texto": "2001",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2003,
+     "ano_texto": "2003",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2004,
+     "ano_texto": "2004",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2005,
+     "ano_texto": "2005",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2006,
+     "ano_texto": "2006",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2007,
+     "ano_texto": "2007",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2008,
+     "ano_texto": "2008",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2009,
+     "ano_texto": "2009",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2010,
+     "ano_texto": "2010",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2011,
+     "ano_texto": "2011",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2012,
+     "ano_texto": "2012",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2013,
+     "ano_texto": "2013",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2017,
+     "ano_texto": "2017",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2018,
+     "ano_texto": "2018",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2019,
+     "ano_texto": "2019",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2020,
+     "ano_texto": "2020",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2021,
+     "ano_texto": "2021",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2022,
+     "ano_texto": "2022",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2023,
+     "ano_texto": "2023",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2024,
+     "ano_texto": "2024",
+     "letra_monetaria": null,
+     "valores": [
+      "25 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl2-50-centavos-cuproniquel",
+   "titulo": "50 centavos — Barão do Rio Branco (cuproníquel)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 2ª família (1998)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1998,
+    "fim": 2001,
+    "texto": "1998–2001"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Cuproníquel",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": 9.25,
+      "diametro_mm": 23,
+      "observacao": "Espessura 2,85 mm"
+     }
+    ],
+    "borda": "Com inscrição BRASIL * ORDEM E PROGRESSO",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie do Barão do Rio Branco; BRASIL · RIO BRANCO.",
+   "reverso": "Valor, \"centavos\", ano e faixa com o Cruzeiro do Sul.",
+   "historia": "Não houve cunhagem com data 1999. Em 2002 a liga passou a aço inoxidável (ficha própria).",
+   "datas": [
+    {
+     "ano": 1998,
+     "ano_texto": "1998",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 24900000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2000,
+     "ano_texto": "2000",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 14912000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2001,
+     "ano_texto": "2001",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 14735000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl2-50-centavos-inox",
+   "titulo": "50 centavos — Barão do Rio Branco (aço inox)",
+   "denominacoes": [
+    "50 centavos"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 2ª família (1998)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2002,
+    "fim": null,
+    "texto": "2002–atual"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Aço inoxidável",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "50 centavos",
+      "peso_g": 7.81,
+      "diametro_mm": 23,
+      "observacao": "Espessura 2,85 mm"
+     }
+    ],
+    "borda": "Com inscrição BRASIL * ORDEM E PROGRESSO",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie do Barão do Rio Branco; BRASIL · RIO BRANCO.",
+   "reverso": "Valor, \"centavos\", ano e faixa com o Cruzeiro do Sul.",
+   "historia": "Não houve cunhagem com data 2004.",
+   "datas": [
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 189952000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2003,
+     "ano_texto": "2003",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 143696000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2005,
+     "ano_texto": "2005",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 122416000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2006,
+     "ano_texto": "2006",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 39984000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2007,
+     "ano_texto": "2007",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 130032000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2008,
+     "ano_texto": "2008",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 290080000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2009,
+     "ano_texto": "2009",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 300048000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2010,
+     "ano_texto": "2010",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 170016000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2011,
+     "ano_texto": "2011",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 116928000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2012,
+     "ano_texto": "2012",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 100016000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2013,
+     "ano_texto": "2013",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 350000000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 56112000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 69167000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 180096000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2017,
+     "ano_texto": "2017",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 110880000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2018,
+     "ano_texto": "2018",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 106960000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2019,
+     "ano_texto": "2019",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 137536000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2019,
+     "ano_texto": "2019",
+     "letra_monetaria": "A",
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 47264000,
+     "nota_historica": "Lote cunhado na Holanda (Royal Dutch Mint).",
+     "raridade": null
+    },
+    {
+     "ano": 2020,
+     "ano_texto": "2020",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": 134512000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2021,
+     "ano_texto": "2021",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2022,
+     "ano_texto": "2022",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2023,
+     "ano_texto": "2023",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    },
+    {
+     "ano": 2024,
+     "ano_texto": "2024",
+     "letra_monetaria": null,
+     "valores": [
+      "50 centavos"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "confirmada": false
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragens até 2020 conforme a fonte; 2021 em diante a confirmar."
+  },
+  {
+   "id": "rl2-1-real-cuproniquel",
+   "titulo": "1 real — Efígie da República (núcleo cuproníquel, anel alpaca)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 2ª família (1998)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1998,
+    "fim": 1999,
+    "texto": "1998–1999"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de cuproníquel, anel de alpaca",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": 7.84,
+      "diametro_mm": 27,
+      "observacao": "Espessura 1,95 mm"
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República avançando do núcleo para o anel; grafismos marajoaras e BRASIL no anel.",
+   "reverso": "Grafismos marajoaras no anel; esfera com a faixa do Cruzeiro do Sul no núcleo; valor e ano.",
+   "historia": "Não houve cunhagem em 2000 e 2001 (custo). Em 2002 mudou a liga (ficha própria).",
+   "datas": [
+    {
+     "ano": 1998,
+     "ano_texto": "1998",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 18000000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 1999,
+     "ano_texto": "1999",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 3840000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl2-1-real-inox",
+   "titulo": "1 real — Efígie da República (núcleo inox, anel aço bronzeado)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_nacional",
+   "familia": "Real — 2ª família (1998)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2002,
+    "fim": null,
+    "texto": "2002–atual"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": 7,
+      "diametro_mm": 27,
+      "observacao": "Espessura 1,95 mm"
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República; grafismos marajoaras e BRASIL no anel.",
+   "reverso": "Esfera com a faixa do Cruzeiro do Sul, valor e ano.",
+   "historia": "Não houve cunhagem com data 2015.",
+   "datas": [
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 54192000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2003,
+     "ano_texto": "2003",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 100000000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2004,
+     "ano_texto": "2004",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 150016000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2005,
+     "ano_texto": "2005",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 43776000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2006,
+     "ano_texto": "2006",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 179968000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2007,
+     "ano_texto": "2007",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 275712000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2008,
+     "ano_texto": "2008",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 664833000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2009,
+     "ano_texto": "2009",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 510080000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2010,
+     "ano_texto": "2010",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 220032000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2011,
+     "ano_texto": "2011",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 140032000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2012,
+     "ano_texto": "2012",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 145589000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2013,
+     "ano_texto": "2013",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 404736000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 11904000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 25088000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2017,
+     "ano_texto": "2017",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 180352000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2018,
+     "ano_texto": "2018",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 151552000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2019,
+     "ano_texto": "2019",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 232664000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2020,
+     "ano_texto": "2020",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 161280000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2021,
+     "ano_texto": "2021",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 63744000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2022,
+     "ano_texto": "2022",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 155200000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2023,
+     "ano_texto": "2023",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 144256000,
+     "nota_historica": null,
+     "raridade": null
+    },
+    {
+     "ano": 2024,
+     "ano_texto": "2024",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 137216000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Peso de 7,00 g: a fonte imprime \"7,00 mm\" (erro de unidade); conferir."
+  },
+  {
+   "id": "rl-com-1998-direitos-humanos",
+   "titulo": "1 real — 50 anos da Declaração Universal dos Direitos Humanos (1998)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1998,
+    "fim": 1998,
+    "texto": "1998"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de cuproníquel, anel de alpaca",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Logotipo com figura humana e globo.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1998,
+     "ano_texto": "1998",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "A fonte cita \"edição limitada de 600 mil\" em um artigo e \"circulação comum\" em outro; tiragem não fixada aqui."
+  },
+  {
+   "id": "rl-com-2002-jk",
+   "titulo": "1 real — Centenário de Juscelino Kubitschek (2002)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2002,
+    "fim": 2002,
+    "texto": "2002"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie de JK e colunas do Palácio da Alvorada.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 50000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-com-2005-bc-40",
+   "titulo": "1 real — 40 anos do Banco Central (2005)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2005,
+    "fim": 2005,
+    "texto": "2005"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Logotipo do BC e edifício-sede em Brasília.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2005,
+     "ano_texto": "2005",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 40000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-com-2012-bandeira",
+   "titulo": "1 real — Entrega da Bandeira Olímpica (2012)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2012,
+    "fim": 2012,
+    "texto": "2012"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Bandeira olímpica e logotipo Rio 2016.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2012,
+     "ano_texto": "2012",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Fonte: \"mais de 2 milhões\" (não exato)."
+  },
+  {
+   "id": "rl-com-rio2016-atletismo",
+   "titulo": "1 real — Rio 2016: Atletismo (2014)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2014,
+    "fim": 2014,
+    "texto": "2014"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Atletismo.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-natacao",
+   "titulo": "1 real — Rio 2016: Natação (2014)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2014,
+    "fim": 2014,
+    "texto": "2014"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Natação.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-golfe",
+   "titulo": "1 real — Rio 2016: Golfe (2014)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2014,
+    "fim": 2014,
+    "texto": "2014"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Golfe.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-paratriatlo",
+   "titulo": "1 real — Rio 2016: Paratriatlo (2014)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2014,
+    "fim": 2014,
+    "texto": "2014"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Paratriatlo.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2014,
+     "ano_texto": "2014",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-basquetebol",
+   "titulo": "1 real — Rio 2016: Basquetebol (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Basquetebol.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-vela",
+   "titulo": "1 real — Rio 2016: Vela (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Vela.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-rugbi",
+   "titulo": "1 real — Rio 2016: Rúgbi (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Rúgbi.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-paracanoagem",
+   "titulo": "1 real — Rio 2016: Paracanoagem (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Paracanoagem.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-futebol",
+   "titulo": "1 real — Rio 2016: Futebol (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Futebol.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-voleibol",
+   "titulo": "1 real — Rio 2016: Voleibol (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Voleibol.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-atletismo-paralimpico",
+   "titulo": "1 real — Rio 2016: Atletismo paralímpico (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Atletismo paralímpico.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-judo",
+   "titulo": "1 real — Rio 2016: Judô (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Judô.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-boxe",
+   "titulo": "1 real — Rio 2016: Boxe (2016)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2016,
+    "fim": 2016,
+    "texto": "2016"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Boxe.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-natacao-paralimpica",
+   "titulo": "1 real — Rio 2016: Natação paralímpica (2016)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2016,
+    "fim": 2016,
+    "texto": "2016"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Natação paralímpica.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-mascote-vinicius",
+   "titulo": "1 real — Rio 2016: Mascote Vinicius (olímpico) (2016)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2016,
+    "fim": 2016,
+    "texto": "2016"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Mascote Vinicius (olímpico).",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-rio2016-mascote-tom",
+   "titulo": "1 real — Rio 2016: Mascote Tom (paralímpico) (2016)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — série Rio 2016 (16 moedas)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2016,
+    "fim": 2016,
+    "texto": "2016"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Rio 2016 — Mascote Tom (paralímpico).",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2016,
+     "ano_texto": "2016",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": "Tiragem máxima autorizada de 20 milhões por modelo; tiragem efetiva não publicada na fonte."
+  },
+  {
+   "id": "rl-com-2015-bc-50",
+   "titulo": "1 real — 50 anos do Banco Central (2015)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2015,
+    "fim": 2015,
+    "texto": "2015"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Fachada do edifício-sede do BC e \"50 Anos\".",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2015,
+     "ano_texto": "2015",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 50000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-com-2019-real-25",
+   "titulo": "1 real — 25 anos do Real (beija-flor) (2019)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2019,
+    "fim": 2019,
+    "texto": "2019"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Beija-flor alimentando os filhotes.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2019,
+     "ano_texto": "2019",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 25000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-com-2024-real-30",
+   "titulo": "1 real — 30 anos do Real (2024)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2024,
+    "fim": 2024,
+    "texto": "2024"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Efígie da República, linhas diagonais e \"R$\".",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2024,
+     "ano_texto": "2024",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 45000000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-com-2025-bc-60",
+   "titulo": "1 real — 60 anos do Banco Central (2025)",
+   "denominacoes": [
+    "1 real"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de circulação",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2025,
+    "fim": 2025,
+    "texto": "2025"
+   },
+   "situacao_legal": "",
+   "tecnico": {
+    "metal": "Bimetálica: núcleo de aço inoxidável, anel de aço revestido de bronze",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "1 real",
+      "peso_g": null,
+      "diametro_mm": 27,
+      "observacao": ""
+     }
+    ],
+    "borda": "Serrilha intermitente",
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Selo \"60\" e logotipo do BC.",
+   "reverso": "Reverso comum do 1 real da 2ª família (valor e ano).",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2025,
+     "ano_texto": "2025",
+     "letra_monetaria": null,
+     "valores": [
+      "1 real"
+     ],
+     "tiragem": 23168000,
+     "nota_historica": null,
+     "raridade": null
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-1994-cmb-300-2-reais",
+   "titulo": "2 reais — 300 anos da Casa da Moeda do Brasil (1994)",
+   "denominacoes": [
+    "2 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1994,
+    "texto": "1994"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Prata 925",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "300 anos da Casa da Moeda do Brasil.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "2 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-1994-tetra-4-reais",
+   "titulo": "4 reais — Tetracampeonato mundial de futebol (1994)",
+   "denominacoes": [
+    "4 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1994,
+    "texto": "1994"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Prata 925",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "4 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Tetracampeonato mundial de futebol.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "4 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-1994-tetra-20-reais",
+   "titulo": "20 reais — Tetracampeonato mundial de futebol (1994)",
+   "denominacoes": [
+    "20 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1994,
+    "fim": 1994,
+    "texto": "1994"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Ouro 900",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Tetracampeonato mundial de futebol.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1994,
+     "ano_texto": "1994",
+     "letra_monetaria": null,
+     "valores": [
+      "20 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-1995-bc-30-3-reais",
+   "titulo": "3 reais — 30 anos do Banco Central (1995)",
+   "denominacoes": [
+    "3 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1995,
+    "fim": 1995,
+    "texto": "1995"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Prata 925",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "3 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "30 anos do Banco Central.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "3 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-1995-senna-2-reais",
+   "titulo": "2 reais — Ayrton Senna (1995)",
+   "denominacoes": [
+    "2 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1995,
+    "fim": 1995,
+    "texto": "1995"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Prata (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Ayrton Senna.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "2 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-1995-senna-20-reais",
+   "titulo": "20 reais — Ayrton Senna (1995)",
+   "denominacoes": [
+    "20 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1995,
+    "fim": 1995,
+    "texto": "1995"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Ouro (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Ayrton Senna.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1995,
+     "ano_texto": "1995",
+     "letra_monetaria": null,
+     "valores": [
+      "20 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-1997-bh-3-reais",
+   "titulo": "3 reais — Centenário de Belo Horizonte (1997)",
+   "denominacoes": [
+    "3 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 1997,
+    "fim": 1997,
+    "texto": "1997"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Prata 925",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "3 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Centenário de Belo Horizonte.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 1997,
+     "ano_texto": "1997",
+     "letra_monetaria": null,
+     "valores": [
+      "3 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-2000-descobrimento-5-reais",
+   "titulo": "5 reais — 500 anos do Descobrimento (2000)",
+   "denominacoes": [
+    "5 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2000,
+    "fim": 2000,
+    "texto": "2000"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Prata 999",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "500 anos do Descobrimento.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2000,
+     "ano_texto": "2000",
+     "letra_monetaria": null,
+     "valores": [
+      "5 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-2000-descobrimento-20-reais",
+   "titulo": "20 reais — 500 anos do Descobrimento (2000)",
+   "denominacoes": [
+    "20 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2000,
+    "fim": 2000,
+    "texto": "2000"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Ouro 900",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "500 anos do Descobrimento.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2000,
+     "ano_texto": "2000",
+     "letra_monetaria": null,
+     "valores": [
+      "20 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "media",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-2002-jk-2-reais",
+   "titulo": "2 reais — Centenário de JK (2002)",
+   "denominacoes": [
+    "2 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2002,
+    "fim": 2002,
+    "texto": "2002"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Prata (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "2 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Centenário de JK.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "2 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-2002-jk-20-reais",
+   "titulo": "20 reais — Centenário de JK (2002)",
+   "denominacoes": [
+    "20 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2002,
+    "fim": 2002,
+    "texto": "2002"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Ouro (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Centenário de JK.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "20 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-2002-penta-5-reais",
+   "titulo": "5 reais — Pentacampeonato mundial de futebol (2002)",
+   "denominacoes": [
+    "5 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2002,
+    "fim": 2002,
+    "texto": "2002"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Prata (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "5 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Pentacampeonato mundial de futebol.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "5 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": ""
+  },
+  {
+   "id": "rl-prova-2002-penta-20-reais",
+   "titulo": "20 reais — Pentacampeonato mundial de futebol (2002)",
+   "denominacoes": [
+    "20 reais"
+   ],
+   "categoria": "moeda_comemorativa",
+   "familia": "Real — comemorativas de coleção (prata/ouro)",
+   "autoridade": "Banco Central do Brasil (Nova República)",
+   "origem": {
+    "pais": "Brasil",
+    "casas_da_moeda": [
+     "Casa da Moeda do Brasil — Rio de Janeiro"
+    ],
+    "estrangeira": false,
+    "base_hospedeira": null
+   },
+   "periodo_emissao": {
+    "inicio": 2002,
+    "fim": 2002,
+    "texto": "2002"
+   },
+   "situacao_legal": "Não circulante (coleção).",
+   "tecnico": {
+    "metal": "Ouro (a confirmar)",
+    "teor": null,
+    "especificacoes_por_valor": [
+     {
+      "valor": "20 reais",
+      "peso_g": null,
+      "diametro_mm": null,
+      "observacao": ""
+     }
+    ],
+    "borda": null,
+    "tecnica_fabrico": "Cunhagem industrial (prensa automática)",
+    "observacao": ""
+   },
+   "anverso": "Pentacampeonato mundial de futebol.",
+   "reverso": "Valor e ano.",
+   "historia": "",
+   "datas": [
+    {
+     "ano": 2002,
+     "ano_texto": "2002",
+     "letra_monetaria": null,
+     "valores": [
+      "20 reais"
+     ],
+     "tiragem": "Desconhecida / Não documentada",
+     "nota_historica": null,
+     "raridade": null,
+     "acabamento": "prova"
+    }
+   ],
+   "variantes": [],
+   "referencias": [
+    "wiki",
+    "bentes",
+    "lmb"
+   ],
+   "confianca": "baixa",
+   "notas_pesquisa": ""
+  }
+ ]
+}

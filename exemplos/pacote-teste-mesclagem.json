@@ -1,0 +1,49 @@
+{
+  "formato": "catalogo-numismatico-br/pacote-periodo",
+  "versao_schema": "1.0.0",
+  "versao_pacote": "2026.12.06-teste-mesclagem",
+  "gerado_em": "2026-12-06",
+  "periodo": {
+    "id": "colonia-1500-1815",
+    "nome": "Brasil Colônia e Moedas Estrangeiras Circulantes (1500–1815)",
+    "inicio": 1500,
+    "fim": 1815
+  },
+  "aviso_metodologico": "PACOTE DE TESTE: serve só para conferir a mesclagem. Conteúdo marcado [TESTE] é fictício; remova-o depois (modo Substituir com o pacote de fábrica, ou edite o Tipo).",
+  "fontes": [
+    { "id": "teste", "referencia": "[TESTE] Fonte fictícia para testar a união de fontes.", "tipo": "outro", "url": null }
+  ],
+  "tipos": [
+    {
+      "id": "col-960-recunho-pr",
+      "denominacoes": ["960 réis"],
+      "categoria": "recunho",
+      "origem": { "pais": "Brasil", "casas_da_moeda": [], "estrangeira": false },
+      "periodo_emissao": { "inicio": 1810, "fim": 1815 },
+      "tecnico": { "metal": "Prata" },
+      "historia": "",
+      "datas": [
+        { "ano": 1810, "ano_texto": "1810", "letra_monetaria": "R / B", "tiragem": "Desconhecida / Não documentada", "nota_historica": null, "raridade": "[TESTE] campo preenchido pela mesclagem" },
+        { "ano": null, "ano_texto": "[TESTE] data fictícia", "letra_monetaria": "X", "tiragem": 1, "nota_historica": "[TESTE] deve aparecer como data NOVA.", "raridade": null }
+      ],
+      "variantes": [
+        { "id": "teste-variante-nova", "tipo_anomalia": "outro", "titulo": "[TESTE] variante nova", "descricao_tecnica": "[TESTE] deve aparecer como variante nova; as variantes existentes continuam.", "anos": [], "confianca": "baixa" }
+      ],
+      "referencias": ["teste"],
+      "confianca": "alta",
+      "notas_pesquisa": "[TESTE] nota substituída pela mesclagem."
+    },
+    {
+      "id": "teste-tipo-novo",
+      "titulo": "[TESTE] Tipo fictício novo",
+      "denominacoes": ["[TESTE]"],
+      "categoria": "outra",
+      "origem": { "pais": "[TESTE]", "casas_da_moeda": [], "estrangeira": false, "base_hospedeira": null },
+      "periodo_emissao": { "inicio": null, "fim": null, "texto": "fictício" },
+      "tecnico": { "metal": "[TESTE]" },
+      "datas": [],
+      "variantes": [],
+      "confianca": "baixa"
+    }
+  ]
+}

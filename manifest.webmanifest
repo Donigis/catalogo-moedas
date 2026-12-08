@@ -1,0 +1,10 @@
+{
+  "name": "Catálogo Numismático Brasileiro",
+  "short_name": "Numismática BR",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e0c09",
+  "theme_color": "#0e0c09",
+  "icons": [{ "src": "assets/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
